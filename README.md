@@ -34,7 +34,8 @@ two unused example shaders. No HL2MP content is mounted, as in the original. Tha
 matters because the SDK's plain-text `scripts\weapon_*.txt` files would be read before
 the original's encrypted `.ctx` weapon scripts.
 
-`.gitignore` leaves out the built DLLs and PDBs (`*.dll`, `*.pdb`), the files the game
+`bin\x64` holds the built `client.dll` and `server.dll`, committed so the mod runs from a
+fresh clone. `.gitignore` leaves out their debug symbols (`*.pdb`), the files the game
 writes while running, and the Explorer `thumbs.db` caches that came in the original's pack.
 `.gitattributes` turns off line-ending conversion, so every file is stored and checked
 out byte for byte.

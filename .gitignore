@@ -86,3 +86,6 @@ textwindow_temp.html
 
 # --- Windows Explorer thumbnail caches (some shipped inside the original's pack) ---
 [Tt]humbs.db
+
+# --- The mod's built game code, which players need (the debug symbols stay out) ---
+!bin/x64/*.dll
