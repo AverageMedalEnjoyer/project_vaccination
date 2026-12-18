@@ -1,0 +1,3 @@
+//VIP list
+//place the numerical part of the steam 3 IDs (line by line) who are VIPs (e.g. donators/people you like) on this server
+//e.g. in U:1:6xxxxxxx only use the 6xxxxxxx part

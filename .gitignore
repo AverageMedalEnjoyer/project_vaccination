@@ -66,3 +66,23 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# --- Files the game writes while running ---
+cfg/config.cfg
+cfg/video.txt
+cfg/server_blacklist.txt
+cfg/banned_*.cfg
+custom/*
+download/
+downloadlists/
+save/
+screenshots/
+gamestate.txt
+stats.txt
+voice_ban.dt
+textwindow_temp.html
+*.cache
+*.dem
+
+# --- Windows Explorer thumbnail caches (some shipped inside the original's pack) ---
+[Tt]humbs.db

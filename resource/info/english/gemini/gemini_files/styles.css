@@ -1,0 +1,78 @@
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, caption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    background: transparent;
+}
+
+body {
+	background: #000000 url('image_dir/bg.png');
+    background-repeat: no-repeat;
+	background-size: 100vw 100vh;
+	font-family: helvetica, arial;
+	color:#ffffff;
+}
+
+.actiongif {
+  border: 2px solid #000000;
+  padding: 0px;
+  box-shadow: 6px 4px 8px -2px #000000;
+}
+
+
+
+h2 {
+	font-size: 22pt;
+	font-family: 'cutoutsflfregular', helvetica, arial;
+}
+
+
+
+table, td, th {
+border:0;
+text-align:center;
+vertical-align: top;
+}
+
+table {
+/*width: 340px;*/
+width: 100%;
+}
+
+th {
+width:100px;
+}
+
+
+ul.bjqs-controls.v-centered li a{
+	display:block;
+	padding:10px;
+	background:#fff;
+	color:#000;
+	text-decoration: none;
+}
+
+ul.bjqs-controls.v-centered li a:hover{
+	background:#000;
+	color:#fff;
+}
+
+ol.bjqs-markers li a{
+	padding:5px 10px;
+	background:#000;
+	color:#fff;
+	margin:5px;
+	text-decoration: none;
+}
+
+ol.bjqs-markers li.active-marker a,
+ol.bjqs-markers li a:hover{
+	background: #999;
+}
+
+p.bjqs-caption{
+	background: rgba(255,255,255,0.5);
+}

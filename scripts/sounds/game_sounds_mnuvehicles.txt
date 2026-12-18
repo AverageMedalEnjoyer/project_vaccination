@@ -1,0 +1,559 @@
+// ---[FRONTILINES/Russians/Jeep]-------------------------------------------------------
+
+"FrontlinesRussianJeep_engine_idle"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.3"
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"		"vehicles/FrontlinesRussianJeep/idle.wav"
+}
+
+"FrontlinesRussianJeep_engine_null"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"		"common/null.wav"
+}
+
+"FrontlinesRussianJeep_engine_start"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.4"
+	"soundlevel"	"SNDLVL_80dB"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_start_loop1.wav"
+}
+
+"FrontlinesRussianJeep_engine_stop"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+
+	//"wave"		"common/null.wav"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_stop1.wav"
+}
+
+"FrontlinesRussianJeep_rev"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.3"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"98,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_rev_short_loop1.wav"
+}
+
+"FrontlinesRussianJeep_reverse"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/FrontlinesRussianJeep/v8_firstgear_rev_loop1.wav"
+}
+
+
+"FrontlinesRussianJeep_firstgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"100"
+	"wave"		"vehicles/FrontlinesRussianJeep/first.wav"
+}
+
+"FrontlinesRussianJeep_secondgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/second.wav"
+}
+
+"FrontlinesRussianJeep_thirdgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/third.wav"
+}
+
+"FrontlinesRussianJeep_fourthgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/fourth_cruise_loop2.wav"
+}
+
+"FrontlinesRussianJeep_firstgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesRussianJeep/first.wav"
+}
+"FrontlinesRussianJeep_secondgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesRussianJeep/first.wav"
+}
+"FrontlinesRussianJeep_thirdgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesRussianJeep/first.wav"
+}
+
+"FrontlinesRussianJeep_fourthgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesRussianJeep/fourth_cruise_loop2.wav"
+}
+
+"FrontlinesRussianJeep_downshift_to_2nd"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	//"wave"		"vehicles/atv_downshift_to_2nd_loop1.wav"
+	"wave"		"vehicles/FrontlinesRussianJeep/first_rev.wav"
+	//"wave"		"vehicles/v8/downshift.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesRussianJeep_downshift_to_1st"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/first_rev.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesRussianJeep_throttleoff_slowspeed"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_throttle_off_slow_loop2.wav"
+}
+
+"FrontlinesRussianJeep_throttleoff_fastspeed"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_throttle_off_fast_loop1.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesRussianJeep_skid_lowfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.3"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_lowfriction.wav"
+}
+
+"FrontlinesRussianJeep_skid_normalfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.3"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_normalfriction.wav"
+}
+
+"FrontlinesRussianJeep_skid_highfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.3"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_highfriction.wav"
+}
+
+"FrontlinesRussianJeep_impact_heavy"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.7"
+	"soundlevel"	"SNDLVL_130dB"
+	"pitch"		"95,80"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_impact_heavy1.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy2.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy3.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy4.wav"
+	}
+}
+
+"FrontlinesRussianJeep_impact_medium"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_110dB"
+	"pitch"		"95,80"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_impact_medium1.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium2.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium3.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium4.wav"
+	}
+}
+
+"FrontlinesRussianJeep_rollover"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.7"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"95,80"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_rollover1.wav"
+		"wave"	"vehicles/v8/vehicle_rollover2.wav"
+	}
+}
+
+"FrontlinesRussianJeep_turbo_on"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_turbo_on_loop1.wav"
+}
+
+"FrontlinesRussianJeep_turbo_off"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/FrontlinesRussianJeep/v8_turbo_off.wav"
+}
+
+"FrontlinesRussianJeep_start_in_water"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.7"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/jetski/jetski_no_gas_start.wav"
+}
+
+"FrontlinesRussianJeep_stall_in_water"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.7"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/jetski/jetski_off.wav"
+}
+
+
+// ---[FRONTILINES/Allies/APC]-------------------------------------------------------
+
+"FrontlinesAlliesAPC_engine_idle"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"		"vehicles/FrontlinesAlliesAPC/idle.wav"
+}
+
+"FrontlinesAlliesAPC_engine_null"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"		"common/null.wav"
+}
+
+"FrontlinesAlliesAPC_engine_start"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_start_loop1.wav"
+}
+
+"FrontlinesAlliesAPC_engine_stop"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+
+	//"wave"		"common/null.wav"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_stop1.wav"
+}
+
+"FrontlinesAlliesAPC_rev"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.9"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"98,105"
+	"wave"		"vehicles/FrontlinesAlliesAPC/short_throtle.wav"
+}
+
+"FrontlinesAlliesAPC_reverse"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/FrontlinesAlliesAPC/v8_firstgear_rev_loop1.wav"
+}
+
+
+"FrontlinesAlliesAPC_firstgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"100"
+	"wave"		"vehicles/FrontlinesAlliesAPC/first.wav"
+}
+
+"FrontlinesAlliesAPC_secondgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesAlliesAPC/second.wav"
+}
+
+"FrontlinesAlliesAPC_thirdgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesAlliesAPC/third.wav"
+}
+
+"FrontlinesAlliesAPC_fourthgear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	"wave"		"vehicles/FrontlinesAlliesAPC/fourth_cruise_loop2.wav"
+}
+
+"FrontlinesAlliesAPC_firstgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesAlliesAPC/first.wav"
+}
+"FrontlinesAlliesAPC_secondgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesAlliesAPC/first.wav"
+}
+"FrontlinesAlliesAPC_thirdgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesAlliesAPC/first.wav"
+}
+
+"FrontlinesAlliesAPC_fourthgear_noshift"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"105,105"
+	// NOTE: This needs to be a looping sound
+	"wave"		"vehicles/FrontlinesAlliesAPC/fourth_cruise_loop2.wav"
+}
+
+"FrontlinesAlliesAPC_downshift_to_2nd"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	//"wave"		"vehicles/atv_downshift_to_2nd_loop1.wav"
+	"wave"		"vehicles/FrontlinesAlliesAPC/first_rev.wav"
+	//"wave"		"vehicles/v8/downshift.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesAlliesAPC_downshift_to_1st"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	//"wave"		"vehicles/atv_downshift_to_1st_loop1.wav"
+	"wave"		"vehicles/FrontlinesAlliesAPC/first_rev.wav"
+	//"wave"		"vehicles/v8/downshift.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesAlliesAPC_throttleoff_slowspeed"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_throttle_off_slow_loop2.wav"
+}
+
+"FrontlinesAlliesAPC_throttleoff_fastspeed"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,105"
+	//"wave"		"vehicles/atv_throttleoff_loop1.wav"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_throttle_off_fast_loop1.wav"
+	//"wave"		"common/null.wav"
+}
+
+"FrontlinesAlliesAPC_skid_lowfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_lowfriction.wav"
+}
+
+"FrontlinesAlliesAPC_skid_normalfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_normalfriction.wav"
+}
+
+"FrontlinesAlliesAPC_skid_highfriction"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.5"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/v8/skid_highfriction.wav"
+}
+
+"FrontlinesAlliesAPC_impact_heavy"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_130dB"
+	"pitch"		"95,110"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_impact_heavy1.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy2.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy3.wav"
+		"wave"	"vehicles/v8/vehicle_impact_heavy4.wav"
+	}
+}
+
+"FrontlinesAlliesAPC_impact_medium"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_110dB"
+	"pitch"		"95,110"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_impact_medium1.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium2.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium3.wav"
+		"wave"	"vehicles/v8/vehicle_impact_medium4.wav"
+	}
+}
+
+"FrontlinesAlliesAPC_rollover"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"95,110"
+	"rndwave"
+	{
+		"wave"	"vehicles/v8/vehicle_rollover1.wav"
+		"wave"	"vehicles/v8/vehicle_rollover2.wav"
+	}
+}
+
+"FrontlinesAlliesAPC_turbo_on"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_turbo_on_loop1.wav"
+}
+
+"FrontlinesAlliesAPC_turbo_off"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"		"90,110"
+	"wave"		"vehicles/FrontlinesAlliesAPC/v8_turbo_off.wav"
+}
+
+"FrontlinesAlliesAPC_start_in_water"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/jetski/jetski_no_gas_start.wav"
+}
+
+"FrontlinesAlliesAPC_stall_in_water"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"100"
+	"wave"			"vehicles/jetski/jetski_off.wav"
+}

@@ -1,0 +1,484 @@
+//-------------------------------------------------------------------------
+//
+// Game data for CODENAME CURE.
+//
+//-------------------------------------------------------------------------
+
+@include "curebase.fgd"
+
+@SolidClass = func_ladder : 
+	"Ladder. Players will be able to freely along this brush, as if it was a ladder. If you are using a model prop " +
+	"for the visual representation of the ladder in the map, apply the toolsinvisibleladder material to the " +
+	"func_ladder brush."
+[
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") = custom_controller :
+	"used to control elements of the custom gamerules " +
+	"such as the win/lose senerio, start option etc..."
+[
+	// Keys
+	ScoreLimit(integer) : "Score Limit" : 0 : "0 is disabled, when a player reaches this score win is auto called displaying winner name"
+	TimeLimit(float) : "Time Limit" : 0 : "0 is disabled, Starts the game with a countdown, win is auto called at the end (if pvp highest score winner is displayed)"
+	TimeLimitRemain(float) : "Time Limit Remaining" : 0 : "0 is disabled, fires an output when the desired time is left on the count down"
+	TimeLimitBombard(float) : "Time Limit Bombard" : 0 : "0 is disabled, bombards players with zombie spawns when this is left on countdown"
+	
+	//choices
+	//COOP(choices) : "CO-OP game" : 1 : "Co-operative game play, if no PvP mode is enabled" =
+	//[
+	//	0 : "No"
+	//	1 : "Yes"
+	//]
+	
+	AISpawning(choices) : "AI Spawning" : 1 : "Use the games AI spawning (bomb escape style waves), if no spawning is disabled all together (use npc_template_maker for manual spawning) **if you want to simply temp pause spawning use spawn_controlwave ent instead" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	AISpawnMusic(choices) : "AI Spawn Music" : 1 : "Play wave music for AI spawning" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	PlayerClasses(choices) : "Player Classes" : 1 : "Use the default player classes with selection menu (bomb escape player classes), if no players will start with just a pistol (use the give_weapons ent for other weapons)" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	RespawnType(choices) : "Respawn Type" : 1 : "The respawning rules for players" =
+	[
+		0 : "No respawning (once you're dead you're dead)"
+		1 : "In-between waves (bomb escape style)"
+		2 : "Set interval (set by server mp_respawntime)"
+	]
+	
+	PlayersRespawnTeam(choices) : "Players respawn with team" : 1 : "Players respawn with their team, if no they respawn at in_player_deathmatch points (if pvp no it auto set)" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	AllDeadFail(choices) : "All players dead is a mission fail" : 1 : "if yes all players being dead lose is auto called (pvp ignores this)" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+
+	// Inputs
+	input Win(void): "manual win game senario call"
+	input WinPassWinner(void): "manual win game senario call (the activator is set as the winner)"
+	input Lose(void): "manual lose game senario call"
+	input StartTimeLimit(float): "begin a countdown to win (if pvp player with highest score displayed)"
+	input PrintCentreText(string): "print to all players centre text use '%s1' in string to print the passed player's name"
+	
+	// Outputs
+	output OnTimerRemaining(void) : "Called when the desired time is left on the countdown"
+	output OnTimerEnd(void) : "Called when the countdown has ended"
+	
+	//player outputs
+	output OnPlayerFrag(void) : "Called when the activating player gets a frag (for coop a zombie, for pvp another player)"
+	output OnPlayerDie(void) : "Called when the activating player gets killed"
+	output OnPlayerHumiliation(void) : "Called when the activating player gets killed (by another player punching them)"
+	output OnPlayerSpawn(void) : "Called when the activating player respawns"
+	output OnPlayerSpawnFirst(void) : "Called when the activating player spawns (for the first time)"
+	output OnScoreLimitReached(void) : "Called when the activating reaches the scorelimit"
+	
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") = ccs_give_items :
+	"Used to give players weapons and equipment in custom gamemodes "
+[
+
+	GGKillsForWeapon(integer) : "Gun Game kills per weapon" : 2 : "Number of kills a player must get for next weapon"
+	
+	GGMode(choices) : "GunGame Direction" : 1 : "direction of gungame inputs (forwards weapons get more powerful)" =
+	[
+		0 : "Reverse"
+		1 : "Forwards"
+	]
+	
+	// Inputs
+	input GiveCZ75(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveUSP(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveInfinities(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveFiveSeven(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveM3Shotgun(void): "Fires a random output between the min/max values, does not re-use the same value until all have been used"
+	input GiveXM1014(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveGalil(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveMP5K(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GivePSG1(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveGrenade(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveIncendiary(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveChest(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	input GiveSentry(void): "Gives the specifed item to the activating player (either by button press or spawn/kill output)"
+	
+	input GiveHealth(integer): "Gives the specifed amount (via parameter override) to the activating player (either by button press or spawn/kill output)"
+	input GiveArmour(integer): "Gives the specifed amount (via parameter override) to the activating player (either by button press or spawn/kill output)"
+	
+	input GivePrimaryAmmo(integer): "Gives the specifed amount (via parameter override) to the activating player - if 0 default ammo give for that type"
+	input GiveSecondaryAmmo(integer): "Gives the specifed amount (via parameter override) to the activating player - if 0 default ammo give for that type"
+	
+	input GiveRandomPrimary(void): "Gives a random weapon of the specific slot to the activating player (either by button press or spawn/kill output)"
+	input GiveRandomSecondary(void): "Gives a random weapon of the specific slot to the activating player (either by button press or spawn/kill output)"
+	input GiveRandomEquipment(void): "Gives a random weapon of the specific slot to the activating player (either by button press or spawn/kill output)"
+	input GiveAllPlayersRandomLoadout(void): "Gives a random loadout to all players"
+	
+	//gg specific
+	input GiveGGNextWeapon(void): "Gives the player the next weapon in the gungame list"
+	input GiveGGPreviousWeapon(void): "Gives the player the previous weapon in the gungame list"
+	input GiveGGCurrentWeapon(void): "Gives the player the current weapon in the gungame list"
+	input ResetGGProgress(void): "resets the calling players weapon progress in the gungame list"
+
+	output OnGGMaxWeapon(void) : "Called when the activating player gets past the max gun"
+	output OnGGLastWeapon(void) : "Called when the activating player gets to the last weapon"
+	
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/math_counter.vmt") = cure_random_output :
+	"Generates a random number between an adjustable range (max 0-9) " +
+	"and outputs to only the corrisponding output (e.g. OnOutput0, OnOutput1 etc..)"
+[
+	// Keys
+	min(integer) : "Minimum Output" : 0 : "Minimum value for the output. clamped between 0-9"
+	max(integer) : "Maximum Output" : 9 : "Maximum value for the output. clamped between 0-9"
+
+	// Inputs
+	input Generate(void): "Fires a random output between the min/max values"
+	input GenerateShuffled(void): "Fires a random output between the min/max values, does not re-use the same value until all have been used"
+	input GenerateShuffledPassFloat(float): "Same as GenerateShuffled but this to pass through a float via parameter override"
+	input ResetShuffle(void): "resets the current used outputs in the shuffle"
+	
+	// Outputs
+	output OnOutput0(float) : "Called when randomly fired by generate"
+	output OnOutput1(float) : "Called when randomly fired by generate"
+	output OnOutput2(float) : "Called when randomly fired by generate"
+	output OnOutput3(float) : "Called when randomly fired by generate"
+	output OnOutput4(float) : "Called when randomly fired by generate"
+	output OnOutput5(float) : "Called when randomly fired by generate"
+	output OnOutput6(float) : "Called when randomly fired by generate"
+	output OnOutput7(float) : "Called when randomly fired by generate"
+	output OnOutput8(float) : "Called when randomly fired by generate"
+	output OnOutput9(float) : "Called when randomly fired by generate"
+	
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/math_counter.vmt") = ccs_bot_goto :
+	"bots will go to this point if enabled and it is visible to them"
+[
+	StartEnabled(choices) : "Start Enabled" : 0 : "Start enabled on spawn" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	TargetType(choices) : "Target Type" : 1 : "how should the bot prioritise this gotopoint (be careful with generic the bot will always go to this above all else)" =
+	[
+		0 : "Generic"
+		1 : "Health"
+		2 : "Primary Weapon"
+		3 : "Primary Ammo"
+		4 : "Secondary Weapon"
+		5 : "Secondary Ammo"
+		
+	]
+	
+	// Inputs
+	input EnableEnt(void): "makes bots want to go to this"
+	input DisableEnt(void): "makes bots not want to go to this"
+
+	
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/math_counter.vmt") = cure_survival_info :
+	"Generates a random number between an adjustable range (max 0-9) " +
+	"and outputs to only the corrisponding output (e.g. OnOutput0, OnOutput1 etc..)"
+[
+	
+	// Outputs
+	output OnStartWaveAny(void) : "Called when any wave starts"
+	output OnEndWaveAny(void) : "Called when any wave ends"
+	
+	output OnStartWave1(void) : "Called when wave N starts"
+	output OnStartWave2(void) : "Called when wave N starts"
+	output OnStartWave3(void) : "Called when wave N starts"
+	output OnStartWave4(void) : "Called when wave N starts"
+	output OnStartWave5(void) : "Called when wave N starts"
+	output OnStartWave6(void) : "Called when wave N starts"
+	output OnStartWave7(void) : "Called when wave N starts"
+	output OnStartWave8(void) : "Called when wave N starts"
+	output OnStartWave9(void) : "Called when wave N starts"
+	output OnStartWave10(void) : "Called when wave N starts"
+	output OnStartWave11(void) : "Called when wave N starts"
+	output OnStartWave12(void) : "Called when wave N starts"
+	output OnStartWave13(void) : "Called when wave N starts"
+	output OnStartWave14(void) : "Called when wave N starts"
+	output OnStartWave15(void) : "Called when wave N starts"
+	
+	output OnEndWave1(void) : "Called when wave N ends"
+	output OnEndWave2(void) : "Called when wave N ends"
+	output OnEndWave3(void) : "Called when wave N ends"
+	output OnEndWave4(void) : "Called when wave N ends"
+	output OnEndWave5(void) : "Called when wave N ends"
+	output OnEndWave6(void) : "Called when wave N ends"
+	output OnEndWave7(void) : "Called when wave N ends"
+	output OnEndWave8(void) : "Called when wave N ends"
+	output OnEndWave9(void) : "Called when wave N ends"
+	output OnEndWave10(void) : "Called when wave N ends"
+	output OnEndWave11(void) : "Called when wave N ends"
+	output OnEndWave12(void) : "Called when wave N ends"
+	output OnEndWave13(void) : "Called when wave N ends"
+	output OnEndWave14(void) : "Called when wave N ends"
+	output OnEndWave15(void) : "Called when wave N ends"
+	
+]
+
+@PointClass base(prop_physics) studioprop() sphere(fademindist) sphere(fademaxdist) = cure_survival_barricade :
+	"a barricade ent that uses a non moveable physics prop, that can be activated by players during a survival wave"
+[
+	Health(integer) : "Health (Barricade)" : 500 : "Amount of hp this barricade has (clamped 1-1000)"
+	
+	input Enable(void): "Enable this barricade ready for user activation"
+	input Disable(void): "Disable/break this barricade"
+	input Barracade(void): "Manually Barricade the barricade (same as player pressing E)"
+	input SetHealth(integer): "sets the new health for the barricade, chnages straight away (clamped 1-1000)"
+	
+	output OnDisabled(void) : "Called when the barricade is disabled or broken"
+	output OnBarricade(void) : "Called when the barricade is activated"
+]
+
+@PointClass base(cure_survival_barricade) studioprop() sphere(fademindist) sphere(fademaxdist) = ccs_protection_ent :
+	"a barricade ent that uses a non moveable physics prop, that can be activated by players during a survival wave"
+[
+	HealthProtection(integer) : "Health (Protection)" : 500 : "Amount of hp this protection ent has (use this instead of other health var)"
+	
+	StartSolid(choices) : "Start Solid" : 1 : "whether this ent should start solid" =
+	[
+		0 : "Non-Solid (translucent)"
+		1 : "Solid"
+	]
+	
+	UseActivates(choices) : "Use Activates" : 0 : "whether this ent should activated by a player pressing the use key (if no need to activate by another means)" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	PlayersDefend(choices) : "Players Defend" : 1 : "players have to defend this ent from zombies (if no zombies ignore this ent and players must attack it)" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+]
+
+@PointClass base(BaseNPC, Parentname ) studioprop( "models/props_vehicles/generatortrailer01.mdl"  ) = npc_generator : "FD Generator"
+[
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") sphere(Radius) = bomb_plantarea : 
+	"An entity used to set the bomb plant area and timer"
+[
+	Enabled(choices) : "Start Enabled" : 0 : "If set to Yes, the level starts with bomb already armed." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	Timer(float) : "Bomb timer" : "300.0" : "This the amount of time (in seconds) the bomb timer should be set for. "+
+	"This will be the amount of time players will have to escape after planting the bomb, "+
+	"you may want to run the map a few times to test and work out a realistic escape time for your level."
+	
+	BombardTime(float) : "Bombard Time" : "60.0" : "This the amount of time (in seconds) left on the countdown when zombies should bombard the players (relentless spawning, zero disables). "
+	
+	VehicleLeave(float) : "Vehicle leave time" : "20.0" : "This the amount of time (in seconds) left on the countdown you wish to fire an output to enable an escape vehicle/route/door to leave/unlock etc... "+
+	"e.g. if your escape vehicle/route takes 20 seconds to leave the trigger_hurt area, the you will want a value slightly higher than this. "+
+	
+	Radius(float) : "Maximum distance" : "200.0" : "The maximum distance the player must be to plant the bomb."
+	Visible(choices) : "Must be visible?" : 0 : "If set to Yes, the player must be in the same room as the plant area." =
+	[
+		1 : "Yes"
+		0 : "No"
+	]
+	ForceWave(choices) : "Force wave on plant" : 0 : "If set to Yes, when the bomb is planted a wave of zombies will be forced." =
+	[
+		1 : "Yes"
+		0 : "No"
+	]
+	
+	// Outputs
+	output OnActivated(void)		: "Fires when the bomb is first Activated."
+	output OnVehicleLeave(void)		: "Fires when the bomb has the specified time left to go."
+	output OnSelected(void)			: "Fires when this plant area is selected at the begining of each round."
+	output OnDetonation(void)		: "Fires when the bomb is Detonated."
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") = training_node : 
+	"An entity used to set training hints and fire game events when training objectives are complete"
+[
+	Enabled(choices) : "Start Enabled" : 0 : "If set to Yes, the level starts with this training node active." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	Visible(choices) : "Display Marker" : 0 : "If set to Yes, a marker will be displayed above its position." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	Hint(integer) : "Hint String Number" : 0 : "This is the number of the string you want to be displayed when active (localised for string in cure_<lang>.txt)"
+	
+	ObjectiveType(choices) : "Type of Objective" : 0 : "If set to 'Map Based' this will wait for another map entity to input it when the objective is disabled (e.g. button press / door open etc...) "+
+	"If set to 'Special Event' specify the name below and when this event happens in code 'OnComplete' will fire." =
+	[
+		1 : "Map Based"
+		0 : "Special Event"
+	]
+	
+	SpecialEvent(integer) : "Special Event Number" : 0 : "If 'Type of Objective' is set to 'Special event' specify the name in code of the event"
+	
+	//Inputs
+	input Enable(void) : "Enable this entity."
+	input Disable(void) : "Disable this entity."
+	
+	// Outputs
+	output OnCompleted(void)		: "Fired when the objective is completed / disabled."
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") sphere(Radius) = spawn_controlarea : 
+	"An entity used to control where zombies cannot spawn at given times"
+[
+
+	//Visible(choices) : "Control Type" : 0 : "Cannot spawn here: zombies may not spawn if visible to this entity "+
+	//"(useful for saferooms, closed off areas of map, or other side of locked doors etc...) "+
+	//"Can only spawn here: Zombies may only spawn in a location visible to this entity when enabled "+
+	//"(useful if you want a particular room full of zombies at a given moment, or want to setup choke points etc...)." =
+	//[
+	//	0 : "Cannot spawn here"
+	//	1 : "Can only spawn here"
+	//]
+	
+	Radius(float) : "Effective Distance" : "0.0" : "The distance the entity has an effect on visible spawn nodes, "+
+	"a spawn location that is outside of its effective distance can still be used to spawn. (if set to 0 distance is unlimited)"//+
+	//"Can only spawn here: a spawn location that is outside of its effective distance is prevented from spawning. "
+	
+	Enabled(choices) : "Start Enabled" : 0 : "If set to Yes, the level starts with zombie spawning influenced." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	input Enable(void) : "Enable this entity."
+	input Disable(void) : "Disable this entity."
+	
+	output OnEnabled(void)		: "Fires when this entity is enabled."
+	output OnDisabled(void)		: "Fires when this entity is disabled."
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") = spawn_controlwave : 
+	"An entity used to control the zombie spawning system, waves can be paused or forced"
+[
+	input ForceWave(void) : "Force a full wave."
+	input PauseWave(void) : "Stop any zombies from spawning."
+	input UnpauseWave(void) : "Resume normal spawning."
+	
+	output OnEndForce(void)		: "Fires when the forced wave is over."
+]
+
+@PointClass base(Targetname,ResponseContext) iconsprite("editor/info_target.vmt") sphere(Radius) = guidence_node : 
+	"An entity used to show players where to go after bomb is planted, only one will be shown at a time (apart from last node)"
+[
+	
+	Radius(float) : "Output on Radius" : "0.0" : "The distance any player needs to be to trigger an output, "+
+	"to set the next node (set to 0.0 if you plan to activate the next node by other means)"//+
+	
+	Last(choices) : "Is the last node?" : 0 : "If set to Yes, this node will always be displayed after bomb plant as final escape destination (only use one last)." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	Generic(choices) : "Is this a generic node?" : 0 : "If set to Yes, this node will always be displayed if enabled (you can only have one enabled at a time)." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	
+	input Enable(void) : "Enable this node will disable all other modes."
+	input Disable(void) : "Enable this node will disable all other modes."
+	
+	output OnInRadius(void)		: "Fires when a player is within range, can be used to enable next node."
+]
+
+@PointClass base(PlayerClass, Angles) studio("models/editor/playerstart.mdl") = info_player_start :
+	"This entity indicates the position and facing direction at which the player will spawn during a deathmatch map. Any number of "+
+	"info_player_deathmatch entities may be placed in a map."
+[
+]
+
+@PointClass base(PlayerClass, Angles) studio("models/editor/playerstart.mdl") = info_player_deathmatch :
+	"This entity indicates the position and facing direction at which the player will spawn during a deathmatch map. Any number of "+
+	"info_player_deathmatch entities may be placed in a map."
+[
+]
+
+
+@PointClass base(PlayerClass, Angles) studio("models/editor/playerstart.mdl") = info_player_checkpoint :
+	"This entity indicates the position and facing direction at which the player will spawn during a deathmatch map. Any number of "+
+	"info_player_deathmatch entities may be placed in a map."
+[
+]
+
+@FilterClass base(BaseFilter) size(-8 -8 -8, 8 8 8) = filter_activator_team :
+	"A filter that filters by the team of the activator."
+[
+	filterteam(choices) : "Filter Team Number" : 2 : 
+		"The team number to filter by.  If the filter mode is Allow, only entities whose "+
+		"team number matches the given team will pass the filter. If the filter mode is Disallow, "+
+		"all entities EXCEPT those whose team number matches the given team will pass the filter." =
+	[
+		2 : "Combine"
+		3 : "Rebels"
+	]
+]
+
+@PointClass base(prop_physics) studioprop() sphere(fademindist) sphere(fademaxdist) = prop_physics_respawnable :
+	"This class is the same as prop_physics, except it respawns after it breaks"
+[
+	RespawnTime(float) : "Respawn Time" : 60 : "Ammount in seconds this prop will respawn after it breaks."
+]
+
+@NPCClass base(BaseNPC) studio("models/Zombie/zombie_male_01.mdl") = npc_zombine : "Cure Zombie"
+[
+	spawnflags(Flags) = 
+	[
+		32 : "Slowcoach - can only walk no running" : 0
+		64 : "Soldier - slow powerful soldier zombie" : 0
+	]
+]
+
+@PointClass base(Targetname, Angles) studio( "models/combine_turrets/floor_turret.mdl" ) = npc_sentry : "CURE Sentry turret"
+[
+	spawnflags(Flags) = 
+	[
+		1024 : "Target Players" : 0
+		16 : "Take No Damage From Players" : 0
+	]
+
+	// Inputs
+	input Toggle(void) : "Toggle - If open, close. If closed, open."
+	input Enable(void) : "Enable the turret."
+	input Disable(void) : "Disable the turret."
+	input DepleteAmmo(void) : "Depletes all the ammo from a turret, causing it to dry-fire."
+	input RestoreAmmo(void) : "Restores ammo to a turret, allowing it to fire live rounds again."
+	input SelfDestruct(void) : "Causes the turret to warn and then explode."
+
+	// Outputs
+	output OnDeploy(void) : "Turret is becoming active and dangerous."
+	output OnRetire(void) : "Turret is becoming inactive and harmless."
+	output OnDestroyed(void) : "Turret is killed."
+]
+

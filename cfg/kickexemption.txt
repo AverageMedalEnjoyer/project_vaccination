@@ -1,0 +1,3 @@
+//Kick exemption list
+//place the numerical part of the steam 3 IDs (line by line) who are exempt from being vote/auto kicked on this server
+//e.g. U:1:6xxxxxxx only use the 6xxxxxxx part
