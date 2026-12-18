@@ -1,0 +1,10 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/metal/metal_zabor_alpha"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/metal/metal_zabor_alpha_norm"
+	"$surfaceprop" "metal"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+	

@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/terrain/terrain_moscow_1_1"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/terrain/terrain_moscow_1_1_norm"
+	"$surfaceprop" "dirt"
+}
+	

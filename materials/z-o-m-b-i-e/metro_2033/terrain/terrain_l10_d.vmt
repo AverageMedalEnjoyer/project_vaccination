@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/terrain/terrain_l10_d"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/terrain/terrain_l10_d_norm"
+	"$surfaceprop" "dirt"
+}
