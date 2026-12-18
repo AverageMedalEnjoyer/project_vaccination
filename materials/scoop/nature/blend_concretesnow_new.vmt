@@ -1,0 +1,11 @@
+
+
+"worldvertextransition"
+{
+	"$basetexture" "Nature/snowfloor002a"
+	"$basetexture2" "concrete\concretefloor033a"
+	"$surfaceprop" "snow"
+	"$surfaceprop2" "concrete"
+	"$blendmodulatetexture" "nature/blendtexture01"
+	"%tooltexture" "Nature/snowfloor002a"
+}

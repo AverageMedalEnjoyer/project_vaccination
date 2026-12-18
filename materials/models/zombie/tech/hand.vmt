@@ -1,0 +1,29 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\zombie\tech\hand"
+        "$bumpmap"      "models\zombie\tech\hand_n"
+
+
+        "$phong" "1"
+//	"$phongexponent" "4"	    
+        "$phongboost"		"0.6"        
+	"$phongfresnelranges"	"[.05 .25 1]"         
+        "$nocull"	1	 
+
+       
+         "$phongexponenttexture"	"models\zombie\tech\hand_s"
+        "$phongalbedotint" "1"
+
+	"$normalmapalphaenvmapmask" "1"
+        "$model" "1"	
+        				
+        "$rimlight" "1"						
+	"$rimlightexponent" "8"				
+	"$rimlightboost" "0.2"
+	"$rimmask" "1"							
+
+}
+ 
+
+        

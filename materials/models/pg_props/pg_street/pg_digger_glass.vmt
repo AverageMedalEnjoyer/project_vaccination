@@ -1,0 +1,18 @@
+"vertexlitgeneric"
+{
+
+	"$baseTexture" "models\PG_props\pg_street/pg_digger_glass"
+	"$bumpmap" "models\PG_props\pg_street/pg_digger_glass_bump"
+	"$envmap"  "env_cubemap"
+        "$normalmapalphaenvmapmask" "1"
+        "$surfaceprop" "glass"
+	"$translucent" 1
+	"$alpha" "1"
+	"$nocull" 1
+	"$model" 1
+
+
+
+
+}
+

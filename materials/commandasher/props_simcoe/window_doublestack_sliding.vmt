@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Commandasher/Props_Simcoe/Window_DoubleStack_Sliding"
+	"$nodecal" 1
+	"$nolod" 1
+}

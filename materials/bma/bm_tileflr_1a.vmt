@@ -1,0 +1,15 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "bma/bm_tileflr_1a_d"
+	"$surfaceprop" "tile"
+	"%keywords" "black,mesa"
+	"$bumpmap"	"bma/bm_floor2a_n"
+
+	"$envmap"		"env_cubemap"
+	"$envmapmask" "bma/bm_tileflr_1a_s"
+	"$envmapcontrast" "1"
+	"$envmaptint" "[1 1 1]"
+	"$envmapsaturation" "[1 1 1]"
+}
+
+

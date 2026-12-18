@@ -1,0 +1,18 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models\PG_props\pg_forest\pg_mountain"
+	"$bumpmap" "models\PG_props\pg_forest\pg_mountain_bump"
+	"$model" "1"
+
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost"	"4"
+	"$phongfresnelranges"	"[0.05 0.5 1]"
+
+	
+	$rimlight               1
+	$rimlightexponent       0.2
+	$rimlightboost          0.2	
+
+
+}

@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_tv_m_01"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_tv_m_01_norm"
+	"$translucent" 1
+	"$nocull" 1
+	"$crackmaterial" "glass/offwndwb_break"
+}

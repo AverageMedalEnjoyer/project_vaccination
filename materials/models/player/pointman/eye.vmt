@@ -1,0 +1,19 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\player\pointman\eye"
+        "$bumpmap"      "models\player\pointman\eye_n"
+
+
+        "$phong" "1"
+//	"$phongexponent" "4"	    
+        "$phongboost"		"0.6"        
+	"$phongfresnelranges"	"[.05 .25 1]"         
+       // "$nocull"	1	 
+
+       
+
+}
+ 
+
+        

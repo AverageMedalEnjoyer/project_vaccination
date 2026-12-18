@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/zombie/male/citizen_sheet4"
+	"$halflambert" 1
+}

@@ -1,0 +1,17 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\player\tech\glass2"
+
+
+     // Specularity
+        "$envmap" 			"env_cubemap"       
+	 
+
+      
+     // Transparency
+       "$translucent" 1
+}
+ 
+
+        

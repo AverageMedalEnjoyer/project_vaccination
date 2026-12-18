@@ -1,0 +1,8 @@
+"LightmappedGeneric" 
+
+{ 
+	"$basetexture" "decals\note4" 
+	"$decal" 1 
+	"$decalscale" 0.25 
+	"$translucent" 1 
+}

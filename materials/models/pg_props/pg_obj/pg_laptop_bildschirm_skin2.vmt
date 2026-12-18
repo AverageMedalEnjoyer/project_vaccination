@@ -1,0 +1,7 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models\PG_props\pg_obj/pg_laptop_bildschirm_skin2"
+	"$selfillum" 1
+        "$surfaceprop" "glass"
+	"$model" 1
+}

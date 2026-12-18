@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_mafony"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_mafony_norm"
+	"$surfaceprop" "plastic"
+}
+	

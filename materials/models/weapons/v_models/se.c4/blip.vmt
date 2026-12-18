@@ -1,0 +1,8 @@
+vertexLitGeneric
+{
+	"$baseTexture" "models\weapons\v_models\se.c4\blip4_spitz"
+	"$envmap" "env_cubemap"	
+	"$envmapmask" "models/weapons/v_models/se.c4/blip4_ref"
+	"$bumpmap" "models\weapons\v_models\se.c4\blip4_norm"
+	"$normalmapalphaenvmapmask" "1"
+}

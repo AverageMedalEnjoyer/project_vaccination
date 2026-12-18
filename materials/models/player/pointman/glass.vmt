@@ -1,0 +1,17 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\player\pointman\glass"
+						
+ 
+     // Specularity
+        "$envmap" 			"env_cubemap"       
+	 
+
+      
+     // Transparency
+       "$translucent" 1
+}
+ 
+
+        

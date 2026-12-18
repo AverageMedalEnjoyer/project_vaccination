@@ -1,0 +1,14 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "bma/bm_plasterwall_2e_d"
+	"$surfaceprop" "metal"
+	"%keywords" "black,mesa"
+
+//	"$envmap"		"env_cubemap"
+//	"$envmapmask" "bma/bm_metal_1_s"
+//	"$envmapcontrast" "1"
+//	"$envmaptint" "[1 1 1]"
+//	"$envmapsaturation" "[1 1 1]"
+}
+
+

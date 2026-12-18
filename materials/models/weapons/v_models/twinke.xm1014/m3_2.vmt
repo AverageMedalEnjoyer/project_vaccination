@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\weapons\v_models\twinke.xm1014\m3_stainless_2"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\weapons\v_models\twinke.xm1014\m3_stainless_ref"
+}
+
+

@@ -1,0 +1,9 @@
+vertexLitGeneric
+{
+	"$baseTexture" "models\weapons\v_models\planter\c4"
+	"$envmap" "env_cubemap"	
+	"$envmapmask" "models/weapons/v_models/planter/blip4_ref"
+	"$bumpmap" "models\weapons\v_models\planter\c4_light"
+	"$normalmapalphaenvmapmask" "1"
+	
+}

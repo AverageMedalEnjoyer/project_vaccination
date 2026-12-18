@@ -1,0 +1,9 @@
+"WorldVertexTransition"
+{
+	"$basetexture2" "nature/sand_b"
+	"$basetexture" "nature/sand_a"
+	"$surfaceprop" "dirt"
+	"$surfaceprop2" "dirt"
+	"$blendmodulatetexture" "nature/blendtexture01"
+	"%detailtype" 	"citygrass01"
+}

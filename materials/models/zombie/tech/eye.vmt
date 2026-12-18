@@ -1,0 +1,19 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\zombie\tech\eye"
+        "$bumpmap"      "models\zombie\tech\eye_n"
+
+
+        "$phong" "1"
+//	"$phongexponent" "4"	    
+        "$phongboost"		"0.2"        
+	"$phongfresnelranges"	"[.05 .25 1]"         
+        "$nocull"	1	 
+
+       
+        
+}
+ 
+
+        

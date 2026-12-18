@@ -1,0 +1,14 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "bma/bm_concrete_3a_d"
+	"$surfaceprop" "concrete"
+	"%keywords" "black,mesa"
+	"$bumpmap" "bma/bm_concrete_3a_n"
+
+//	"$envmap" "env_cubemap"
+//	"$envmapcontrast" "1"
+//	"$envmaptint" "[1 1 1]"
+//	"$envmapsaturation" "[1 1 1]"
+}
+
+

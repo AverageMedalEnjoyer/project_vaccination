@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\weapons\v_models\ope.kimono.590\shell"
+	"$bumpmap" "models\weapons\v_models\ope.kimono.590\shell_normal"
+	"$envmapmask" "models\weapons\v_models\ope.kimono.590\shell_ref"	
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+	"$envmaptint" "[.09 .09 .09]"
+}

@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "scoop/decals/silo_decal01"
+	"$decal"	1
+	"$decalscale" 1
+	"$translucent" 1
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/trees/trees_brunch_alpha"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}

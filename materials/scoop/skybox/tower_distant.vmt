@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "scoop/skybox/tower_distant"
+	$translucent 1
+}

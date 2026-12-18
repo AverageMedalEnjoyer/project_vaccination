@@ -1,0 +1,10 @@
+WorldVertexTransition
+{
+	"$basetexture" "bma/bm_dirt_1_d"
+	"$surfaceprop" "dirt"
+
+	"$basetexture2" "bma/bm_crack_1_d"
+	"$surfaceprop2" "rock"
+
+	"%tooltexture" "bma/bm_dirtcrack_blend"
+}

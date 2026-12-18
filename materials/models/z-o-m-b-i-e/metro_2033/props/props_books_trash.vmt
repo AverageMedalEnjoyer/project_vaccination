@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_books_trash"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_books_trash_norm"
+	"$surfaceprop" "paper"
+}

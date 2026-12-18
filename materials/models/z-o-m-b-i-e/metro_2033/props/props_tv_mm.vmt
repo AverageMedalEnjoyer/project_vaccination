@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_tv_mm"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_tv_mm_norm"
+	"$surfaceprop" "plastic"
+}

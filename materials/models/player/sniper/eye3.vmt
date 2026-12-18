@@ -1,0 +1,25 @@
+
+VertexLitGeneric
+{
+	"$basetexture"	"models\player\sniper\eye3"
+        "$bumpmap"      "models\player\assault\eye_n"
+
+
+        "$phong" "1"
+//	"$phongexponent" "4"	    
+        "$phongboost"		"0.3"        
+	"$phongfresnelranges"	"[.05 .25 1]"         
+       // "$nocull"	1	 
+
+       
+
+        				
+        "$rimlight" "1"						
+	"$rimlightexponent" "8"				
+	"$rimlightboost" "0.2"
+	"$rimmask" "1"							
+
+}
+ 
+
+        

@@ -1,0 +1,15 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "bma/bm_plt01_d"
+	"$surfaceprop" "metal"
+	"%keywords" "black,mesa"
+	"$bumpmap"	"bma/bm_plt01_n"
+	"$envmapmask" "bma/bm_plt01_s"
+
+	"$envmap"		"env_cubemap"
+	"$envmapcontrast" "1"
+	"$envmaptint" "[1 1 1]"
+	"$envmapsaturation" "[1 1 1]"
+}
+
+

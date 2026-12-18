@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/grnd/grnd_stones_01"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/grnd/grnd_stones_01_norm"
+	"$surfaceprop" "rock"
+	"$detail" "z-o-m-b-i-e/STALKER/detail/detail_rocks_det1"
+	"$detailscale" "9.00"
+	"$detailblendfactor" "1.0"
+	"$detailblendmode" "0"
+}

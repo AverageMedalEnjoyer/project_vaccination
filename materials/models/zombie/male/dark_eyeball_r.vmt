@@ -1,0 +1,6 @@
+"eyes"
+{
+	"$basetexture" "models/zombie/male/eyeball_r"
+	"$iris" "models/zombie/male/pupil_r"
+	"$halflambert" 1
+}

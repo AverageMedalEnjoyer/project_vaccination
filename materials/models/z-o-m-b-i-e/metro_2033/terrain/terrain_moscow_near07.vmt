@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/terrain/terrain_moscow_near07"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/terrain/terrain_moscow_near07_norm"
+	"$surfaceprop" "dirt"
+}

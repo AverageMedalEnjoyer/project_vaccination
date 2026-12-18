@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "nature/rock_c"
+	"$bumpmap2" "nature/rock_c_normal"
+}

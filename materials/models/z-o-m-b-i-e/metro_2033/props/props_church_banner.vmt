@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_church_banner"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_church_banner_norm"
+	"$surfaceprop" "carpet"
+}
+	

@@ -1,0 +1,15 @@
+"vertexlitgeneric"
+{
+
+	"$baseTexture" "models\PG_props\pg_hospital/pg_Patiententrage_rad"
+        "$surfaceprop" "metal
+	"$translucent" 1
+	"$alpha" "1"
+	//"$nocull" 1
+	"$model" 1
+
+
+
+
+}
+

@@ -1,0 +1,5 @@
+"Teeth"
+{
+	"$basetexture" "models/zombie/male/mouth"
+	"$model" 1
+}

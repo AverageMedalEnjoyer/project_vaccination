@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_drug"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_drug_norm"
+	"$surfaceprop" "paper"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+

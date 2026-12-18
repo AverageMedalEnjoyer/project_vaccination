@@ -1,0 +1,21 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "bma/bm_rocksmooth_d"
+	"$surfaceprop" "concrete"
+	"%keywords" "black,mesa"
+	"$bumpmap"	"bma/bm_cliff_1_ssbump"
+	"$ssbump"	"1"
+
+$detail detail\rock_detail_01
+$detailscale 11
+$detailblendfactor 1
+$detailblendmode 0
+
+//	"$envmap"		"env_cubemap"
+//	"$envmapmask" "bma/bm_cretebase_s"
+//	"$envmapcontrast" "1"
+//	"$envmaptint" "[1 1 1]"
+//	"$envmapsaturation" "[1 1 1]"
+}
+
+

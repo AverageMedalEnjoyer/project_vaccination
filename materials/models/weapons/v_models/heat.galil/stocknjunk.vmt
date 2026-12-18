@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_models/heat.galil/stocknjunk"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\weapons\v_models\heat.galil\stocknjunk_ref" 
+}

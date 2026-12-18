@@ -1,0 +1,14 @@
+WorldVertexTransition
+{
+	"$basetexture" "bma/bm_dirt_1_d"
+	"$surfaceprop" "dirt"
+	"$bumpmap" "bma/bm_dirt_n"
+
+	"$basetexture2" "bma/bm_cliff_1_d"
+	"$surfaceprop2" "rock"
+	"$bumpmap2"	"bma/bm_cliff_1_n"
+
+//$seamless_scale 0.003
+
+	"%tooltexture" "bma/bm_dirtcliff_blend"
+}

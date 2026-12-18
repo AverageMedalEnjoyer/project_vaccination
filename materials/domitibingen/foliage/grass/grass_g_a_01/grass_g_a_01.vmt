@@ -1,0 +1,24 @@
+"VertexLitGeneric"
+{
+
+	$basetexture "domitibingen/Foliage/Grass/Grass_g_a_01/grass_385"
+$model "1"
+$alphatest "1"
+"$treesway" "1" 
+"$treeswayfalloffexp" "5" 
+"$treeswayheight" "64" 
+"$treeswayradius" "60" 
+"$treeswayscrumblefalloffexp" "1" 
+"$treeswayscrumblefrequency" "2" 
+"$treeswayscrumblespeed" "1" 
+"$treeswayscrumblestrength" "0.01" 
+"$treeswayspeed" "50" 
+"$treeswayspeedhighwindmultiplier" "0" 
+"$treeswayspeedlerpend" "2.0" 
+"$treeswayspeedlerpstart" "1.0" 
+"$treeswaystartheight" ".1" 
+"$treeswaystartradius" "0.5" 
+"$treeswaystrength" "0.2"
+
+	 $nocull "1"
+}
