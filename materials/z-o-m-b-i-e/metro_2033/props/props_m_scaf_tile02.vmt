@@ -1,0 +1,11 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_m_scaf_tile02"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_m_scaf_tile02_norm"
+	"$surfaceprop" "metalgrate"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+
+	

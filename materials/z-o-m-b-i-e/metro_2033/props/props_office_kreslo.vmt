@@ -1,0 +1,8 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_office_kreslo"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_office_kreslo_norm"
+	"$surfaceprop" "carpet"
+}
+
+	

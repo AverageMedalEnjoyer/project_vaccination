@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_kov_dorozka"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_kov_dorozka_norm"
+	"$surfaceprop" "carpet"
+}

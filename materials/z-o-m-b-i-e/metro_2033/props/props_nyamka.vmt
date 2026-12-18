@@ -1,0 +1,10 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/props/props_nyamka"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/props/props_nyamka_norm"
+	"$surfaceprop" "default"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+	
