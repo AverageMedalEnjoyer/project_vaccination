@@ -1,0 +1,9 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/ui/ui_maska_d_1"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/ui/ui_maska_d_1_norm"
+	"$surfaceprop" "glass"
+	"$translucent" "1"
+	"$nocull" 1
+	"$crackmaterial" "glass/offwndwb_break"
+}

@@ -1,0 +1,13 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/floor/floor_asphalt_01"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/floor/floor_asphalt_01_norm"
+	"$surfaceprop" "concrete"
+	"$detail" "z-o-m-b-i-e/metro_2033/det/det_asvalt"
+	"$detailscale" "6.00"
+	"$detailblendfactor" "1.0"
+	"$detailblendmode" "0"
+}
+	
+	
+	

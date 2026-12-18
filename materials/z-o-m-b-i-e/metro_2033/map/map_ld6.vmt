@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/map/map_ld6"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/map/map_ld6_norm"
+	"$surfaceprop" "paper"
+}

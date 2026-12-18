@@ -1,0 +1,9 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/ui/ui_survival"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+
+	

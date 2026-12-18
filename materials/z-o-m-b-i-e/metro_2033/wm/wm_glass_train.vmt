@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/wm/wm_glass_train"
+	"$surfaceprop" "glass"
+	"$translucent" "1"
+}

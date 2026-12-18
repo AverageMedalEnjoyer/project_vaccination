@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/background/background_buildings"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/background/background_buildings_norm"
+	"$surfaceprop" "concrete"
+}
+	

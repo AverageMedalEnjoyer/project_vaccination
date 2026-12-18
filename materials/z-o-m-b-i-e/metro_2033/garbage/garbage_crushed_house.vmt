@@ -1,0 +1,10 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/garbage/garbage_crushed_house"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/garbage/garbage_crushed_house_norm"
+	"$surfaceprop" "dirt"
+	"$detail" "z-o-m-b-i-e/STALKER/detail/detail_dirt_det1"
+	"$detailscale" "9.00"
+	"$detailblendfactor" "1.0"
+	"$detailblendmode" "0"
+}

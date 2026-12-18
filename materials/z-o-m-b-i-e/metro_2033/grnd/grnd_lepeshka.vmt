@@ -1,0 +1,10 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/grnd/grnd_lepeshka"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/grnd/grnd_lepeshka_norm"
+	"$decal" "1" 
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+	

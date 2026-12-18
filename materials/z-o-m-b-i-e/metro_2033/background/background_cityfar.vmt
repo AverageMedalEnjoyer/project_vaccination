@@ -1,0 +1,10 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/background/background_cityfar"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/background/background_cityfar_norm"
+	"$surfaceprop" "concrete"
+	"$nocull" 1
+	"$nodecal" "1"
+	"$translucent" "1"
+}
+	

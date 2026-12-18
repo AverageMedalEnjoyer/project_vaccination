@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/garbage/garbage_kamni"
+	"$bumpmap" "z-o-m-b-i-e/metro_2033/garbage/garbage_kamni_norm"
+	"$translucent"
+}

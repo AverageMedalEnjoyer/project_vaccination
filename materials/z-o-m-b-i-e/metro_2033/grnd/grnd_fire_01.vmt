@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$baseTexture" "z-o-m-b-i-e/metro_2033/garbage/grnd_fire_01"
+	//"$bumpmap" "z-o-m-b-i-e/metro_2033/garbage/grnd_fire_01_norm"
+	"$translucent"
+}
