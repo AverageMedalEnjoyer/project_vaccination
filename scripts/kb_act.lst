@@ -37,6 +37,7 @@
 "blank"			"#Valve_Miscellaneous_Title"
 "blank"			"=========================="
 "jpeg"					"#Valve_Take_Screen_Shot"
+"thirdperson_shoulder"	"Shoulder camera (right / left / off)"
 "+showscores"			"#Valve_Display_Scores"
 "impulse 201"			"#Valve_Spray_Logo"
 "pause"					"#Valve_Pause_Game"
