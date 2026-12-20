@@ -430,6 +430,48 @@
 		"NumericInputOnly"		"0"
 		"unicode"		"0"
 	}
+
+	"SwayLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"SwayLabel"
+		"xpos"		"32"
+		"ypos"		"136"
+		"wide"		"250"
+		"tall"		"48"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"#CC_OPTIONS_SWAY"
+		"textAlignment"		"north-west"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"font"		"MenuTitle"
+	}
+
+	"SwayToggle"
+	{
+		"ControlName"		"ComboBox"
+		"fieldName"		"SwayToggle"
+		"xpos"		"32"
+		"ypos"		"160"
+		"wide"		"150"
+		"tall"		"24"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"RoundedCorners"		"15"
+		"pin_corner_to_sibling"		"0"
+		"pin_to_sibling_corner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"		"0"
+		"textHidden"		"0"
+		"editable"		"0"
+		"maxchars"		"-1"
+		"NumericInputOnly"		"0"
+		"unicode"		"0"
+	}
 	
 	//model stuff
 	
