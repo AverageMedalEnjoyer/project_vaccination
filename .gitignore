@@ -69,6 +69,8 @@ Testing/
 
 # --- Files the game writes while running ---
 cfg/config.cfg
+cfg/serveroptions.cfg
+cfg/directconnect.cfg
 cfg/video.txt
 cfg/server_blacklist.txt
 cfg/banned_*.cfg
