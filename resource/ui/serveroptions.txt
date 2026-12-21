@@ -4,8 +4,11 @@
 	{
 		"Level"		"csv_neighbourhood"
 		"Connection"		"0"
-		"difficulty"		"1"
+		"difficulty"		"3"
 		"Bots"		"1"
 		"hostname"		"CURE FTW"
+		"maxplayers"		"17"
+		"FriendlyFire"		"0"
+		"SteamNetworking"		"1"
 	}
 }
