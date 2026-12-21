@@ -2,7 +2,7 @@
 {
 	"Settings"
 	{
-		"Level"		"cbe_trainstation"
+		"Level"		"csv_neighbourhood"
 		"Connection"		"0"
 		"difficulty"		"1"
 		"Bots"		"1"
