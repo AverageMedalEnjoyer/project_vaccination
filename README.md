@@ -26,6 +26,11 @@ original release's content:
 - `resource\modevents.res` is the original's event list plus two events the 2025 HL2MP
   code uses (`teamplay_round_start`, `spec_target_updated`).
 
+The survivors' third-person animations in `models\xdreanims` are not the original's. They
+come from xdshot's Workshop port "[xdR] csgo anims" (Steam Workshop 3302169060; the
+motions are Valve's). The shotgun shell motions in `ct_slot_047.mdl` were edited, and the
+`models\player\cure_*.mdl` survivor models were changed to include both files.
+
 `gameinfo.txt` searches this folder first, then the HL2 content from Source SDK Base 2013
 Multiplayer, then loose HL2 files. That resolves every file the same way the original's
 search order did. The original mounted its pack ahead of the HL2 packs, and the only
