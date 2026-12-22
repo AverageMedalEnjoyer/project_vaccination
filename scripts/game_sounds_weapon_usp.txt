@@ -6,18 +6,12 @@
 	"CompatibilityAttenuation"	"ATTN_NORM"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/usp/usp_unsil-1.wav"
-}
-
-"Weapon_USP.SilencedShot"
-{
-	"channel"		"CHAN_ITEM"
-	"volume"		"1.0"
-	"CompatibilityAttenuation"	"ATTN_IDLE"
-	"pitch"		"PITCH_NORM"
-	
-	"wave"			")weapons/usp/usp1.wav"
-	
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/usp/usp_unsilenced_01.wav"
+		"wave"	")weapons/csgo/usp/usp_unsilenced_02.wav"
+		"wave"	")weapons/csgo/usp/usp_unsilenced_03.wav"
+	}
 }
 
 "Weapon_USP.DetachSilencer"
@@ -31,17 +25,6 @@
 	
 }
 
-"Weapon_USP.AttachSilencer"
-{
-	"channel"		"CHAN_ITEM"
-	"volume"		"1.0"
-	"CompatibilityAttenuation"	"1.0"
-	"pitch"			"95,105"
-
-	"wave"			"weapons/usp/usp_silencer_on.wav"
-	
-}
-
 "Weapon_USP.Clipout"
 {
 	"channel"		"CHAN_ITEM"
@@ -49,7 +32,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/usp/usp_clipout.wav"
+	"wave"			"weapons/csgo/usp/usp_clipout.wav"
 	
 }
 
@@ -60,7 +43,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/usp/usp_clipin.wav"
+	"wave"			"weapons/csgo/usp/usp_clipin.wav"
 	
 }
 
@@ -71,7 +54,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/usp/usp_sliderelease.wav"
+	"wave"			"weapons/csgo/usp/usp_sliderelease.wav"
 	
 }
 
@@ -82,7 +65,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/usp/usp_slideback.wav"
+	"wave"			"weapons/csgo/usp/usp_slideback.wav"
 	
 }
 

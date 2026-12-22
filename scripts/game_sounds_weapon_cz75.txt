@@ -6,7 +6,12 @@
 	"CompatibilityAttenuation"	"ATTN_NORM"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/p228/p228-1.wav"
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/cz75a/cz75_01.wav"
+		"wave"	")weapons/csgo/cz75a/cz75_02.wav"
+		"wave"	")weapons/csgo/cz75a/cz75_03.wav"
+	}
 }
 
 "Weapon_p228.clipout"
@@ -16,7 +21,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\p228\clipout.wav"
+	"wave"			"weapons/csgo/p250/p250_clipout.wav"
 	
 }
 
@@ -27,7 +32,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\p228\clipin.wav" 
+	"wave"			"weapons/csgo/p250/p250_clipin.wav" 
 }
 
 "Weapon_p228.slideback"
@@ -37,7 +42,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\p228\slideback.wav"
+	"wave"			"weapons/csgo/p250/p250_slideback.wav"
 	
 }
 
@@ -48,7 +53,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\p228\slideforward.wav"
+	"wave"			"weapons/csgo/p250/p250_sliderelease.wav"
 	
 }
 
@@ -59,6 +64,6 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\p228\sliderelease.wav"
+	"wave"			"weapons/csgo/p250/p250_sliderelease.wav"
 	
 }

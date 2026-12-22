@@ -6,7 +6,7 @@
 	"CompatibilityAttenuation"	"ATTN_NORM"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/fiveseven/fiveseven-1.wav"
+	"wave"			")weapons/csgo/fiveseven/fiveseven_01.wav"
 }
 
 "Weapon_FiveSeven.Clipout"
@@ -16,7 +16,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/fiveseven/fiveseven_clipout.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_clipout.wav"
 }
 
 "Weapon_FiveSeven.Clipin"
@@ -36,7 +36,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/fiveseven/fiveseven_sliderelease.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_sliderelease.wav"
 }
 
 "Weapon_FiveSeven.Slidepull"
@@ -75,7 +75,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\Fiveseven\clipin1.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_clipin1.wav"
 }
 "Weapon_Fiveseven.clipin2"
 {
@@ -84,7 +84,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\Fiveseven\clipin2.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_clipin2.wav"
 }
 "Weapon_Fiveseven.clipout"
 {
@@ -93,7 +93,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\Fiveseven\clipout.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_clipout.wav"
 }
 "Weapon_Fiveseven.sliderelease"
 {
@@ -102,7 +102,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\Fiveseven\slideforward.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_sliderelease.wav"
 }
 "Weapon_Fiveseven.slideforward"
 {
@@ -111,5 +111,5 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons\Fiveseven\slideforward.wav"
+	"wave"			"weapons/csgo/fiveseven/fiveseven_sliderelease.wav"
 }

@@ -6,7 +6,7 @@
 	"CompatibilityAttenuation"	"0.48"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/m3/m3-1.wav"
+	"wave"			")weapons/csgo/nova/nova_shot_pump.wav"
 }
 
 
@@ -18,7 +18,13 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/m3/insertshell.wav"
+	"rndwave"
+	{
+		"wave"	"weapons/csgo/nova/nova_insertshell_01.wav"
+		"wave"	"weapons/csgo/nova/nova_insertshell_02.wav"
+		"wave"	"weapons/csgo/nova/nova_insertshell_03.wav"
+		"wave"	"weapons/csgo/nova/nova_insertshell_04.wav"
+	}
 }
 
 "Weapon_M3.Pump"
@@ -28,5 +34,5 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/m3/pump.wav"
+	"wave"			"weapons/csgo/nova/nova_pump.wav"
 }

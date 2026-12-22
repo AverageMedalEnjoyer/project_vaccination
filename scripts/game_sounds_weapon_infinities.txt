@@ -6,17 +6,13 @@
 	"CompatibilityAttenuation"	"ATTN_NORM"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/elite/elite-1.wav"
-}
-
-"Weapon_ELITE.Reloadstart"
-{
-	"channel"		"CHAN_ITEM"
-	"volume"		"1.0"
-	"CompatibilityAttenuation"	"1.0"
-	"pitch"		"PITCH_NORM"
-
-	"wave"			"weapons/elite/elite_reloadstart.wav" 
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/elite/elites_01.wav"
+		"wave"	")weapons/csgo/elite/elites_02.wav"
+		"wave"	")weapons/csgo/elite/elites_03.wav"
+		"wave"	")weapons/csgo/elite/elites_04.wav"
+	}
 }
 
 "Weapon_ELITE.Lclipin"
@@ -26,7 +22,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/elite/elite_leftclipin.wav" 
+	"wave"			"weapons/csgo/elite/elite_leftclipin.wav" 
 }
 
 "Weapon_ELITE.Clipout"
@@ -36,7 +32,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/elite/elite_clipout.wav" 
+	"wave"			"weapons/csgo/elite/elite_clipout.wav" 
 }
 
 "Weapon_ELITE.Sliderelease"
@@ -46,7 +42,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/elite/elite_sliderelease.wav" 
+	"wave"			"weapons/csgo/elite/elite_sliderelease.wav" 
 }
 
 
@@ -57,7 +53,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/elite/elite_rightclipin.wav" 
+	"wave"			"weapons/csgo/elite/elite_rightclipin.wav" 
 }
 
 "Weapon_ELITE.Deploy"
@@ -67,18 +63,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/elite/elite_deploy.wav" 
-}
-
-"Weapon_ELITE.Reloadstart"
-{
-	"channel"		"CHAN_ITEM"
-	"volume"		"1.0"
-	"CompatibilityAttenuation"	"1.0"
-	"pitch"			"PITCH_NORM"
-
-	"wave"			"weapons\elite\shh.wav"
-	
+	"wave"			"weapons/csgo/elite/elite_draw.wav" 
 }
 
 "Weapon_ELITE.magouts"
@@ -88,7 +73,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\elite\magouts.wav"
+	"wave"			"weapons/csgo/elite/elite_clipout.wav"
 	
 }
 
@@ -99,7 +84,11 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\elite\magins.wav"
+	"rndwave"
+	{
+		"wave"	"weapons/csgo/elite/elite_leftclipin.wav"
+		"wave"	"weapons/csgo/elite/elite_rightclipin.wav"
+	}
 	
 }
 
@@ -110,6 +99,6 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons\elite\slides.wav"
+	"wave"			"weapons/csgo/elite/elite_sliderelease.wav"
 	
 }

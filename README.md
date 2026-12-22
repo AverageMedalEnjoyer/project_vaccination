@@ -31,6 +31,12 @@ come from xdshot's Workshop port "[xdR] csgo anims" (Steam Workshop 3302169060; 
 motions are Valve's). The shotgun shell motions in `ct_slot_047.mdl` were edited, and the
 `models\player\cure_*.mdl` survivor models were changed to include both files.
 
+The guns, grenades, bomb and planters use CS:GO's sounds (Valve's), in
+`sound\weapons\csgo`. They were copied from the Garry's Mod addon "[ArcCW] Gunsmith
+Offensive" (Steam Workshop 2257255110), and some were cut or joined to fit. The
+`scripts\game_sounds_weapon_*.txt` files were changed to use them. The original's sounds
+for these weapons were removed; the knife still uses its own.
+
 `gameinfo.txt` searches this folder first, then the HL2 content from Source SDK Base 2013
 Multiplayer, then loose HL2 files. That resolves every file the same way the original's
 search order did. The original mounted its pack ahead of the HL2 packs, and the only

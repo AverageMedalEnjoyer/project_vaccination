@@ -6,7 +6,7 @@
 	"CompatibilityAttenuation"	"0.52"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/xm1014/xm1014-1.wav"
+	"wave"			")weapons/csgo/xm1014/xm1014-1.wav"
 }
 
 "Weapon_XM1014.InsertShell"
@@ -16,7 +16,12 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/xm1014/xm1014_insertshell.wav"
+	"rndwave"
+	{
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_01.wav"
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_02.wav"
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_03.wav"
+	}
 }
 
 "Weapon_xm1014.cock"
@@ -26,7 +31,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/xm1014/xm_cock.wav"
+	"wave"			"weapons/csgo/galilar/galil_bolt.wav"
 }
 
 "Weapon_xm1014.insert"
@@ -36,5 +41,10 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"95,105"
 
-	"wave"			"weapons/xm1014/xm_insert.wav"
+	"rndwave"
+	{
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_01.wav"
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_02.wav"
+		"wave"	"weapons/csgo/xm1014/xm1014_insertshell_03.wav"
+	}
 }

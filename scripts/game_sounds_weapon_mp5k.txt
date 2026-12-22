@@ -6,7 +6,13 @@
 	"CompatibilityAttenuation"	"0.64"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/ump45/ump45-1.wav"
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/mp9/mp9_01.wav"
+		"wave"	")weapons/csgo/mp9/mp9_02.wav"
+		"wave"	")weapons/csgo/mp9/mp9_03.wav"
+		"wave"	")weapons/csgo/mp9/mp9_04.wav"
+	}
 }
 
 "Weapon_MP5k.Clipin"
@@ -16,7 +22,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/ump45/clipin.wav"
+	"wave"			"weapons/csgo/mp9/mp9_clipin.wav"
 }
 
 "Weapon_MP5k.Clipout"
@@ -26,7 +32,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/ump45/clipout.wav"
+	"wave"			"weapons/csgo/mp9/mp9_clipout.wav"
 }
 
 "Weapon_MP5k.Boltback"
@@ -36,7 +42,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/ump45/boltback.wav"
+	"wave"			"weapons/csgo/mp9/mp9_boltback.wav"
 }
 
 "Weapon_MP5k.Boltforward"
@@ -46,5 +52,5 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/ump45/boltforward.wav"
+	"wave"			"weapons/csgo/mp9/mp9_boltforward.wav"
 }

@@ -6,7 +6,12 @@
 	"CompatibilityAttenuation"	"0.40"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			")weapons/g3sg1/g3sg1-1.wav"
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/g3sg1/g3sg1_01.wav"
+		"wave"	")weapons/csgo/g3sg1/g3sg1_02.wav"
+		"wave"	")weapons/csgo/g3sg1/g3sg1_03.wav"
+	}
 }
 
 "Weapon_PSG_1.Boltpull1"
@@ -16,7 +21,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_boltpull1.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_slideback.wav" 
 }
 
 "Weapon_PSG_1.Boltpull2"
@@ -26,7 +31,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_boltpull2.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_slidelock.wav" 
 }
 
 "Weapon_PSG_1.Clipout"
@@ -36,7 +41,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_clipout.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_clipout.wav" 
 }
 "Weapon_PSG_1.Clipin"
 {
@@ -45,7 +50,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_clipin.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_clipin.wav" 
 }
 "Weapon_PSG_1.Boltrelease"
 {
@@ -54,7 +59,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_boltrelease.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_slideforward.wav" 
 }
 "Weapon_PSG_1.Draw"
 {
@@ -63,5 +68,5 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/g3sg1/psg_1_draw.wav" 
+	"wave"			"weapons/csgo/g3sg1/g3sg1_draw.wav" 
 }

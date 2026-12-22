@@ -4,7 +4,7 @@
 	"volume"		"1"
 	"CompatibilityAttenuation"	"1.0"
 
-	"wave"			"weapons/c4/c4_disarm.wav"
+	"wave"			")weapons/csgo/c4/c4_disarmstart.wav"
 }
 
 "c4.disarmfinish"
@@ -13,7 +13,7 @@
 	"volume"		"1"
 	"CompatibilityAttenuation"	"1.0"
 
-	"wave"			"weapons/c4/c4_disarm.wav"
+	"wave"			")weapons/csgo/c4/c4_disarmfinish.wav"
 }
 
 "c4.click"
@@ -22,9 +22,18 @@
 	"volume"		"1"
 	"CompatibilityAttenuation"	"1.0"
 	"soundlevel"	"SNDLVL_85dB"
-	"pitch"		"80,110"
+	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/c4/c4_click.wav"
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/c4/key_press1.wav"
+		"wave"	")weapons/csgo/c4/key_press2.wav"
+		"wave"	")weapons/csgo/c4/key_press3.wav"
+		"wave"	")weapons/csgo/c4/key_press4.wav"
+		"wave"	")weapons/csgo/c4/key_press5.wav"
+		"wave"	")weapons/csgo/c4/key_press6.wav"
+		"wave"	")weapons/csgo/c4/key_press7.wav"
+	}
 }
 
 
@@ -34,7 +43,7 @@
 	"volume"		"1"
 	"CompatibilityAttenuation"	"1.0"
 
-	"wave"			"weapons/c4/c4_plant.wav"
+	"wave"			"weapons/csgo/c4/c4_plant.wav"
 }
 
 "C4.PlantSound"
@@ -43,5 +52,5 @@
 	"volume"	"VOL_NORM"
 	"CompatibilityAttenuation"	"1.0"
 
-	"wave"	"weapons/c4/c4_beep1.wav"
+	"wave"			"weapons/csgo/c4/c4_beep2.wav"
 }

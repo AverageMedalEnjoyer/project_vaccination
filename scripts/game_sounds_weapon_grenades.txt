@@ -5,7 +5,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons/pinpull.wav"
+	"wave"			"weapons/csgo/hegrenade/pinpull.wav"
 }
 
 "Flashbang.Explode"
@@ -52,7 +52,7 @@
 	"CompatibilityAttenuation"	"1.0"
 	"pitch"			"PITCH_NORM"
 
-	"wave"			"weapons/hegrenade/he_bounce-1.wav"
+	"wave"			")weapons/csgo/hegrenade/he_bounce-1.wav"
 }
 
 "BaseGrenade.Explode"
@@ -60,13 +60,13 @@
 	"channel"		"CHAN_WEAPON"
 	"volume"		"1"
 	"soundlevel"  	"SNDLVL_100dB"
-	"pitch"		"80,120"
+	"pitch"		"PITCH_NORM"
 
 	"rndwave"
 	{
-		"wave"	"^weapons/hegrenade/explode3.wav"
-		"wave"	"^weapons/hegrenade/explode4.wav"
-		"wave"	"^weapons/hegrenade/explode5.wav"
+		"wave"	"^weapons/csgo/hegrenade/hegrenade_detonate_01.wav"
+		"wave"	"^weapons/csgo/hegrenade/hegrenade_detonate_02.wav"
+		"wave"	"^weapons/csgo/hegrenade/hegrenade_detonate_03.wav"
 	}
 }
 
@@ -93,4 +93,19 @@
 
 	"wave"		"^weapons/smokegrenade/sg_explode.wav"
 		
+}
+
+"IncendiaryGrenade.Burst"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_90dB"
+	"pitch"			"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	"^weapons/csgo/incgrenade/inc_grenade_detonate_1.wav"
+		"wave"	"^weapons/csgo/incgrenade/inc_grenade_detonate_2.wav"
+		"wave"	"^weapons/csgo/incgrenade/inc_grenade_detonate_3.wav"
+	}
 }
