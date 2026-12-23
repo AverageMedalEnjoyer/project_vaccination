@@ -10,6 +10,10 @@ WeaponData
 		"yaw"		"1.516"	//the model is held turned a little to the side
 		"fov"		"0"
 		"pitch"		"-2.423"
+
+		// takes this much of the sideways movement out of the firing animation
+		"steady"	"0.7"
+		"steady_bone"	"v_weapon.m4_Parent"
 	}
 
 	//modders if your model is flipped change this value to 0
