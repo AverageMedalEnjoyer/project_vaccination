@@ -89,8 +89,7 @@ logs/
 replay/
 materials/temp/
 
-# Navigation graphs: the game builds a map's the first time it loads. The ones
-# already in the repository stay in it.
+# Navigation graphs: the game builds a map's the first time it loads.
 *.ain
 
 # Crash dumps
