@@ -85,6 +85,37 @@ voice_ban.dt
 textwindow_temp.html
 *.cache
 *.dem
+logs/
+replay/
+materials/temp/
+
+# Navigation graphs: the game builds a map's the first time it loads. The ones
+# already in the repository stay in it.
+*.ain
+
+# Crash dumps
+*.mdmp
+*.dmp
+
+# Unfinished and compressed map downloads
+*.ztmp
+*.bsp.bz2
+
+# --- Left behind by Hammer and the map compile tools ---
+*.vmx
+*.prt
+*.lin
+*.pts
+
+# --- Console scripts for testing ---
+cfg/vac_t_*.cfg
+
+# --- Editor and system files ---
+.vs/
+.vscode/
+.DS_Store
+[Dd]esktop.ini
+*~
 
 # --- Windows Explorer thumbnail caches (some shipped inside the original's pack) ---
 [Tt]humbs.db
