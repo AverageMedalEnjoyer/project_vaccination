@@ -1,0 +1,166 @@
+// Voice commands (Counter-Strike: Source's radio). As loud as Team Fortress 2's voice
+// commands, so they carry when they're played from the player who gives them.
+
+"Radio.NeedBackup"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/ct_backup.wav"
+}
+
+"Radio.CoverMe"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/ct_coverme.wav"
+}
+
+"Radio.GoGoGo"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/com_go.wav"
+}
+
+"Radio.StormFront"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/stormfront.wav"
+}
+
+"Radio.YouTakeThePoint"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/takepoint.wav"
+}
+
+"Radio.FollowMe"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/followme.wav"
+}
+
+"Radio.Affirmitive"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"rndwave"
+	{
+		"wave"		"radio/ct_affirm.wav"
+		"wave"		"radio/roger.wav"
+	}
+}
+
+"Radio.Negative"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/negative.wav"
+}
+
+"Radio.EnemySpotted"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/ct_enemys.wav"
+}
+
+"Radio.GetOutOfThere"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/blow.wav"
+}
+
+"Radio.EnemyDown"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/enemydown.wav"
+}
+
+"Radio.SectorClear"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/clear.wav"
+}
+
+"Radio.InPosition"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/ct_inpos.wav"
+}
+
+"Radio.ReportingIn"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/ct_reportingin.wav"
+}
+
+"Radio.ReportInTeam"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/com_reportin.wav"
+}
+
+"Radio.Regroup"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/regroup.wav"
+}
+
+"Radio.StickTogether"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/sticktog.wav"
+}
+
+"Radio.HoldPosition"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/position.wav"
+}
+
+"Radio.GetInPosition"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/com_getinpos.wav"
+}
+
+"Radio.TeamFallBack"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"soundlevel"	"SNDLVL_95dB"
+	"wave"			"radio/fallback.wav"
+}
