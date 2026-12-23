@@ -1,0 +1,82 @@
+// Hunting Rifle (a choice for Sniper, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"g3"
+	"BuiltRightHanded"		"1" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"Hunting Rifle"
+	"viewmodel"			"models/weapons/v_snip_hunting.mdl"
+	"playermodel"			"models/weapons/w_snip_hunting.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"15"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"huntingrifle"
+	//"secondary_ammo"		"None"
+
+	"weight"			"10"
+	"item_flags"			"0"
+	"damage"			"72"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_HuntingRifle.Single"
+		"special3"			"Default.Zoom"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"n"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"n"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"V"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-1 -14 -18"
+			Maxs	"38 9 1"
+		}
+		World
+		{
+			Mins	"-2 -30 -1"
+			Maxs	"2 9 9"
+		}
+	}
+}

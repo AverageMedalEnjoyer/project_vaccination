@@ -1,0 +1,82 @@
+// MAC-10 (a choice for Pointman, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"pistol"
+	"BuiltRightHanded"		"0" 
+	"OneHanded"			"1"	// third person: the other arm hangs free, except to reload
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"MAC-10"
+	"viewmodel"			"models/weapons/v_smg_mac10.mdl"
+	"playermodel"			"models/weapons/w_smg_mac10.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"30"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"mac10"
+	//"secondary_ammo"		"None"
+
+	"weight"			"5"
+	"item_flags"			"0"
+	"damage"			"27"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_MAC10.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"l"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"l"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"M"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"1 -5 -29"
+			Maxs	"19 9 -2"
+		}
+		World
+		{
+			Mins	"-1 -11 -7"
+			Maxs	"2 4 7"
+		}
+	}
+}

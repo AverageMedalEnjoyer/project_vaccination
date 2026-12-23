@@ -1,0 +1,17 @@
+// Aim down sights - values
+WeaponData
+{
+	IronSight
+	{
+		"forward"	"-1"
+		"right"		"6.136"
+		"up"		"0.717"
+		"roll"		"3.722"
+		"yaw"		"1.516"	//the model is held turned a little to the side
+		"fov"		"0"
+		"pitch"		"-2.423"
+	}
+
+	//modders if your model is flipped change this value to 0
+	"BuiltRightHanded"		"0" 
+}

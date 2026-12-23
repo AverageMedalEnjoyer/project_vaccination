@@ -1,0 +1,54 @@
+//SPAS-12
+"Weapon_SPAS12.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			")weapons/l4d2/spas12/shotgun_fire_1.wav"
+}
+
+"Weapon_SPAS12.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/spas12/autoshotgun_deploy_1.wav"
+}
+
+"Weapon_SPAS12.Boltback"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/spas12/autoshotgun_boltback.wav"
+}
+
+"Weapon_SPAS12.Boltforward"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/spas12/autoshotgun_boltforward.wav"
+}
+
+"Weapon_SPAS12.Insertshell"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	"weapons/l4d2/spas12/auto_shotgun_load_shell_2.wav"
+		"wave"	"weapons/l4d2/spas12/auto_shotgun_load_shell_4.wav"
+	}
+}

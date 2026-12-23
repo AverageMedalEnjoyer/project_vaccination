@@ -1,0 +1,81 @@
+// P90 (a choice for Pointman, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"p90"
+	"BuiltRightHanded"		"0" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"P90"
+	"viewmodel"			"models/weapons/v_smg_p90.mdl"
+	"playermodel"			"models/weapons/w_smg_p90.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"50"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"p90"
+	//"secondary_ammo"		"None"
+
+	"weight"			"5"
+	"item_flags"			"0"
+	"damage"			"26"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_P90.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"m"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"m"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"S"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"0 -2 -13"
+			Maxs	"19 8 -1"
+		}
+		World
+		{
+			Mins	"-1 -19 0"
+			Maxs	"2 5 10"
+		}
+	}
+}

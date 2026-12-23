@@ -1,0 +1,64 @@
+//MAG-7
+"Weapon_MAG7.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/mag7/mag7_01.wav"
+		"wave"	")weapons/csgo/mag7/mag7_02.wav"
+	}
+}
+
+"Weapon_MAG7.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/mag7/mag7_clipout.wav"
+}
+
+"Weapon_MAG7.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/mag7/mag7_clipin.wav"
+}
+
+"Weapon_MAG7.Pumpback"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/mag7/mag7_pump_back.wav"
+}
+
+"Weapon_MAG7.Pumpforward"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/mag7/mag7_pump_forward.wav"
+}
+
+"Weapon_MAG7.Draw"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/mag7/mag7_draw.wav"
+}

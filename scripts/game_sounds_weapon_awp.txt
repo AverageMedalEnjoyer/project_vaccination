@@ -1,0 +1,44 @@
+//AWP
+"Weapon_AWP.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/awp/awp_01.wav"
+		"wave"	")weapons/csgo/awp/awp_02.wav"
+	}
+}
+
+"Weapon_AWP.Bolt"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/awp/awp_bolt.wav"
+}
+
+"Weapon_AWP.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/awp/awp_clipout.wav"
+}
+
+"Weapon_AWP.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/awp/awp_clipin.wav"
+}

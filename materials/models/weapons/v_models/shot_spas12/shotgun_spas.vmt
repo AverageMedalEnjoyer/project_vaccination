@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_models/shot_spas12/shotgun_spas"
+	"$phong" "1"
+	"$phongexponenttexture" "models/weapons/v_models/shot_spas12/shotgun_spas_exp"
+	"$phongboost" "25"
+	"$phongfresnelranges" "[.1 .4 1]"
+	"$basemapalphaphongmask" "1"
+	"$basemapalphaenvmapmask" "1"
+	"$phongalbedotint" "1"
+	"$envmap" "env_cubemap"
+	"$envmapfresnel" "1"
+	"$envmaptint" "[.4 .4 .4]"
+}

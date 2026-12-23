@@ -17,10 +17,14 @@
 		"primary"
 		{
 			"item"	"weapon_m4super90"
+			"item"	"weapon_p90"
+			"item"	"weapon_mac10"
+			"item"	"weapon_spas12"
 		}
 		"secondary"
 		{
 			"item"	"weapon_elites"
+			"item"	"weapon_tec9"
 		}
 		"equipment"
 		{
@@ -33,10 +37,13 @@
 		"primary"
 		{
 			"item"	"weapon_mp5"
+			"item"	"weapon_m249"
+			"item"	"weapon_negev"
 		}
 		"secondary"
 		{
 			"item"	"weapon_glock"
+			"item"	"weapon_tec9"
 		}
 		"equipment"
 		{
@@ -50,10 +57,14 @@
 		{
 			"item"	"weapon_galil"
 			"item"	"weapon_ak47"
+			"item"	"weapon_m4a1"
+			"item"	"weapon_scar"
+			"item"	"weapon_famas"
 		}
 		"secondary"
 		{
 			"item"	"weapon_p228"
+			"item"	"weapon_deagle"
 		}
 		"equipment"
 		{
@@ -66,10 +77,14 @@
 		"primary"
 		{
 			"item"	"weapon_shotgun"
+			"item"	"weapon_ump45"
+			"item"	"weapon_mag7"
+			"item"	"weapon_chrome"
 		}
 		"secondary"
 		{
 			"item"	"weapon_glock"
+			"item"	"weapon_tec9"
 		}
 		"equipment"
 		{
@@ -82,10 +97,14 @@
 		"primary"
 		{
 			"item"	"weapon_g3sg1"
+			"item"	"weapon_awp"
+			"item"	"weapon_scout"
+			"item"	"weapon_huntingrifle"
 		}
 		"secondary"
 		{
 			"item"	"weapon_fiveseven"
+			"item"	"weapon_deagle"
 		}
 		"equipment"
 		{

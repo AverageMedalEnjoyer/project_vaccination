@@ -1,0 +1,44 @@
+//Chrome Shotgun
+"Weapon_Chrome.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			")weapons/l4d2/chrome/shotgun_fire_1.wav"
+}
+
+"Weapon_Chrome.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/chrome/shotgun_deploy_1.wav"
+}
+
+"Weapon_Chrome.Pump"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/chrome/shotgun_pump_1.wav"
+}
+
+"Weapon_Chrome.Insertshell"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	"weapons/l4d2/chrome/shotgun_load_shell_2.wav"
+		"wave"	"weapons/l4d2/chrome/shotgun_load_shell_4.wav"
+	}
+}

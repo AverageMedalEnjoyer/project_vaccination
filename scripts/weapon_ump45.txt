@@ -1,0 +1,81 @@
+// UMP-45 (a choice for Technician, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"ump45"
+	"BuiltRightHanded"		"0" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"UMP-45"
+	"viewmodel"			"models/weapons/v_smg_umpkm.mdl"
+	"playermodel"			"models/weapons/w_smg_umpkm.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"25"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"ump45"
+	//"secondary_ammo"		"None"
+
+	"weight"			"5"
+	"item_flags"			"0"
+	"damage"			"38"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_UMP.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"q"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"q"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"M"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"1 -1 -15"
+			Maxs	"27 10 -2"
+		}
+		World
+		{
+			Mins	"-1 -21 -8"
+			Maxs	"1 11 8"
+		}
+	}
+}

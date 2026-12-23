@@ -1,0 +1,81 @@
+// Chrome Shotgun (a choice for Technician, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"m3s90"
+	"BuiltRightHanded"		"1" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"Chrome Shotgun"
+	"viewmodel"			"models/weapons/v_shot_chrome.mdl"
+	"playermodel"			"models/weapons/w_shot_chrome.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"8"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"chrome"
+	//"secondary_ammo"		"None"
+
+	"weight"			"4"
+	"item_flags"			"0"
+	"damage"			"24"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_Chrome.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"B"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"B"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"J"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-4 -15 -13"
+			Maxs	"46 6 -2"
+		}
+		World
+		{
+			Mins	"-2 -33 -2"
+			Maxs	"3 12 7"
+		}
+	}
+}

@@ -1,0 +1,81 @@
+// Tec-9 (a choice for Support and Technician, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"pistol"
+	"BuiltRightHanded"		"1" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"Tec-9"
+	"viewmodel"			"models/weapons/v_pist_tec9.mdl"
+	"playermodel"			"models/weapons/w_pist_tec9.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"1"
+	"bucket_position"		"0"
+
+	"clip_size"			"24"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"tec9"
+	//"secondary_ammo"		"None"
+
+	"weight"			"7"
+	"item_flags"			"0"
+	"damage"			"32"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_TEC9.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"d"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"d"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"R"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-3 -20 -25"
+			Maxs	"28 11 -2"
+		}
+		World
+		{
+			Mins	"-1 -12 -3"
+			Maxs	"2 1 4"
+		}
+	}
+}

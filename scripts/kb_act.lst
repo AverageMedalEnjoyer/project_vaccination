@@ -15,6 +15,7 @@
 "+attack3"				"#CC_CMD_Melee"
 "+attack4"				"#CC_CMD_EQUIP"
 "+reload"				"#Valve_Reload_Weapon"
+"+alt1"					"#CC_CMD_FIREMODE"
 "+use"					"#Valve_Use_Items"
 "impulse 100"			"#Valve_Flashlight"
 "chooseclass"			"#CC_CMD_Class"

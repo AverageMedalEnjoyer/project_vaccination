@@ -4,7 +4,7 @@ WeaponData
 	IronSight
 	{
 		"forward"	"-1"
-		"right"		"4"
+		"right"		"3.98"
 		"up"		"1.25"
 		"roll"		"0"
 		"yaw"		"0" //dont use this (gun will rotate as you look up/down)

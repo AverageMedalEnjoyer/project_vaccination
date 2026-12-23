@@ -1,0 +1,87 @@
+//Negev
+"Weapon_Negev.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/negev/negev_01.wav"
+		"wave"	")weapons/csgo/negev/negev_02.wav"
+		"wave"	")weapons/csgo/negev/negev_03.wav"
+		"wave"	")weapons/csgo/negev/negev_04.wav"
+		"wave"	")weapons/csgo/negev/negev_05.wav"
+	}
+}
+
+"Weapon_Negev.Coverup"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_coverup.wav"
+}
+
+"Weapon_Negev.Boxout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_boxout.wav"
+}
+
+"Weapon_Negev.Boxin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_boxin.wav"
+}
+
+"Weapon_Negev.Chain"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_chain.wav"
+}
+
+"Weapon_Negev.Coverdown"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_coverdown.wav"
+}
+
+"Weapon_Negev.Pump"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_pump.wav"
+}
+
+"Weapon_Negev.Draw"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/negev/negev_draw.wav"
+}
