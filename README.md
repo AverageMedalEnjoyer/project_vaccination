@@ -37,6 +37,15 @@ Offensive" (Steam Workshop 2257255110), and some were cut or joined to fit. The
 `scripts\game_sounds_weapon_*.txt` files were changed to use them. The original's sounds
 for these weapons were removed; the knife still uses its own.
 
+The AK-47 is new. Its models and textures (`models\weapons\*_rif_ak47.*`,
+`materials\models\weapons\*\*rif_ak47`) are Counter-Strike: Source's, and its sounds are
+CS:GO's, from the same addon. Both are Valve's.
+
+`scripts\items\class_items.txt` is new too: it lists the weapons each class can pick from.
+
+`scripts\sights_weapon_p228.txt` and `sights_weapon_fiveseven.txt` were changed so their
+sights line up, and `sights_weapon_elites.txt` so the dual pistols lean together.
+
 `gameinfo.txt` searches this folder first, then the HL2 content from Source SDK Base 2013
 Multiplayer, then loose HL2 files. That resolves every file the same way the original's
 search order did. The original mounted its pack ahead of the HL2 packs, and the only

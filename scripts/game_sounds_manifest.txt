@@ -10,6 +10,7 @@ game_sounds_manifest
 	"precache_file"		"scripts/game_sounds_weapon_mp5k.txt"
 	"precache_file"		"scripts/game_sounds_weapon_usp.txt"
 	"precache_file"		"scripts/game_sounds_weapon_galil.txt"
+	"precache_file"		"scripts/game_sounds_weapon_ak47.txt"
 	"precache_file"		"scripts/game_sounds_weapon_cz75.txt"
 	"precache_file"		"scripts/game_sounds_weapon_m3.txt"
 	"precache_file"		"scripts/game_sounds_weapon_psg1.txt"

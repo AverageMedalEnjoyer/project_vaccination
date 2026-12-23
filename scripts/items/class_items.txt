@@ -1,0 +1,95 @@
+// The weapons each class can carry.
+//
+// One "item" line per weapon, by its script name (scripts/<name>.txt). The
+// first one in a list is what the class carries until the player picks another
+// in the class menu or CURE Options. A list with more than one weapon can be
+// clicked in both menus.
+//
+// A weapon has to belong in the slot it's listed under: "bucket" 0 in its
+// script for primary, 1 for secondary and 2 for equipment. Anything else is
+// skipped with a warning in the console. The server's file decides what players
+// really get. Changes are read when a map loads.
+
+"ClassItems"
+{
+	"pointman"
+	{
+		"primary"
+		{
+			"item"	"weapon_m4super90"
+		}
+		"secondary"
+		{
+			"item"	"weapon_elites"
+		}
+		"equipment"
+		{
+			"item"	"weapon_grenade"
+		}
+	}
+
+	"support"
+	{
+		"primary"
+		{
+			"item"	"weapon_mp5"
+		}
+		"secondary"
+		{
+			"item"	"weapon_glock"
+		}
+		"equipment"
+		{
+			"item"	"weapon_chestplanter"
+		}
+	}
+
+	"assault"
+	{
+		"primary"
+		{
+			"item"	"weapon_galil"
+			"item"	"weapon_ak47"
+		}
+		"secondary"
+		{
+			"item"	"weapon_p228"
+		}
+		"equipment"
+		{
+			"item"	"weapon_grenade"
+		}
+	}
+
+	"technician"
+	{
+		"primary"
+		{
+			"item"	"weapon_shotgun"
+		}
+		"secondary"
+		{
+			"item"	"weapon_glock"
+		}
+		"equipment"
+		{
+			"item"	"weapon_sentryplanter"
+		}
+	}
+
+	"sniper"
+	{
+		"primary"
+		{
+			"item"	"weapon_g3sg1"
+		}
+		"secondary"
+		{
+			"item"	"weapon_fiveseven"
+		}
+		"equipment"
+		{
+			"item"	"weapon_incendiary"
+		}
+	}
+}

@@ -562,7 +562,7 @@
 		"fieldName"		"PWeaponLabel"
 		"xpos"		"256"
 		"ypos"		"72"
-		"wide"		"100"
+		"wide"		"215"
 		"tall"		"48"
 		"autoResize"		"0"
 		"pinCorner"		"0"
@@ -603,7 +603,7 @@
 		"ControlName"		"ComboBox"
 		"fieldName"		"PSkinCombo"
 		"xpos"		"256"
-		"ypos"		"96"//"128"
+		"ypos"		"94"
 		"wide"		"150"
 		"tall"		"24"
 		"autoResize"		"0"
@@ -627,7 +627,7 @@
 		"ControlName"		  "CModelPanel"
 		"fieldName"		    "PrimaryWeapon"
 		"xpos"		"256"
-		"ypos"		"128"//"160"
+		"ypos"		"120"
 		"wide"		        "200"//"100"
 		"tall"		        "60"//"30"
 		"autoResize"		  "0"
@@ -692,8 +692,8 @@
 		"ControlName"		"Label"
 		"fieldName"		"SWeaponLabel"
 		"xpos"		"256"
-		"ypos"		"250"//"200"
-		"wide"		"100"
+		"ypos"		"190"
+		"wide"		"215"
 		"tall"		"48"
 		"autoResize"		"0"
 		"pinCorner"		"0"
@@ -734,7 +734,7 @@
 		"ControlName"		"ComboBox"
 		"fieldName"		"SSkinCombo"
 		"xpos"		"256"
-		"ypos"		"274"//"306"//"256"
+		"ypos"		"212"
 		"wide"		"150"
 		"tall"		"24"
 		"autoResize"		"0"
@@ -758,7 +758,7 @@
 		"ControlName"		  "CModelPanel"
 		"fieldName"		    "SecondaryWeapon"
 		"xpos"		        "256"
-		"ypos"		        "306"//"338"//"288"
+		"ypos"		        "238"
 		"wide"		        "160"//"80"
 		"tall"		        "60"//"30"
 		"autoResize"		  "0"
@@ -798,6 +798,91 @@
 
 			//Position in Z
 			"origin_z"        "-1.0"
+
+			//Camera position in X
+			"frame_origin_x"  "0.0"
+
+			//Camera position in Y
+			"frame_origin_y"  "0.0"
+
+			//Camera position in Z
+			"frame_origin_z"  "0.0"
+
+			//Choreography Scene File dir/name
+			"vcd"             ""
+
+			//Use spotlight? (lights up the model)
+			"spotlight"       "1"
+			
+		}
+
+	}
+
+	"EWeaponLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"EWeaponLabel"
+		"xpos"		"256"
+		"ypos"		"308"
+		"wide"		"215"
+		"tall"		"48"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"#CC_EWEAPON_SELECT"
+		"textAlignment"		"north-west"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"font"		"MenuTitle"
+	}
+
+	"EquipWeapon"
+	{
+		//Basic Panel settings
+		"ControlName"		  "CModelPanel"
+		"fieldName"		    "EquipWeapon"
+		"xpos"		        "256"
+		"ypos"		        "330"
+		"wide"		        "160"//"80"
+		"tall"		        "60"//"30"
+		"autoResize"		  "0"
+		"pinCorner"		    "0"
+		"visible"		      "1"
+		"enabled"		      "1"
+		"tabPosition"		  "0"
+		//"PaintBackgroundType"	"3"
+		//Model
+		//
+		//This contains information about the model in the panel
+		"model"
+		{
+			//The dir/name of the model (.MDL)
+			"modelname" 	"models/weapons/w_eq_fraggrenade.mdl"
+
+			//The dir/name of a 'HWMorph Model'
+			"modelname_hwm"   ""
+
+			//Skin number
+			"skin"            "0"
+
+			//Rotation in X
+			"angles_x"        "0.0"
+
+			//Rotation in Y
+			"angles_y"        "-90.0"
+
+			//Rotation in Z
+			"angles_z"        "0.0"
+
+			//Position in X
+			"origin_x"        "12.0"
+
+			//Position in Y
+			"origin_y"        "2.0"
+
+			//Position in Z
+			"origin_z"        "1.0"
 
 			//Camera position in X
 			"frame_origin_x"  "0.0"

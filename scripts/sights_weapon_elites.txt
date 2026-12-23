@@ -5,11 +5,22 @@ WeaponData
 	{
 		"forward"	".5"
 		"right"		"0"
-		"up"		"2"
-		"roll"		"-1.5"
+		"up"		"2.2"
+		"roll"		"0"
 		"yaw"		"0" //dont use this (gun will rotate as you look up/down)
 		"fov"		"0"
 		"pitch"		"0"
+		"tilt"		"25" //degrees each gun leans towards the other
+		"tilt_pitch"	"-3" //and turns, so the front sight sits in the rear one: down,
+		"tilt_yaw"	"2.6" //and outwards
+		"closer"	"1.6" //how far each gun moves towards the other
+		//evens up the right gun so it mirrors the left one (measured from the model)
+		"rightgun_forward"	"-0.248"
+		"rightgun_right"	"0.165"
+		"rightgun_up"		"0.523"
+		"rightgun_pitch"	"1.296"
+		"rightgun_yaw"		"1.576"
+		"rightgun_roll"		"1.358"
 	}
 	
 	//modders if your model is flipped change this value to 1
