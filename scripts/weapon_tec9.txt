@@ -4,6 +4,7 @@ WeaponData
 	//CSS stuff
 	"PlayerAnimationExtension" 	"pistol"
 	"BuiltRightHanded"		"1" 
+	"OneHanded"			"1"	// third person: the other arm hangs free, except to reload
 	"AllowFlipping"			"1"
 	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"Tec-9"

@@ -50,6 +50,10 @@
 	// For every bone of the arms: its size, place (x y z) and angles (pitch yaw roll) on the
 	// bone of the gun that carries it, then that bone. "mirrored" is for guns that were built
 	// for the left hand and are drawn mirrored.
+	//
+	// For a gun held in one hand though its animations use two: "left_away" moves the left
+	// arm out of view (forwards, left, up). It comes in to reload: "left_reload" says when it
+	// starts to, is there, starts to leave and is gone, as parts of that animation.
 	"skeletons"
 	{
 		"bomb"
@@ -465,6 +469,8 @@
 		}
 		"tec9"
 		{
+			"left_away"	"-4 5 -11"
+			"left_reload"	"0 0.13 0.82 0.96"
 			"ValveBiped.Bip01_L_Clavicle"	"1.0106 -3.639 -6.353 -6.728 -40.36 11.18 89 ValveBiped.Bip01_L_UpperArm"
 			"ValveBiped.Bip01_L_UpperArm"	"1.0106 0.916 -5.452 -2.783 -6.79 13.38 -1.6 ValveBiped.Bip01_L_UpperArm"
 			"ValveBiped.Bip01_L_Forearm"	"1.0106 -5.232 -2.784 -1.44 -6.87 13.34 -1.65 ValveBiped.Bip01_L_Ulna"

@@ -554,6 +554,64 @@
 	}
 }
 
+"Zombie.HeadBurst"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"		"92,108"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/infected/gore/melee/melee_skull_break_01.wav"
+		"wave"	")npc/infected/gore/melee/melee_skull_break_02.wav"
+	}
+}
+
+"Zombie.HeadBurstSplatter"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.90"
+	"pitch"		"90,110"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	")player/survivor/splat/zombie_blood_spray_01.wav"
+		"wave"	")player/survivor/splat/zombie_blood_spray_02.wav"
+		"wave"	")player/survivor/splat/zombie_blood_spray_03.wav"
+		"wave"	")player/survivor/splat/zombie_blood_spray_04.wav"
+		"wave"	")player/survivor/splat/zombie_blood_spray_05.wav"
+		"wave"	")player/survivor/splat/zombie_blood_spray_06.wav"
+	}
+}
+
+"Zombie.HeadBurstGore"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/infected/gore/headless/headless_1.wav"
+		"wave"	")npc/infected/gore/headless/headless_2.wav"
+		"wave"	")npc/infected/gore/headless/headless_3.wav"
+		"wave"	")npc/infected/gore/headless/headless_4.wav"
+	}
+}
+
+"Zombie.HeadBurstSilence"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_80dB"
+
+	"wave"		"common/null.wav"
+}
+
 "Zombie.Shoved"
 {
 	"channel"		"CHAN_VOICE"

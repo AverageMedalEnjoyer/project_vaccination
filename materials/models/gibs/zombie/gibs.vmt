@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/gibs/zombie/gibs"
+	"$surfaceprop"	"flesh"
+}
