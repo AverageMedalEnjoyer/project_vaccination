@@ -4,6 +4,8 @@ game_sounds_manifest
 	"precache_file"		"scripts/game_sounds_ui.txt"
 	"precache_file"		"scripts/game_sounds_player.txt"
 	"precache_file"		"scripts/game_sounds_radio.txt"
+	"precache_file"		"scripts/npc_sounds_poisonzombie.txt"
+	"precache_file"		"scripts/npc_sounds_acidzombie.txt"
 
 	// Weapon sounds
 	"precache_file"		"scripts/game_sounds_weapon_xm1014.txt"

@@ -1,0 +1,46 @@
+// The Acid Zombie's spit: the antlion worker's sounds, from Half-Life 2: Episode Two.
+
+"NPC_Antlion.PoisonShoot"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.8"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_90db"
+
+	"rndwave"
+	{
+		"wave"	"npc/antlion/antlion_shoot3.wav"
+		"wave"	"npc/antlion/antlion_shoot2.wav"
+	}
+}
+
+"NPC_Antlion.PoisonBall"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_90db"
+
+	"rndwave"
+	{
+		"wave"	"npc/antlion/antlion_poisonball1.wav"
+		"wave"	"npc/antlion/antlion_poisonball2.wav"
+	}
+}
+
+"GrenadeSpit.Hit"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.8"
+	"pitch"			"145, 175"
+	"soundlevel"		"SNDLVL_70db"
+
+	"rndwave"
+	{
+		"wave"	"npc/antlion/antlion_shoot1.wav"
+		"wave"	"npc/antlion/antlion_shoot2.wav"
+		"wave"	"npc/antlion/antlion_shoot3.wav"
+	}
+}

@@ -1,5 +1,16 @@
 "Resource/HudLayout.res"
 {
+	// The yellow-green edges while acid burns the player. The last number is the
+	// opacity: 38 is 15%, 128 is 50%, 255 is solid.
+	HudAcidBurn
+	{
+		"fieldName" "HudAcidBurn"
+		"visible" "1"
+		"enabled" "1"
+		"zpos" "-1"
+		"VignetteColor" "180 225 70 38"
+	}
+
 	HudHealthBar
 	{
 		"fieldName" "HudHealthBar"
