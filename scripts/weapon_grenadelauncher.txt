@@ -1,0 +1,81 @@
+// Grenade Launcher (a choice for Technician, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"m4"
+	"BuiltRightHanded"		"1" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"Grenade Launcher"
+	"viewmodel"			"models/weapons/v_gren_launcher.mdl"
+	"playermodel"			"models/weapons/w_gren_launcher.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"1"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"grenadelauncher"
+	//"secondary_ammo"		"None"
+
+	"weight"			"3"
+	"item_flags"			"0"
+	"damage"			"200"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_GrenadeLauncher.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"Z"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"Z"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"O"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-11 -9 -14"
+			Maxs	"33 7 1"
+		}
+		World
+		{
+			Mins	"-2 -24 1"
+			Maxs	"3 13 9"
+		}
+	}
+}

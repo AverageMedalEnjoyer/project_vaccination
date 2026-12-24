@@ -183,9 +183,9 @@
 	"CompatibilityAttenuation"	"1.0"
 	"rndwave"
 	{
-		"wave"	"player/pl_swim3.wav"
-		"wave"	"player/pl_swim1.wav"
-		"wave"	"player/pl_pain4.wav"
+		"wave"	"player/pl_drown1.wav"
+		"wave"	"player/pl_drown2.wav"
+		"wave"	"player/pl_drown3.wav"
 	}
 }
 
@@ -319,9 +319,8 @@
 
 	"rndwave"
 	{
-		"wave"		"player/damage1.wav"
-		"wave"		"player/damage2.wav"
-		"wave"		"player/damage3.wav"
+		"wave"		"player/pl_fallpain1.wav"
+		"wave"		"player/pl_fallpain3.wav"
 	}
 }
 
@@ -398,7 +397,7 @@
 	"volume"	"1.0"
 	"CompatibilityAttenuation"	"1.0"
 
-	"wave"	"ambient/nature/fire/fire_small1.wav"
+	"wave"	"ambient/fire/fire_small1.wav"
 }
 
 "fire_large"
@@ -537,7 +536,9 @@
 
 	"rndwave"
 	{
-		"wave"		"physics/flesh/flesh_break1.wav"
+		"wave"		"physics/body/body_medium_break2.wav"
+		"wave"		"physics/body/body_medium_break3.wav"
+		"wave"		"physics/body/body_medium_break4.wav"
 	}
 }
 

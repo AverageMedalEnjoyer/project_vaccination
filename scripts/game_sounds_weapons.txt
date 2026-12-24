@@ -27,7 +27,7 @@
 	"CompatibilityAttenuation"	"2.39"
 	"pitch"		"PITCH_NORM"
 
-	"wave"			"weapons/zoom.wav"
+	"wave"			"weapons/sniper/sniper_zoomin.wav"
 }
 
 "defuser.equip"

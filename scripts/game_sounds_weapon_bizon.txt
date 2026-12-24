@@ -1,0 +1,64 @@
+//PP-Bizon
+"Weapon_Bizon.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/bizon/bizon_01.wav"
+		"wave"	")weapons/csgo/bizon/bizon_02.wav"
+	}
+}
+
+"Weapon_Bizon.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/bizon/bizon_clipout.wav"
+}
+
+"Weapon_Bizon.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/bizon/bizon_clipin.wav"
+}
+
+"Weapon_Bizon.Boltback"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/bizon/bizon_boltback.wav"
+}
+
+"Weapon_Bizon.Boltforward"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/bizon/bizon_boltforward.wav"
+}
+
+"Weapon_Bizon.Draw"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/bizon/bizon_draw.wav"
+}

@@ -24,7 +24,7 @@ WeaponData
 
 	"weight"			"7"
 	"item_flags"			"0"
-	"damage"			"32"
+	"damage"			"24"
 
 	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
@@ -40,12 +40,12 @@ WeaponData
 		"weapon"
 		{
 				"font"		"WeaponIcons"
-				"character"	"d"
+				"character"	"?"
 		}
 		"weapon_s"
 		{	
 				"font"		"WeaponIconsLinux"
-				"character"	"d"
+				"character"	"?"
 		}
 		"ammo"
 		{

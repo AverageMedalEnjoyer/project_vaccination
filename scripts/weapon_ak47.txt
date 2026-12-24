@@ -24,7 +24,7 @@ WeaponData
 
 	"weight"			"5"
 	"item_flags"			"0"
-	"damage"			"42"
+	"damage"			"50"
 
 	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData

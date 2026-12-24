@@ -1,0 +1,82 @@
+// AUG (a choice for Sniper, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"aug"
+	"BuiltRightHanded"		"0" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"AUG"
+	"viewmodel"			"models/weapons/v_rif_aug.mdl"
+	"playermodel"			"models/weapons/w_rif_aug.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"30"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"aug"
+	//"secondary_ammo"		"None"
+
+	"weight"			"10"
+	"item_flags"			"0"
+	"damage"			"38"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_AUG.Single"
+		"special3"			"Default.Zoom"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"e"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"e"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"N"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-1 -1 -15"
+			Maxs	"25 11 -1"
+		}
+		World
+		{
+			Mins	"-1 -31 -3"
+			Maxs	"3 5 10"
+		}
+	}
+}

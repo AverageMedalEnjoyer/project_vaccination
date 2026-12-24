@@ -1,0 +1,60 @@
+//Grenade Launcher
+"Weapon_GrenadeLauncher.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			")weapons/l4d2/grenadelauncher/grenade_launcher_fire_1.wav"
+}
+
+"Weapon_GrenadeLauncher.Deploy"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/grenadelauncher/grenade_launcher_deploy_1.wav"
+}
+
+"Weapon_GrenadeLauncher.Latchopen"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/grenadelauncher/grenade_launcher_latchopen.wav"
+}
+
+"Weapon_GrenadeLauncher.Shellout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/grenadelauncher/grenade_launcher_shellout.wav"
+}
+
+"Weapon_GrenadeLauncher.Shellin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/grenadelauncher/grenade_launcher_shellin.wav"
+}
+
+"Weapon_GrenadeLauncher.Actionclosed"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/l4d2/grenadelauncher/grenade_launcher_actionclosed.wav"
+}

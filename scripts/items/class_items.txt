@@ -65,6 +65,7 @@
 		{
 			"item"	"weapon_p228"
 			"item"	"weapon_deagle"
+			"item"	"weapon_r8"
 		}
 		"equipment"
 		{
@@ -80,6 +81,8 @@
 			"item"	"weapon_ump45"
 			"item"	"weapon_mag7"
 			"item"	"weapon_chrome"
+			"item"	"weapon_bizon"
+			"item"	"weapon_grenadelauncher"
 		}
 		"secondary"
 		{
@@ -100,11 +103,13 @@
 			"item"	"weapon_awp"
 			"item"	"weapon_scout"
 			"item"	"weapon_huntingrifle"
+			"item"	"weapon_aug"
 		}
 		"secondary"
 		{
 			"item"	"weapon_fiveseven"
 			"item"	"weapon_deagle"
+			"item"	"weapon_r8"
 		}
 		"equipment"
 		{

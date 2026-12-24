@@ -15,10 +15,12 @@ Scheme
 	Colors
 	{
 		// base colors
-		"Orange"			"255 176 0 255"
-		"OrangeDim"			"255 176 0 120"
-		"LightOrange"		"188 112 0 128"
-		"Green"			"0 220 0 255"
+		"BrightRed"			"255 66 58 255"
+		"DarkRed"			"140 18 16 160"	// behind what the mouse is over
+		"BorderRed"			"205 46 40 150"
+		"DisabledRed"		"150 32 28 255"
+		"DisabledBorderRed"	"150 32 28 90"
+		"Green"			"255 66 58 255"
 		"White"			"220 220 220 200"
 		
 		"Red"				"192 28 0 140"
@@ -38,31 +40,31 @@ Scheme
 	// controls use these to determine their settings
 	BaseSettings
 	{
-		"FgColor"			"0 220 0 100"
+		"FgColor"			"255 66 58 170"
 		"BgColor"			"0 0 0 76"
 
-		"Panel.FgColor"			"0 220 0 100"
+		"Panel.FgColor"			"255 66 58 170"
 		"Panel.BgColor"			"0 0 0 76"
 		
-		"BrightFg"		"180 220 0 255"
+		"BrightFg"		"255 150 120 255"
 
 		"DamagedBg"			"180 0 0 200"
-		"DamagedFg"			"180 0 0 230"
-		"BrightDamagedFg"		"255 0 0 255"
+		"DamagedFg"			"255 170 0 230"
+		"BrightDamagedFg"		"255 215 70 255"
 
 		// weapon selection colors
-		"SelectionNumberFg"		"0 220 0 255"
-		"SelectionTextFg"		"0 220 0 255"
+		"SelectionNumberFg"		"255 66 58 255"
+		"SelectionTextFg"		"255 66 58 255"
 		"SelectionEmptyBoxBg" 	"0 0 0 80"
 		"SelectionBoxBg" 		"0 0 0 80"
 		"SelectionSelectedBoxBg" "0 0 0 80"
 		
-		"ZoomReticleColor"	"0 220 0 255"
+		"ZoomReticleColor"	"255 66 58 255"
 
 		// HL1-style HUD colors
-		"Yellowish"			"150 220 0 255"
-		"Normal"			"0 220 0 255"
-		"Caution"			"255 48 0 255"
+		"Yellowish"			"255 150 110 255"
+		"Normal"			"255 66 58 255"
+		"Caution"			"255 185 0 255"
 
 		// Top-left corner of the "Half-Life 2" on the main screen
 		"Main.Title1.X"		"76"
@@ -84,26 +86,26 @@ Scheme
 
 ///HERE
 				// vgui_controls color specifications
-		Border.Bright					"LightOrange"		// the lit side of a control
-		Border.Dark						"LightOrange"		// the dark/unlit side of a control
+		Border.Bright					"BorderRed"		// the lit side of a control
+		Border.Dark						"BorderRed"		// the dark/unlit side of a control
 		Border.Selection				"Blank"				// the additional border color for displaying the default/selected button
 
 		Button.TextColor				"Green"
 		Button.BgColor					"Blank"
-		Button.ArmedTextColor			"Green"
-		Button.ArmedBgColor				"OrangeDim"
-		Button.DepressedTextColor		"LightOrange"
-		Button.DepressedBgColor			"OrangeDim"
+		Button.ArmedTextColor			"White"
+		Button.ArmedBgColor				"DarkRed"
+		Button.DepressedTextColor		"White"
+		Button.DepressedBgColor			"DarkRed"
 
 		CheckButton.TextColor			"Green"
-		CheckButton.SelectedTextColor	"Orange"
+		CheckButton.SelectedTextColor	"BrightRed"
 		CheckButton.BgColor				"TransparentBlack"
 		CheckButton.Border1  			"Border.Dark" 		// the left checkbutton border
 		CheckButton.Border2  			"Border.Bright"		// the right checkbutton border
-		CheckButton.Check				"Orange"				// color of the check itself
+		CheckButton.Check				"BrightRed"				// color of the check itself
 
-		ComboBoxButton.ArrowColor		"Orange"
-		ComboBoxButton.ArmedArrowColor	"Orange"
+		ComboBoxButton.ArrowColor		"BrightRed"
+		ComboBoxButton.ArmedArrowColor	"BrightRed"
 		ComboBoxButton.BgColor			"TransparentBlack"
 		ComboBoxButton.DisabledBgColor	"Blank"
 
@@ -127,7 +129,7 @@ Scheme
 		FrameTitleBar.DisabledTextColor	"Green"
 		FrameTitleBar.DisabledBgColor	"Blank"
 
-		GraphPanel.FgColor				"Orange"
+		GraphPanel.FgColor				"BrightRed"
 		GraphPanel.BgColor				"TransparentBlack"
 
 		Label.TextDullColor				"Green"
@@ -136,24 +138,24 @@ Scheme
 		Label.SelectedTextColor			"Green"
 		Label.BgColor					"Blank"
 		Label.DisabledFgColor1			"Blank"
-		Label.DisabledFgColor2			"LightOrange"
+		Label.DisabledFgColor2			"DisabledRed"
 
 		ListPanel.TextColor					"Green"
 		ListPanel.BgColor					"TransparentBlack"
-		ListPanel.SelectedTextColor			"Black"
-		ListPanel.SelectedBgColor			"Orange"
-		ListPanel.SelectedOutOfFocusBgColor	"Orange"
+		ListPanel.SelectedTextColor			"White"
+		ListPanel.SelectedBgColor			"DarkRed"
+		ListPanel.SelectedOutOfFocusBgColor	"DarkRed"
 		ListPanel.EmptyListInfoTextColor	"Green"
 
 		Menu.TextColor					"Green"
 		Menu.BgColor					"TransparentBlack"
-		Menu.ArmedTextColor				"Green"
-		Menu.ArmedBgColor				"OrangeDim"
+		Menu.ArmedTextColor				"White"
+		Menu.ArmedBgColor				"DarkRed"
 		Menu.TextInset					"6"
 
 		Chat.TypingText					"White"
 
-		Panel.FgColor					"OrangeDim"
+		Panel.FgColor					"DarkRed"
 		Panel.BgColor					"blank"
 
 		ProgressBar.FgColor				"Green"
@@ -163,29 +165,29 @@ Scheme
 		PropertySheet.SelectedTextColor	"Green"
 		PropertySheet.TransitionEffectTime	"0.25"	// time to change from one tab to another
 
-		RadioButton.TextColor			"Orange"
-		RadioButton.SelectedTextColor	"Orange"
+		RadioButton.TextColor			"BrightRed"
+		RadioButton.SelectedTextColor	"BrightRed"
 
 		RichText.TextColor				"Green"
 		RichText.BgColor				"Blank"
 		RichText.SelectedTextColor		"Green"
 		RichText.SelectedBgColor		"Blank"
 
-				ScrollBarButton.FgColor				"Orange"
+				ScrollBarButton.FgColor				"BrightRed"
 		ScrollBarButton.BgColor				"Blank"
-		ScrollBarButton.ArmedFgColor		"Orange"
+		ScrollBarButton.ArmedFgColor		"BrightRed"
 		ScrollBarButton.ArmedBgColor		"Blank"
-		ScrollBarButton.DepressedFgColor	"Orange"
+		ScrollBarButton.DepressedFgColor	"BrightRed"
 		ScrollBarButton.DepressedBgColor	"Blank"
 
 		ScrollBarSlider.FgColor				"Blank"		// nob color
 		ScrollBarSlider.BgColor				"Blank"		// slider background color
 
-		SectionedListPanel.HeaderTextColor	"Orange"
+		SectionedListPanel.HeaderTextColor	"BrightRed"
 		SectionedListPanel.HeaderBgColor	"Blank"
 		SectionedListPanel.DividerColor		"Black"
-		SectionedListPanel.TextColor		"Orange"
-		SectionedListPanel.BrightTextColor	"Orange"
+		SectionedListPanel.TextColor		"BrightRed"
+		SectionedListPanel.BrightTextColor	"BrightRed"
 		SectionedListPanel.BgColor			"TransparentLightBlack"
 		SectionedListPanel.SelectedTextColor			"Black"
 		SectionedListPanel.SelectedBgColor				"Red"
@@ -193,22 +195,22 @@ Scheme
 		SectionedListPanel.OutOfFocusSelectedBgColor	"255 255 255 32"
 
 		Slider.NobColor				"108 108 108 255"
-		Slider.TextColor			"127 140 127 255"
+		Slider.TextColor			"140 127 127 255"
 		Slider.TrackColor			"31 31 31 255"
 		Slider.DisabledTextColor1	"117 117 117 255"
 		Slider.DisabledTextColor2	"30 30 30 255"
 
-		TextEntry.TextColor			"Orange"
+		TextEntry.TextColor			"BrightRed"
 		TextEntry.BgColor			"TransparentBlack"
-		TextEntry.CursorColor		"Orange"
-		TextEntry.DisabledTextColor	"Orange"
+		TextEntry.CursorColor		"BrightRed"
+		TextEntry.DisabledTextColor	"BrightRed"
 		TextEntry.DisabledBgColor	"Blank"
 		TextEntry.SelectedTextColor	"Black"
 		TextEntry.SelectedBgColor	"Red"
 		TextEntry.OutOfFocusSelectedBgColor	"Red"
 		TextEntry.FocusEdgeColor	"TransparentBlack"
 
-		ToggleButton.SelectedTextColor	"Orange"
+		ToggleButton.SelectedTextColor	"BrightRed"
 
 		Tooltip.TextColor			"TransparentBlack"
 		Tooltip.BgColor				"Red"
@@ -218,7 +220,7 @@ Scheme
 		WizardSubPanel.BgColor		"Blank"
 
 		// scheme-specific colors
-		"FgColor"		"Orange"
+		"FgColor"		"BrightRed"
 		"BgColor"		"TransparentBlack"
 
 		"ViewportBG"		"Blank"
@@ -226,11 +228,11 @@ Scheme
 		"team1"			"255 64 64 255" // CT's
 		"team2"			"153 204 255 255" // T's
 
-		"MapDescriptionText"	"Orange" // the text used in the map description window
+		"MapDescriptionText"	"BrightRed" // the text used in the map description window
 		"CT_Blue"			"153 204 255 255"
 		"T_Red"				"255 64 64 255"
 		"Hostage_Yellow"	"Panel.FgColor"
-		"HudIcon_Green"		"0 160 0 255"
+		"HudIcon_Green"		"220 56 50 255"
 		"HudIcon_Red"		"160 0 0 255"
 
 		// CHudMenu
@@ -239,8 +241,8 @@ Scheme
 		"MenuBoxBg"		"0 0 0 100"
 
 		// weapon selection colors
-		"SelectionNumberFg"		"0 220 0 200"
-		"SelectionTextFg"		"0 220 0 200"
+		"SelectionNumberFg"		"255 66 58 200"
+		"SelectionTextFg"		"255 66 58 200"
 		"SelectionEmptyBoxBg" 	"0 0 0 80"
 		"SelectionBoxBg" 		"0 0 0 80"
 		"SelectionSelectedBoxBg" "0 0 0 190"
@@ -532,6 +534,30 @@ Scheme
 				"custom"	"1"
 			}
 		}
+		CSweaponsSmall		// the knife
+		{
+			"1"
+			{
+				"name"		"Counter-Strike"
+				"tall"		"22"
+				"weight"	"0"
+				"antialias" "1"
+				"additive"	"1"
+				"custom"	"1"
+			}
+		}
+		CSweapons		// the knife
+		{
+			"1"
+			{
+				"name"		"Counter-Strike"
+				"tall"		"28"
+				"weight"	"0"
+				"antialias" "1"
+				"additive"	"1"
+				"custom"	"1"
+			}
+		}
 		WeaponIcons2_small
 		{
 			"1"
@@ -680,6 +706,28 @@ Scheme
 				"weight"	"700"
 				"antialias" "1"
 				"additive"	"1"
+			}
+		}
+		SpectatorStatus
+		{
+			"1"
+			{
+				"name"		"Verdana" [!$OSX]
+				"name"		"Helvetica" [$OSX]
+				"tall"		"14"
+				"weight"	"800"
+				"antialias" "1"
+			}
+		}
+		SpectatorKeys
+		{
+			"1"
+			{
+				"name"		"Verdana" [!$OSX]
+				"name"		"Helvetica" [$OSX]
+				"tall"		"10"
+				"weight"	"600"
+				"antialias" "1"
 			}
 		}
 		HudSelectionText
@@ -1276,6 +1324,46 @@ Scheme
 				"1"
 				{
 					"color" "Border.Dark"
+					"offset" "0 0"
+				}
+			}
+		}
+
+		ButtonDisabledBorder
+		{
+			"inset" "0 0 0 0"
+			Left
+			{
+				"1"
+				{
+					"color" "DisabledBorderRed"
+					"offset" "0 1"
+				}
+			}
+
+			Right
+			{
+				"1"
+				{
+					"color" "DisabledBorderRed"
+					"offset" "0 0"
+				}
+			}
+
+			Top
+			{
+				"1"
+				{
+					"color" "DisabledBorderRed"
+					"offset" "1 1"
+				}
+			}
+
+			Bottom
+			{
+				"1"
+				{
+					"color" "DisabledBorderRed"
 					"offset" "0 0"
 				}
 			}

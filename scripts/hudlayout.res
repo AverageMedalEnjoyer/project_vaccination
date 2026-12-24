@@ -9,6 +9,8 @@
 		"enabled" "1"
 		"zpos" "-1"
 		"VignetteColor" "180 225 70 38"
+		// The pulse when healing soothes it.
+		"PulseColor" "0 255 255 110"
 	}
 
 	HudHealthBar
@@ -22,7 +24,7 @@
 		"tall" "22"
 		//"text_xpos" "5"
 		//"text_ypos" "2"
-		"TextColor" "0 255 0 80"
+		"TextColor" "255 70 62 140"
 		"PaintBackgroundType" "0"
 		
 		//new elements
@@ -50,7 +52,7 @@
 		"tall" "22"//"14"
 		//"text_xpos" "5"
 		//"text_ypos" "2"
-		"TextColor" "0 255 0 80"
+		"TextColor" "255 70 62 140"
 		"PaintBackgroundType" "0"
 		
 		//new elements
@@ -86,25 +88,6 @@
 		"textAlignment"	"center"
 	}
 	
-	HudRespawnHint
-	{
-		"fieldName"   "HudRespawnHint"
-		"xpos"	"c-160"
-		"ypos"	"350"
-		"wide"	"320"
-		"tall"  "36"
-		"visible" "0"
-		"enabled" "1"
-
-		"PaintBackgroundType"	"0"
-
-		"text_xpos" "0"
-		"text_ypos" "0"
-		"sizex" "320"
-		"sizey" "36"
-		"textAlignment"	"center"
-	}
-
 	HudTrainingHint
 	{
 		"fieldName"   "HudTrainingHint"
@@ -156,7 +139,7 @@
 		"text_ypos"	"0"
 		//"text_xgap"	"8"
 		//"text_ygap"	"8"
-		"TextColor"	"0 220 0 220"
+		"TextColor"	"255 66 58 220"
 
 		"PaintBackgroundType"	"0"
 	}
@@ -200,7 +183,7 @@
 		//"digit_ypos" "4" //"7"
 		//"digit2_xpos" "98"
 		//"digit2_ypos" "4" //"8"
-		//"TextColor" "0 255 0 80"
+		//"TextColor" "255 70 62 140"
 		//"PaintBackgroundType" "0"
 	}
 
@@ -271,7 +254,7 @@
 		"tall" "10"
 		//"text_xpos" "5"
 		//"text_ypos" "2"
-		"TextColor" "0 255 0 80"
+		"TextColor" "255 70 62 140"
 		"PaintBackgroundType" "0"
 	}
 	
@@ -381,7 +364,7 @@
 		
 		"text_xpos" "8"
 		"text_ypos" "6"
-		"TextColor"	"0 220 0 220"
+		"TextColor"	"255 66 58 220"
 
 		"PaintBackgroundType"	"2"
 	}
@@ -590,7 +573,7 @@
 		"tall"	"46"
 		"text_xpos"	"8"
 		"text_ypos"	"34"
-		"SquadIconColor"	"0 220 0 160"
+		"SquadIconColor"	"255 66 58 160"
 		"IconInsetX"	"8"
 		"IconInsetY"	"0"
 		"IconGap"		"24"
@@ -670,8 +653,8 @@
 		"wide"	"102"
 		"tall"	"26"
 		
-		"AuxPowerLowColor" "255 0 0 220"
-		"AuxPowerHighColor" "0 220 0 220"
+		"AuxPowerLowColor" "255 185 0 220"
+		"AuxPowerHighColor" "255 66 58 220"
 		"AuxPowerDisabledAlpha" "70"
 
 		"BarInsetX" "8"

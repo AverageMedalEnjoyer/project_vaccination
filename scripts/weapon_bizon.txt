@@ -1,0 +1,81 @@
+// PP-Bizon (a choice for Technician, see scripts/items/class_items.txt)
+WeaponData
+{
+	//CSS stuff
+	"PlayerAnimationExtension" 	"mp5"
+	"BuiltRightHanded"		"1" 
+	"AllowFlipping"			"1"
+	// Weapon data is loaded by both the Server and Client DLLs.
+	"printname"	"PP-Bizon"
+	"viewmodel"			"models/weapons/v_smg_bizon.mdl"
+	"playermodel"			"models/weapons/w_smg_bizon.mdl"
+	"anim_prefix"			"anim"
+	"bucket"			"0"
+	"bucket_position"		"0"
+
+	"clip_size"			"64"
+
+	"clip2_size"			"-1"
+	"default_clip2"			"-1"
+
+	"primary_ammo"			"bizon"
+	//"secondary_ammo"		"None"
+
+	"weight"			"5"
+	"item_flags"			"0"
+	"damage"			"26"
+
+	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
+	SoundData
+	{
+		//"reload"			"Weapon_AWP.Reload"
+		//"empty"				"Default.ClipEmpty_Rifle"
+		"single_shot"		"Weapon_Bizon.Single"
+	}
+
+	// Weapon Sprite data is loaded by the Client DLL.
+	TextureData
+	{
+		"weapon"
+		{
+				"font"		"WeaponIcons"
+				"character"	"Y"
+		}
+		"weapon_s"
+		{	
+				"font"		"WeaponIconsLinux"
+				"character"	"Y"
+		}
+		"ammo"
+		{
+				"font"		"WeaponIcons"
+				"character"	"R"
+		}
+		"crosshair"
+		{
+				"font"		"Crosshairs"
+				"character"	"Q"
+		}
+		"autoaim"
+		{
+				"file"		"sprites/crosshairs"
+				"x"			"0"
+				"y"			"48"
+				"width"		"24"
+				"height"	"24"
+		}
+	}
+	ModelBounds
+	{
+		Viewmodel
+		{
+			Mins	"-9 -16 -18"
+			Maxs	"33 11 0"
+		}
+		World
+		{
+			Mins	"-2 -17 -2"
+			Maxs	"1 9 6"
+		}
+	}
+}

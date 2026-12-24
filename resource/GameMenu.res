@@ -37,11 +37,6 @@
 		"label" "#GameUI_GameMenu_FindServers"
 		"command" "OpenServerBrowser"
 	}
-	"7"
-	{
-		"label" "#GameUI_GameMenu_DirectIP"
-		"command" "engine ToggleDirectIP"
-	}
 	"8"
 	{
 		"label" "#GameUI_GameMenu_CreateServer"

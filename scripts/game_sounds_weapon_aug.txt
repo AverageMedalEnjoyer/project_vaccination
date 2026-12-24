@@ -1,0 +1,66 @@
+//AUG
+"Weapon_AUG.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"0.48"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"	")weapons/csgo/aug/aug_01.wav"
+		"wave"	")weapons/csgo/aug/aug_02.wav"
+		"wave"	")weapons/csgo/aug/aug_03.wav"
+		"wave"	")weapons/csgo/aug/aug_04.wav"
+	}
+}
+
+"Weapon_AUG.Boltpull"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/aug/aug_boltpull.wav"
+}
+
+"Weapon_AUG.Clipout"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/aug/aug_clipout.wav"
+}
+
+"Weapon_AUG.Clipin"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/aug/aug_clipin.wav"
+}
+
+"Weapon_AUG.Boltslap"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/aug/aug_boltrelease.wav"
+}
+
+"Weapon_AUG.Forearm"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"1.0"
+	"CompatibilityAttenuation"	"1.0"
+	"pitch"		"PITCH_NORM"
+
+	"wave"			"weapons/csgo/aug/aug_draw.wav"
+}

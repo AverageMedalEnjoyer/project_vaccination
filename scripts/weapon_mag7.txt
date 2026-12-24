@@ -39,12 +39,12 @@ WeaponData
 		"weapon"
 		{
 				"font"		"WeaponIcons"
-				"character"	"k"
+				"character"	"="
 		}
 		"weapon_s"
 		{	
 				"font"		"WeaponIconsLinux"
-				"character"	"k"
+				"character"	"="
 		}
 		"ammo"
 		{
