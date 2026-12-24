@@ -565,6 +565,46 @@
 		"Command"		"vguicancel"
 	}
 	
+	"RespawnButton"
+	{
+		"ControlName"		"Button"
+		"fieldName"		"RespawnButton"
+		"xpos"			"76"
+		"ypos"			"246"
+		"wide"			"130"
+		"tall"			"20"
+		"autoResize"		"0"
+		"pinCorner"		"2"
+		"visible"		"0"
+		"enabled"		"1"
+		"tabPosition"		"6"
+		"labelText"		"#CC_RESPAWN"
+		"textAlignment"		"west"
+		"dulltext"		"0"
+		"brighttext"		"0"
+		"command"		"respawn"
+	}
+
+	"RespawnStatus"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"RespawnStatus"
+		"xpos"		"76"
+		"ypos"		"272"
+		"wide"		"190"
+		"tall"		"44"
+		"wrap"		"1"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		""
+		"textAlignment"		"north-west"
+		"dulltext"		"0"
+		"brighttext"	"0"
+		"font"		"MenuTitle"
+	}
+
 	"frame_close"
 	{
 		"ControlName"		"Button"

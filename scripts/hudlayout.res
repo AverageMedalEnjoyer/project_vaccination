@@ -86,6 +86,25 @@
 		"textAlignment"	"center"
 	}
 	
+	HudRespawnHint
+	{
+		"fieldName"   "HudRespawnHint"
+		"xpos"	"c-160"
+		"ypos"	"350"
+		"wide"	"320"
+		"tall"  "36"
+		"visible" "0"
+		"enabled" "1"
+
+		"PaintBackgroundType"	"0"
+
+		"text_xpos" "0"
+		"text_ypos" "0"
+		"sizex" "320"
+		"sizey" "36"
+		"textAlignment"	"center"
+	}
+
 	HudTrainingHint
 	{
 		"fieldName"   "HudTrainingHint"

@@ -19,6 +19,7 @@
 "+use"					"#Valve_Use_Items"
 "impulse 100"			"#Valve_Flashlight"
 "chooseclass"			"#CC_CMD_Class"
+"ToggleOptions"			"#CC_CMD_OPTIONS"
 //"+zoom"					"#Valve_Suit_Zoom"
 //"drop"					"Drop Weapon"
 "slot1"					"#Valve_Weapon_Category_1"
