@@ -18,6 +18,12 @@
 		"command" "OpenPlayerListDialog"
 		"OnlyInGame" "1"
 	}
+	"5"
+	{
+		"label" "#GameUI_GameMenu_CC_Vote"
+		"command" "engine openvotemenu"
+		"OnlyInGame" "1"
+	}
 	"4"
 	{
 		"label" ""
