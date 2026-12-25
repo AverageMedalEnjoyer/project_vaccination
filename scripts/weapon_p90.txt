@@ -1,11 +1,8 @@
-// P90 (a choice for Pointman, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"p90"
 	"BuiltRightHanded"		"0" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"P90"
 	"viewmodel"			"models/weapons/v_smg_p90.mdl"
 	"playermodel"			"models/weapons/w_smg_p90.mdl"
@@ -19,21 +16,16 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"p90"
-	//"secondary_ammo"		"None"
 
 	"weight"			"5"
 	"item_flags"			"0"
 	"damage"			"26"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_P90.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

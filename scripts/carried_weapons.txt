@@ -1,8 +1,4 @@
-// Where the weapons a survivor carries, but doesn't have in hand, hang on the body.
-//
-// "<weapon model>" "<x> <y> <z> <pitch> <yaw> <roll>", in the space of the bone it hangs on.
-// "hip" and "hip_left" stand upright at the pelvis instead: x forwards, y left, z up.
-// "chest" lists its places in the order they fill up.
+// x y z pitch yaw roll
 
 "carried_weapons"
 {

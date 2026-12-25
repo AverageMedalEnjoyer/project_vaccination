@@ -1,6 +1,5 @@
 "Resource/UI/Spectator.res"
 {
-	// The screen of the dead and the spectators (vac_spectatorgui.cpp).
 	"SpectatorGUI"
 	{
 		"ControlName"		"Frame"
@@ -41,7 +40,6 @@
 		"enabled"		"1"
 	}
 
-	// Which map this is.
 	"extrainfo"
 	{
 		"ControlName"		"Label"
@@ -61,7 +59,6 @@
 		"brighttext"		"0"
 	}
 
-	// When the player will be back, and the key to ask for it.
 	"ReinforcementsLabel"
 	{
 		"ControlName"		"Label"
@@ -99,7 +96,6 @@
 		"brighttext"		"0"
 	}
 
-	// Whom the camera follows.
 	"playerlabel"
 	{
 		"ControlName"		"Label"
@@ -119,7 +115,6 @@
 		"brighttext"		"0"
 	}
 
-	// The keys for the camera.
 	"SwitchCamModeKeyLabel"
 	{
 		"ControlName"		"Label"

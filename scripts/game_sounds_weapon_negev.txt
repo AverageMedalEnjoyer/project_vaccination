@@ -1,4 +1,3 @@
-//Negev
 "Weapon_Negev.Single"
 {
 	"channel"		"CHAN_WEAPON"

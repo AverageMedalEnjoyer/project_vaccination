@@ -1,7 +1,5 @@
 "Resource/HudLayout.res"
 {
-	// The yellow-green edges while acid burns the player. The last number is the
-	// opacity: 38 is 15%, 128 is 50%, 255 is solid.
 	HudAcidBurn
 	{
 		"fieldName" "HudAcidBurn"
@@ -9,7 +7,6 @@
 		"enabled" "1"
 		"zpos" "-1"
 		"VignetteColor" "180 225 70 38"
-		// The pulse when healing soothes it.
 		"PulseColor" "0 255 255 110"
 	}
 

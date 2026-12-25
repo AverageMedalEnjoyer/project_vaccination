@@ -1,11 +1,8 @@
-// AK-47 (an Assault choice, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"AK"
 	"BuiltRightHanded"		"0" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"AK-47"
 	"viewmodel"			"models/weapons/v_rif_ak47.mdl"
 	"playermodel"			"models/weapons/w_rif_ak47.mdl"
@@ -14,27 +11,21 @@ WeaponData
 	"bucket_position"		"0"
 
 	"clip_size"			"30"
-	//"default_clip"			"30"
 
 	"clip2_size"			"-1"
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"ak47"
-	//"secondary_ammo"		"None"
 
 	"weight"			"5"
 	"item_flags"			"0"
 	"damage"			"50"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_AK47.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

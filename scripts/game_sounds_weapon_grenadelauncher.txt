@@ -1,4 +1,3 @@
-//Grenade Launcher
 "Weapon_GrenadeLauncher.Single"
 {
 	"channel"		"CHAN_WEAPON"

@@ -1,4 +1,3 @@
-//Hunting Rifle
 "Weapon_HuntingRifle.Single"
 {
 	"channel"		"CHAN_WEAPON"

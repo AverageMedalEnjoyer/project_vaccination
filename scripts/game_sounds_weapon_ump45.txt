@@ -1,4 +1,3 @@
-//UMP-45
 "Weapon_UMP.Single"
 {
 	"channel"		"CHAN_WEAPON"

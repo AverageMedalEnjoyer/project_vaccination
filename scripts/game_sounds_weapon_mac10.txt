@@ -1,4 +1,3 @@
-//MAC-10
 "Weapon_MAC10.Single"
 {
 	"channel"		"CHAN_WEAPON"

@@ -16,7 +16,7 @@ Scheme
 	{
 		// base colors
 		"BrightRed"			"255 66 58 255"
-		"DarkRed"			"140 18 16 160"	// behind what the mouse is over
+		"DarkRed"			"140 18 16 160"
 		"BorderRed"			"205 46 40 150"
 		"DisabledRed"		"150 32 28 255"
 		"DisabledBorderRed"	"150 32 28 90"
@@ -534,7 +534,7 @@ Scheme
 				"custom"	"1"
 			}
 		}
-		CSweaponsSmall		// the knife
+		CSweaponsSmall
 		{
 			"1"
 			{
@@ -546,7 +546,7 @@ Scheme
 				"custom"	"1"
 			}
 		}
-		CSweapons		// the knife
+		CSweapons
 		{
 			"1"
 			{

@@ -1,4 +1,3 @@
-//AK-47
 "Weapon_AK47.Single"
 {
 	"channel"		"CHAN_WEAPON"

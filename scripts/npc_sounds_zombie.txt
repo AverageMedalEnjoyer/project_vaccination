@@ -345,8 +345,6 @@
 	"wave"			"npc/zombie/moan_loop4.wav"
 }
 
-// L4D2 infected sounds without an older entry
-
 "Zombie.Alert.Female"
 {
 	"channel"		"CHAN_VOICE"

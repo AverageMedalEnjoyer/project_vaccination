@@ -1,12 +1,9 @@
-// MAC-10 (a choice for Pointman, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"pistol"
 	"BuiltRightHanded"		"0" 
-	"OneHanded"			"1"	// third person: the other arm hangs free, except to reload
+	"OneHanded"			"1"
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"MAC-10"
 	"viewmodel"			"models/weapons/v_smg_mac10.mdl"
 	"playermodel"			"models/weapons/w_smg_mac10.mdl"
@@ -20,21 +17,16 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"mac10"
-	//"secondary_ammo"		"None"
 
 	"weight"			"5"
 	"item_flags"			"0"
 	"damage"			"30"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_MAC10.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

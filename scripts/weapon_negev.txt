@@ -1,11 +1,8 @@
-// Negev (a choice for Support, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"m249"
 	"BuiltRightHanded"		"1" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"Negev"
 	"viewmodel"			"models/weapons/v_mach_negev.mdl"
 	"playermodel"			"models/weapons/w_mach_negev.mdl"
@@ -19,21 +16,16 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"negev"
-	//"secondary_ammo"		"None"
 
 	"weight"			"5"
 	"item_flags"			"0"
 	"damage"			"26"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_Negev.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

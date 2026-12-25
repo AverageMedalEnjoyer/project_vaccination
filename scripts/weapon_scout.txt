@@ -1,11 +1,8 @@
-// Scout (a choice for Sniper, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"scout"
 	"BuiltRightHanded"		"0" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"Scout"
 	"viewmodel"			"models/weapons/v_snip_scout.mdl"
 	"playermodel"			"models/weapons/w_snip_scout.mdl"
@@ -19,22 +16,17 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"scout"
-	//"secondary_ammo"		"None"
 
 	"weight"			"10"
 	"item_flags"			"0"
 	"damage"			"125"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_Scout.Single"
 		"special3"			"Default.Zoom"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

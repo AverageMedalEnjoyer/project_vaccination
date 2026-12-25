@@ -20,20 +20,7 @@
 	{
 		SteamAppId				243750
 
-		//
-		// This folder holds the original release's content: its content pack
-		// (models, materials, sound, scripts) extracted, plus its loose maps,
-		// resource, cfg, media and shaders files. Searching this folder first, then
-		// the HL2 content from Source SDK Base 2013 Multiplayer, resolves every file
-		// the same way the original's search order did. The original mounted no
-		// HL2MP content, so neither does this.
-		//
-		// The engine loads strings from resource/<this folder's name>_<language>.txt,
-		// so those files must be renamed if this folder is.
-		//
-		// |gameinfo_path| is this folder; |appid_243750| is the Source SDK Base 2013
-		// Multiplayer install. Type "path" at the console to see how this was parsed.
-		//
+		// resource/Project-Vaccination-Game_*.txt has to match the name of this folder
 		SearchPaths
 		{
 			// User add-ons: each VPK or subfolder in custom overrides the game's files.

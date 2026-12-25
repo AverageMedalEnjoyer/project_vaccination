@@ -1,6 +1,5 @@
 "viewmodel_arms"
 {
-	// The arms each survivor has in first person. "default" is for any other player model.
 	"arms"
 	{
 		"models/player/cure_assault.mdl"	"models/weapons/arms/c_arms_assault.mdl"
@@ -11,7 +10,6 @@
 		"default"	"models/weapons/arms/c_arms_assault.mdl"
 	}
 
-	// The skeleton (below) each view model's animations move.
 	"viewmodels"
 	{
 		"models/weapons/v_c4.mdl"	"bomb"
@@ -51,13 +49,7 @@
 		"models/weapons/v_snip_scout.mdl"	"scout"
 	}
 
-	// For every bone of the arms: its size, place (x y z) and angles (pitch yaw roll) on the
-	// bone of the gun that carries it, then that bone. "mirrored" is for guns that were built
-	// for the left hand and are drawn mirrored.
-	//
-	// For a gun held in one hand though its animations use two: "left_away" moves the left
-	// arm out of view (forwards, left, up). It comes in to reload: "left_reload" says when it
-	// starts to, is there, starts to leave and is gone, as parts of that animation.
+	// scale, position and angles on the gun bone, then the bone
 	"skeletons"
 	{
 		"bomb"

@@ -1,5 +1,3 @@
-// The colours of the main menu's windows and of the ones over the game. Everything is the
-// Source SDK Base's, but what is selected or under the mouse is dark red instead of orange.
 #base "SourceSchemeBase.res"
 
 Scheme

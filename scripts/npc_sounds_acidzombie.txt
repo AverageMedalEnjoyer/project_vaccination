@@ -1,5 +1,3 @@
-// The Acid Zombie's spit: the antlion worker's sounds, from Half-Life 2: Episode Two.
-
 "NPC_Antlion.PoisonShoot"
 {
 	"channel"		"CHAN_WEAPON"

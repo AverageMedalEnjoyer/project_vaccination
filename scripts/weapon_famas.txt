@@ -1,11 +1,8 @@
-// FAMAS (a choice for Assault, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"famas"
 	"BuiltRightHanded"		"1" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"FAMAS"
 	"viewmodel"			"models/weapons/v_rif_famas.mdl"
 	"playermodel"			"models/weapons/w_rif_famas.mdl"
@@ -19,22 +16,17 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"famas"
-	//"secondary_ammo"		"None"
 
 	"weight"			"5"
 	"item_flags"			"0"
 	"damage"			"34"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_FAMAS.Single"
 		"special1"			"Weapon_FAMAS.Switch"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

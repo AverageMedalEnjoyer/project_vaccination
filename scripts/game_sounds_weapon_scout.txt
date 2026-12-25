@@ -1,4 +1,3 @@
-//Scout
 "Weapon_Scout.Single"
 {
 	"channel"		"CHAN_WEAPON"

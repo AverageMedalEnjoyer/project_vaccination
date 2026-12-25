@@ -1,4 +1,3 @@
-//FAMAS
 "Weapon_FAMAS.Single"
 {
 	"channel"		"CHAN_WEAPON"

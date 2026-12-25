@@ -1,4 +1,3 @@
-//AWP
 "Weapon_AWP.Single"
 {
 	"channel"		"CHAN_WEAPON"

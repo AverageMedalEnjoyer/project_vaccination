@@ -1,4 +1,3 @@
-//SCAR
 "Weapon_SCAR.Single"
 {
 	"channel"		"CHAN_WEAPON"

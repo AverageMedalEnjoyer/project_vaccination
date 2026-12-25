@@ -1,4 +1,3 @@
-// Aim down sights - values
 WeaponData
 {
 	IronSight
@@ -12,6 +11,5 @@ WeaponData
 		"pitch"		"0"
 	}
 
-	//modders if your model is flipped change this value to 0
 	"BuiltRightHanded"		"0" 
 }

@@ -1,4 +1,3 @@
-// Aim down sights - values
 WeaponData
 {
 	IronSight
@@ -10,8 +9,12 @@ WeaponData
 		"yaw"		"0"
 		"fov"		"0"
 		"pitch"		"-0.03"
+
+		"steady"	"0.9"
+		"steady_bone"	"v_weapon.bizon_parent"
+
+		"steady_fire"	"shoot1"
 	}
 
-	//modders if your model is flipped change this value to 0
 	"BuiltRightHanded"		"1" 
 }

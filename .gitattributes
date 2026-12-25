@@ -1,4 +1,1 @@
-# Store and check out every file exactly as it is: no line-ending conversion.
-# The content is the original release's, byte for byte, and some formats
-# (encrypted .ctx scripts, compiled shaders) must not be touched.
 * -text

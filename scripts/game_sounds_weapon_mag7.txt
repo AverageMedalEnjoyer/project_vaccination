@@ -1,4 +1,3 @@
-//MAG-7
 "Weapon_MAG7.Single"
 {
 	"channel"		"CHAN_WEAPON"

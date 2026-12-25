@@ -10,11 +10,10 @@ WeaponData
 		"yaw"		"0" //dont use this (gun will rotate as you look up/down)
 		"fov"		"0"
 		"pitch"		"0"
-		"tilt"		"25" //degrees each gun leans towards the other
-		"tilt_pitch"	"-3" //and turns, so the front sight sits in the rear one: down,
-		"tilt_yaw"	"2.6" //and outwards
-		"closer"	"1.6" //how far each gun moves towards the other
-		//evens up the right gun so it mirrors the left one (measured from the model)
+		"tilt"		"25"
+		"tilt_pitch"	"-3"
+		"tilt_yaw"	"2.6"
+		"closer"	"1.6"
 		"rightgun_forward"	"-0.248"
 		"rightgun_right"	"0.165"
 		"rightgun_up"		"0.523"

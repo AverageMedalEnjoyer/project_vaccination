@@ -1,12 +1,9 @@
-// Tec-9 (a choice for Support and Technician, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"pistol"
 	"BuiltRightHanded"		"1" 
-	"OneHanded"			"1"	// third person: the other arm hangs free, except to reload
+	"OneHanded"			"1"
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"Tec-9"
 	"viewmodel"			"models/weapons/v_pist_tec9.mdl"
 	"playermodel"			"models/weapons/w_pist_tec9.mdl"
@@ -20,21 +17,16 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"tec9"
-	//"secondary_ammo"		"None"
 
 	"weight"			"7"
 	"item_flags"			"0"
 	"damage"			"24"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_TEC9.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

@@ -1,4 +1,3 @@
-//PP-Bizon
 "Weapon_Bizon.Single"
 {
 	"channel"		"CHAN_WEAPON"

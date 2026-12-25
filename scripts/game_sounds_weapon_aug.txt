@@ -1,4 +1,3 @@
-//AUG
 "Weapon_AUG.Single"
 {
 	"channel"		"CHAN_WEAPON"

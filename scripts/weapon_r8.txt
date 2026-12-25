@@ -1,11 +1,8 @@
-// R8 Revolver (a choice for Assault and Sniper, see scripts/items/class_items.txt)
 WeaponData
 {
-	//CSS stuff
 	"PlayerAnimationExtension" 	"pistol"
 	"BuiltRightHanded"		"1" 
 	"AllowFlipping"			"1"
-	// Weapon data is loaded by both the Server and Client DLLs.
 	"printname"	"R8 Revolver"
 	"viewmodel"			"models/weapons/v_pist_r8.mdl"
 	"playermodel"			"models/weapons/w_pist_r8.mdl"
@@ -19,21 +16,16 @@ WeaponData
 	"default_clip2"			"-1"
 
 	"primary_ammo"			"r8"
-	//"secondary_ammo"		"None"
 
 	"weight"			"7"
 	"item_flags"			"0"
 	"damage"			"100"
 
-	// Sounds for the weapon. max of 16 sounds per category (i.e. max 16 "single_shot" sounds)
 	SoundData
 	{
-		//"reload"			"Weapon_AWP.Reload"
-		//"empty"				"Default.ClipEmpty_Rifle"
 		"single_shot"		"Weapon_R8.Single"
 	}
 
-	// Weapon Sprite data is loaded by the Client DLL.
 	TextureData
 	{
 		"weapon"

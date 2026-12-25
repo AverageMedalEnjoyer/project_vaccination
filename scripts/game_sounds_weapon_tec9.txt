@@ -1,4 +1,3 @@
-//Tec-9
 "Weapon_TEC9.Single"
 {
 	"channel"		"CHAN_WEAPON"

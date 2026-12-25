@@ -1,5 +1,3 @@
-// Draws the outlines of squad members behind walls (glow_outline_effect.cpp).
-// The other material it needs, dev/glow_color, comes with Half-Life 2.
 "screenspace_general"
 {
 	"$PIXSHADER"	"haloaddoutline_ps20"

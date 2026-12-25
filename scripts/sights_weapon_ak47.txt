@@ -1,4 +1,3 @@
-// Aim down sights - values
 WeaponData
 {
 	IronSight
@@ -7,15 +6,13 @@ WeaponData
 		"right"		"6.085"
 		"up"		"2.22"
 		"roll"		"0"
-		"yaw"		"0" //dont use this (gun will rotate as you look up/down)
+		"yaw"		"0"
 		"fov"		"0"
 		"pitch"		"-2.33"
 
-		// takes this much of the sideways movement out of the firing animation
 		"steady"	"0.7"
 		"steady_bone"	"v_weapon.AK47_Parent"
 	}
 
-	//modders if your model is flipped change this value to 0
 	"BuiltRightHanded"		"0" 
 }

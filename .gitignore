@@ -67,7 +67,6 @@ vcpkg_installed/
 Testing/
 .cache/
 
-# --- Files the game writes while running ---
 cfg/config.cfg
 cfg/serveroptions.cfg
 cfg/directconnect.cfg
@@ -89,35 +88,27 @@ logs/
 replay/
 materials/temp/
 
-# Navigation graphs: the game builds a map's the first time it loads.
 *.ain
 
-# Crash dumps
 *.mdmp
 *.dmp
 
-# Unfinished and compressed map downloads
 *.ztmp
 *.bsp.bz2
 
-# --- Left behind by Hammer and the map compile tools ---
 *.vmx
 *.prt
 *.lin
 *.pts
 
-# --- Console scripts for testing ---
 cfg/vac_t_*.cfg
 
-# --- Editor and system files ---
 .vs/
 .vscode/
 .DS_Store
 [Dd]esktop.ini
 *~
 
-# --- Windows Explorer thumbnail caches (some shipped inside the original's pack) ---
 [Tt]humbs.db
 
-# --- The mod's built game code, which players need (the debug symbols stay out) ---
 !bin/x64/*.dll
