@@ -20,7 +20,7 @@
 	{
 		SteamAppId				243750
 
-		// resource/Project-Vaccination-Game_*.txt has to match the name of this folder
+		// resource/project_vaccination_*.txt has to match the name of this folder
 		SearchPaths
 		{
 			// User add-ons: each VPK or subfolder in custom overrides the game's files.

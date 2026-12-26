@@ -8,7 +8,7 @@ This is actually standalone and you don't need Codename Cure on Steam to actuall
 
 1. Install **Source SDK Base 2013 Multiplayer** from Steam.
 2. Put this folder in `Steam\steamapps\sourcemods`. It has to be named
-   `Project-Vaccination-Game`, so if you downloaded the ZIP, take the `-main` off the end.
+   `project_vaccination`, so if you downloaded the ZIP, take the `-main` off the end.
 3. Restart Steam. "Project Vaccination" is now in your library.
 
 ## Credits
