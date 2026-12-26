@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/zombie/bareheaded"
+	"$alphatest"	"1"
+	"$no_draw"	"1"
+}

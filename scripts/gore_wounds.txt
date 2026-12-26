@@ -1,0 +1,159 @@
+// the torso and the stumps in the bind pose
+"GoreWounds"
+{
+	"male"
+	{
+		"zombie"	"zombie_male_"
+		"stumps"	"models/gibs/gore_male.mdl"
+		"ends"	"models/gibs/gore_ends_male.mdl"
+		"torso"	"-0 0.363 38.407 0 0.05 0.999 20.16"	// bottom, which way is up, height
+		"width"	"7.006 6.122 8.272 5.156"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"8.467 19.354 0.35"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"7.724 0.596 20.131 0.646 0.055 -0.762 3.1"	// shoulder, direction, thickness
+		"arm_l"	"8.621 1.841 55.979 3.438"
+		"arm_r"	"-8.623 1.835 55.99 3.44"
+		"elbow_l"	"15.251 2.116 48.549 2.123"
+		"elbow_r"	"-15.304 2.175 48.536 2.141"
+		"hip_l"	"3.666 -0.321 33.814 4.734"
+		"hip_r"	"-3.584 -0.333 33.726 4.719"
+		"knee_l"	"3.693 0.651 20.199 2.793"
+		"knee_r"	"-3.666 0.77 20.077 2.796"
+		"neck"	"0.013 -0.311 63.371 2.268"
+		"waist"	"-0.004 0.409 41.114 5.926"
+	}
+	"female"
+	{
+		"zombie"	"zombie_female_"
+		"stumps"	"models/gibs/gore_female.mdl"
+		"ends"	"models/gibs/gore_ends_female.mdl"
+		"torso"	"-0 0.149 37.793 0 0.009 1 19.336"	// bottom, which way is up, height
+		"width"	"6.233 5.278 5.6 4.611"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"8.121 18.563 0.35"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"5.697 0.27 20.1 0.541 0.039 -0.84 3.1"	// shoulder, direction, thickness
+		"arm_l"	"6.782 1.382 54.902 2.866"
+		"arm_r"	"-6.803 1.45 54.589 2.857"
+		"elbow_l"	"11.554 2.13 47.913 1.813"
+		"elbow_r"	"-11.527 2.183 47.894 1.816"
+		"hip_l"	"3.475 -0.287 34.947 4.455"
+		"hip_r"	"-3.473 -0.162 34.898 4.442"
+		"knee_l"	"3.155 -0.328 22.583 2.573"
+		"knee_r"	"-3.175 -0.37 22.458 2.559"
+		"neck"	"-0.132 0.095 61.683 1.876"
+		"waist"	"-0.006 0.073 42.312 4.698"
+	}
+	"sniper"
+	{
+		"zombie"	"zombie_sniper"
+		"stumps"	"models/gibs/gore_sniper.mdl"
+		"ends"	"models/gibs/gore_ends_sniper.mdl"
+		"torso"	"0 3.661 41.029 0 -0.128 0.992 21.524"	// bottom, which way is up, height
+		"width"	"6.139 11.894 11.306 8.328"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"9.04 20.663 1.7"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"8.265 1.203 21.573 0.646 -0.081 -0.759 4.4"	// shoulder, direction, thickness
+		"arm_l"	"10.169 2.567 61.365 5.075"
+		"arm_r"	"-9.948 3.005 61.69 4.923"
+		"elbow_l"	"16.767 3.229 52.934 2.776"
+		"elbow_r"	"-16.515 3.214 52.835 2.57"
+		"hip_l"	"5.8 0.145 37.724 5.673"
+		"hip_r"	"-6.244 0.15 37.698 5.718"
+		"knee_l"	"5.28 1.107 20.712 3.263"
+		"knee_r"	"-5.14 1.074 20.396 3.09"
+		"neck"	"-1.21 -1.525 69.843 5.016"
+		"waist"	"0.195 5.072 46.46 7.808"
+	}
+	"assault"
+	{
+		"zombie"	"zombie_assault"
+		"stumps"	"models/gibs/gore_assault.mdl"
+		"ends"	"models/gibs/gore_ends_assault.mdl"
+		"torso"	"0 1.747 40.862 0 -0.144 0.99 21.524"	// bottom, which way is up, height
+		"width"	"10.039 6.867 7.739 11.133"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"9.04 20.663 1.7"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"8.265 3.472 21.44 0.646 -0.093 -0.758 4.4"	// shoulder, direction, thickness
+		"arm_l"	"10.697 1.5 63.114 3.9"
+		"arm_r"	"-10.449 1.132 61.98 4.175"
+		"elbow_l"	"17.398 3.389 51.946 2.791"
+		"elbow_r"	"-17.03 3.177 52.778 2.755"
+		"hip_l"	"4.787 0.286 36.028 5.545"
+		"hip_r"	"-4.607 0.243 35.791 5.127"
+		"knee_l"	"5.031 0.056 20.287 3.533"
+		"knee_r"	"-5.101 -0.17 20.619 3.542"
+		"neck"	"-0.004 0.495 69.294 3.478"
+		"waist"	"0.026 -0.723 46.021 7.609"
+	}
+	"pointman"
+	{
+		"zombie"	"zombie_pointman"
+		"stumps"	"models/gibs/gore_pointman.mdl"
+		"ends"	"models/gibs/gore_ends_pointman.mdl"
+		"torso"	"0 -0.617 41.309 0 0.076 0.997 21.524"	// bottom, which way is up, height
+		"width"	"10.711 7.922 9.178 8.356"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"9.04 20.663 1.7"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"8.265 1.082 21.414 0.646 0.075 -0.76 4.4"	// shoulder, direction, thickness
+		"arm_l"	"10.537 2.214 61.39 3.929"
+		"arm_r"	"-9.696 2.314 61.983 4.07"
+		"elbow_l"	"16.913 3.266 53.531 2.852"
+		"elbow_r"	"-16.749 3.185 53.532 2.896"
+		"hip_l"	"4.888 -0.035 37.135 5.331"
+		"hip_r"	"-6.983 0.629 37.52 5.507"
+		"knee_l"	"5.036 -1.715 21.765 3.492"
+		"knee_r"	"-4.702 -1.576 21.201 3.518"
+		"neck"	"0.184 1.139 70.431 2.77"
+		"waist"	"0.185 0.554 47.097 7.855"
+	}
+	"support"
+	{
+		"zombie"	"zombie_support"
+		"stumps"	"models/gibs/gore_support.mdl"
+		"ends"	"models/gibs/gore_ends_support.mdl"
+		"torso"	"0 2.293 40.635 0 -0.074 0.997 21.524"	// bottom, which way is up, height
+		"width"	"10.583 8.794 7.917 10.761"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"9.04 20.663 1.7"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"8.265 1.415 21.899 0.646 -0.039 -0.763 4.4"	// shoulder, direction, thickness
+		"arm_l"	"10.322 2.207 61.56 3.986"
+		"arm_r"	"-10.318 2.475 61.867 4.028"
+		"elbow_l"	"16.734 3.644 53.323 3.005"
+		"elbow_r"	"-15.99 4.22 53.009 2.852"
+		"hip_l"	"4.493 -0.405 35.962 5.334"
+		"hip_r"	"-5.172 -1.417 36.822 5.464"
+		"knee_l"	"5.3 -1.881 20.629 3.643"
+		"knee_r"	"-5.307 -1.933 20.817 3.653"
+		"neck"	"-0.241 0.349 71.143 4.153"
+		"waist"	"-0.109 0.358 45.694 7.204"
+	}
+	"tech"
+	{
+		"zombie"	"zombie_tech"
+		"stumps"	"models/gibs/gore_tech.mdl"
+		"ends"	"models/gibs/gore_ends_tech.mdl"
+		"torso"	"0 -1.318 41.446 0 0.103 0.995 21.524"	// bottom, which way is up, height
+		"width"	"10.906 6.461 10.372 8.594"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"9.04 20.663 1.7"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"8.265 1.222 21.372 0.646 0.095 -0.758 4.4"	// shoulder, direction, thickness
+		"arm_l"	"10.326 2.203 61.559 3.981"
+		"arm_r"	"-10.327 2.478 61.845 4.03"
+		"elbow_l"	"16.732 3.642 53.327 3.005"
+		"elbow_r"	"-16.022 4.251 52.988 2.856"
+		"hip_l"	"4.494 -0.404 35.955 5.332"
+		"hip_r"	"-4.831 -1.14 35.823 5.368"
+		"knee_l"	"5.307 -1.876 20.577 3.641"
+		"knee_r"	"-5.323 -1.926 20.735 3.657"
+		"neck"	"-0.185 0.546 71.352 4.318"
+		"waist"	"0.234 -0.704 46.786 7.596"
+	}
+	"acid"
+	{
+		"zombie"	"zombie_acid"
+		"stumps"	"models/gibs/gore_acid.mdl"
+		"ends"	"models/gibs/gore_ends_acid.mdl"
+		"torso"	"-5.445 4.688 62.311 -0.128 -0.978 0.165 27.191"	// bottom, which way is up, height
+		"width"	"9.472 5.261 11.472 7.961"	// half of it to the side and to the front, at the bottom and the top
+		"ribs"	"11.42 26.103 0.5"	// lowest, highest, and how thick the skin or vest is
+		"arm"	"12.296 1.143 25.682 0.207 -0.978 0.035 5.5"	// shoulder, direction, thickness
+		"arm_l"	"4.655 -15.317 66.012 3.782"
+		"arm_r"	"-19.59 -17.353 64.41 3.886"
+		"elbow_l"	"13.922 -19.749 57.297 2.264"
+		"elbow_r"	"-28.322 -23.531 55.381 2.291"
+		"neck"	"-5.448 -24.835 71.24 4.974"
+	}
+}

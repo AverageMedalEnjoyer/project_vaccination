@@ -1,0 +1,9 @@
+"SpriteCard"
+{
+	"$basetexture"	"particle/gore/spray1/spray1"
+	"$blendframes"	"0"
+	"$maxsize"	".85"
+	"$startfadesize"	".675"
+	"$endfadesize"	".75"
+	"$depthblendscale"	"4"
+}

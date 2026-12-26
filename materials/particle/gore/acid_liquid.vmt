@@ -1,0 +1,8 @@
+"FloorLiquid"
+{
+	"$noise"	"particle/gore/liquid_noise"
+	"$liquidcolor"	"{176 192 100}"
+	"$shinecolor"	"{240 248 214}"
+	"$opacity"	"0.88"
+	"$flow"	"1"
+}

@@ -93,6 +93,9 @@
 	{
 		"wave"	"*#music/wavestart.mp3"
 		"wave"	"*#music/wavestart2.mp3"
+		"wave"	"*#music/hangar/action_01.mp3"
+		"wave"	"*#music/hangar/action_02.mp3"
+		"wave"	"*#music/techrooms/action_02.mp3"
 	}
 }
 
@@ -116,6 +119,50 @@
 	"soundlevel"	"SNDLVL_NONE"
 
 	"wave"	"*#music/lose-jingle.mp3"
+}
+
+"CureMusic.HordeCall"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"*#music/horde_call.wav"
+}
+
+"CureMusic.Calm"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"*#music/hangar/silence_01.mp3"
+		"wave"	"*#music/hangar/silence_02.mp3"
+		"wave"	"*#music/hangar/silence_03.mp3"
+		"wave"	"*#music/techrooms/silence_03.mp3"
+	}
+}
+
+"CureMusic.Tense"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"*#music/hangar/amb_01.mp3"
+		"wave"	"*#music/hangar/amb_02.mp3"
+		"wave"	"*#music/hangar/amb_03.mp3"
+	}
 }
 
 //

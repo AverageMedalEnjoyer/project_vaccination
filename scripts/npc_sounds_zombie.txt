@@ -92,19 +92,14 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/hit/Punch_Boxing_BodyHit03.wav"
-		"wave"	"npc/infected/hit/Punch_Boxing_BodyHit04.wav"
-		"wave"	"npc/infected/hit/Punch_Boxing_FaceHit4.wav"
-		"wave"	"npc/infected/hit/Punch_Boxing_FaceHit5.wav"
-		"wave"	"npc/infected/hit/Punch_Boxing_FaceHit6.wav"
-		"wave"	"npc/infected/hit/hit_punch_01.wav"
-		"wave"	"npc/infected/hit/hit_punch_02.wav"
-		"wave"	"npc/infected/hit/hit_punch_03.wav"
-		"wave"	"npc/infected/hit/hit_punch_04.wav"
-		"wave"	"npc/infected/hit/hit_punch_05.wav"
-		"wave"	"npc/infected/hit/hit_punch_06.wav"
-		"wave"	"npc/infected/hit/hit_punch_07.wav"
-		"wave"	"npc/infected/hit/hit_punch_08.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit01.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit02.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit03.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit04.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit05.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit06.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit07.wav"
+		"wave"	"npc/zombie/horde/hit/claw_hit08.wav"
 	}
 }
 
@@ -116,8 +111,10 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/miss/claw_miss_1.wav"
-		"wave"	"npc/infected/miss/claw_miss_2.wav"
+		"wave"	"npc/zombie/horde/hit/claw_miss01.wav"
+		"wave"	"npc/zombie/horde/hit/claw_miss02.wav"
+		"wave"	"npc/zombie/horde/hit/claw_miss03.wav"
+		"wave"	"npc/zombie/horde/hit/claw_miss04.wav"
 	}
 }
 
@@ -129,30 +126,22 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/been_shot/been_shot_01.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_02.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_04.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_05.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_06.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_08.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_09.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_12.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_13.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_14.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_18.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_19.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_20.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_21.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_22.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_24.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_30.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_31.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_32.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_33.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_34.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_35.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_36.wav"
-		"wave"	"npc/infected/action/been_shot/male/been_shot_37.wav"
+		"wave"	"npc/zombie/horde/male/pain01.wav"
+		"wave"	"npc/zombie/horde/male/pain02.wav"
+		"wave"	"npc/zombie/horde/male/pain03.wav"
+		"wave"	"npc/zombie/horde/male/pain04.wav"
+		"wave"	"npc/zombie/horde/male/pain05.wav"
+		"wave"	"npc/zombie/horde/male/pain06.wav"
+		"wave"	"npc/zombie/horde/male/pain07.wav"
+		"wave"	"npc/zombie/horde/male/pain08.wav"
+		"wave"	"npc/zombie/horde/male/pain09.wav"
+		"wave"	"npc/zombie/horde/male/pain10.wav"
+		"wave"	"npc/zombie/horde/male/pain11.wav"
+		"wave"	"npc/zombie/horde/male/pain12.wav"
+		"wave"	"npc/zombie/horde/male/pain13.wav"
+		"wave"	"npc/zombie/horde/male/pain14.wav"
+		"wave"	"npc/zombie/horde/male/pain15.wav"
+		"wave"	"npc/zombie/horde/male/pain16.wav"
 	}
 }
 
@@ -165,28 +154,18 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/alert/alert/alert13.wav"
-		"wave"	"npc/infected/alert/alert/alert16.wav"
-		"wave"	"npc/infected/alert/alert/alert23.wav"
-		"wave"	"npc/infected/alert/alert/alert22.wav"
-		"wave"	"npc/infected/alert/alert/alert25.wav"
-		"wave"	"npc/infected/alert/alert/alert26.wav"
-		"wave"	"npc/infected/alert/alert/alert27.wav"
-		"wave"	"npc/infected/alert/alert/alert36.wav"
-		"wave"	"npc/infected/alert/alert/alert37.wav"
-		"wave"	"npc/infected/alert/alert/alert38.wav"
-		"wave"	"npc/infected/alert/alert/alert39.wav"
-		"wave"	"npc/infected/alert/alert/alert40.wav"
-		"wave"	"npc/infected/alert/alert/alert41.wav"
-		"wave"	"npc/infected/alert/alert/alert42.wav"
-		"wave"	"npc/infected/alert/alert/alert43.wav"
-		"wave"	"npc/infected/alert/alert/alert44.wav"
-		"wave"	"npc/infected/alert/alert/male/alert50.wav"
-		"wave"	"npc/infected/alert/alert/male/alert51.wav"
-		"wave"	"npc/infected/alert/alert/male/alert52.wav"
-		"wave"	"npc/infected/alert/alert/male/alert53.wav"
-		"wave"	"npc/infected/alert/alert/male/alert54.wav"
-		"wave"	"npc/infected/alert/alert/male/alert55.wav"
+		"wave"	"npc/zombie/horde/male/alert01.wav"
+		"wave"	"npc/zombie/horde/male/alert02.wav"
+		"wave"	"npc/zombie/horde/male/alert03.wav"
+		"wave"	"npc/zombie/horde/male/alert04.wav"
+		"wave"	"npc/zombie/horde/male/alert05.wav"
+		"wave"	"npc/zombie/horde/male/alert06.wav"
+		"wave"	"npc/zombie/horde/male/alert07.wav"
+		"wave"	"npc/zombie/horde/male/alert08.wav"
+		"wave"	"npc/zombie/horde/male/alert09.wav"
+		"wave"	"npc/zombie/horde/male/alert10.wav"
+		"wave"	"npc/zombie/horde/male/alert11.wav"
+		"wave"	"npc/zombie/horde/male/alert12.wav"
 	}
 }
 
@@ -199,28 +178,22 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/idle/breathing/idle_breath_01.wav"
-		"wave"	"npc/infected/idle/breathing/idle_breath_02.wav"
-		"wave"	"npc/infected/idle/breathing/idle_breath_03.wav"
-		"wave"	"npc/infected/idle/breathing/idle_breath_04.wav"
-		"wave"	"npc/infected/idle/breathing/idle_breath_06.wav"
-		"wave"	"npc/infected/idle/moaning/moan01.wav"
-		"wave"	"npc/infected/idle/moaning/moan02.wav"
-		"wave"	"npc/infected/idle/moaning/moan03.wav"
-		"wave"	"npc/infected/idle/moaning/moan04.wav"
-		"wave"	"npc/infected/idle/moaning/moan05.wav"
-		"wave"	"npc/infected/idle/moaning/moan06.wav"
-		"wave"	"npc/infected/idle/moaning/moan07.wav"
-		"wave"	"npc/infected/idle/moaning/moan08.wav"
-		"wave"	"npc/infected/idle/moaning/moan09.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling01.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling02.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling03.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling04.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling05.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling06.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling07.wav"
-		"wave"	"npc/infected/idle/mumbling/mumbling08.wav"
+		"wave"	"npc/zombie/horde/male/idle01.wav"
+		"wave"	"npc/zombie/horde/male/idle02.wav"
+		"wave"	"npc/zombie/horde/male/idle03.wav"
+		"wave"	"npc/zombie/horde/male/idle04.wav"
+		"wave"	"npc/zombie/horde/male/idle05.wav"
+		"wave"	"npc/zombie/horde/male/idle06.wav"
+		"wave"	"npc/zombie/horde/male/idle07.wav"
+		"wave"	"npc/zombie/horde/male/idle08.wav"
+		"wave"	"npc/zombie/horde/male/idle09.wav"
+		"wave"	"npc/zombie/horde/male/idle10.wav"
+		"wave"	"npc/zombie/horde/male/idle11.wav"
+		"wave"	"npc/zombie/horde/male/idle12.wav"
+		"wave"	"npc/zombie/horde/male/idle13.wav"
+		"wave"	"npc/zombie/horde/male/idle14.wav"
+		"wave"	"npc/zombie/horde/male/idle15.wav"
+		"wave"	"npc/zombie/horde/male/idle16.wav"
 	}
 }
 
@@ -233,59 +206,48 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/die/mp/odd_2.wav"
-		"wave"	"npc/infected/action/die/mp/odd_3.wav"
-		"wave"	"npc/infected/action/die/mp/odd_4.wav"
-		"wave"	"npc/infected/action/die/mp/odd_5.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_1.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_2.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_3.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_4.wav"
-		"wave"	"npc/infected/action/die/death_14.wav"
-		"wave"	"npc/infected/action/die/death_17.wav"
-		"wave"	"npc/infected/action/die/death_18.wav"
-		"wave"	"npc/infected/action/die/death_19.wav"
-		"wave"	"npc/infected/action/die/death_22.wav"
-		"wave"	"npc/infected/action/die/death_23.wav"
-		"wave"	"npc/infected/action/die/death_24.wav"
-		"wave"	"npc/infected/action/die/death_25.wav"
-		"wave"	"npc/infected/action/die/death_26.wav"
-		"wave"	"npc/infected/action/die/death_27.wav"
-		"wave"	"npc/infected/action/die/death_28.wav"
-		"wave"	"npc/infected/action/die/death_29.wav"
-		"wave"	"npc/infected/action/die/death_30.wav"
-		"wave"	"npc/infected/action/die/death_32.wav"
-		"wave"	"npc/infected/action/die/death_33.wav"
-		"wave"	"npc/infected/action/die/death_34.wav"
-		"wave"	"npc/infected/action/die/death_35.wav"
-		"wave"	"npc/infected/action/die/death_36.wav"
-		"wave"	"npc/infected/action/die/death_37.wav"
-		"wave"	"npc/infected/action/die/death_38.wav"
-		"wave"	"npc/infected/action/die/male/death_40.wav"
-		"wave"	"npc/infected/action/die/male/death_41.wav"
-		"wave"	"npc/infected/action/die/male/death_42.wav"
-		"wave"	"npc/infected/action/die/male/death_43.wav"
-		"wave"	"npc/infected/action/die/male/death_44.wav"
-		"wave"	"npc/infected/action/die/male/death_45.wav"
-		"wave"	"npc/infected/action/die/male/death_46.wav"
-		"wave"	"npc/infected/action/die/male/death_47.wav"
-		"wave"	"npc/infected/action/die/male/death_48.wav"
-		"wave"	"npc/infected/action/die/male/death_49.wav"
+		"wave"	"npc/zombie/horde/male/die01.wav"
+		"wave"	"npc/zombie/horde/male/die02.wav"
+		"wave"	"npc/zombie/horde/male/die03.wav"
+		"wave"	"npc/zombie/horde/male/die04.wav"
+		"wave"	"npc/zombie/horde/male/die05.wav"
+		"wave"	"npc/zombie/horde/male/die06.wav"
+		"wave"	"npc/zombie/horde/male/die07.wav"
+		"wave"	"npc/zombie/horde/male/die08.wav"
+		"wave"	"npc/zombie/horde/male/die09.wav"
+		"wave"	"npc/zombie/horde/male/die10.wav"
+		"wave"	"npc/zombie/horde/male/die11.wav"
+		"wave"	"npc/zombie/horde/male/die12.wav"
+		"wave"	"npc/zombie/horde/male/die13.wav"
+		"wave"	"npc/zombie/horde/male/die14.wav"
+		"wave"	"npc/zombie/horde/male/die15.wav"
+		"wave"	"npc/zombie/horde/male/die16.wav"
 	}
 }
 
 "Zombie.Attack"
 {
 	"channel"		"CHAN_VOICE"
-	"volume"		"0.600"
-	"pitch"			"95, 105"
-
-	"soundlevel"	"SNDLVL_NORM"
+	"volume"		"0.95"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_85dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/zombie/zo_attack1.wav"
-		"wave"	"npc/zombie/zo_attack2.wav"
+		"wave"	"npc/zombie/horde/male/attack01.wav"
+		"wave"	"npc/zombie/horde/male/attack02.wav"
+		"wave"	"npc/zombie/horde/male/attack03.wav"
+		"wave"	"npc/zombie/horde/male/attack04.wav"
+		"wave"	"npc/zombie/horde/male/attack05.wav"
+		"wave"	"npc/zombie/horde/male/attack06.wav"
+		"wave"	"npc/zombie/horde/male/attack07.wav"
+		"wave"	"npc/zombie/horde/male/attack08.wav"
+		"wave"	"npc/zombie/horde/male/attack09.wav"
+		"wave"	"npc/zombie/horde/male/attack10.wav"
+		"wave"	"npc/zombie/horde/male/attack11.wav"
+		"wave"	"npc/zombie/horde/male/attack12.wav"
+		"wave"	"npc/zombie/horde/male/attack13.wav"
+		"wave"	"npc/zombie/horde/male/attack14.wav"
 	}
 }
 
@@ -354,28 +316,16 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/alert/alert/alert13.wav"
-		"wave"	"npc/infected/alert/alert/alert16.wav"
-		"wave"	"npc/infected/alert/alert/alert23.wav"
-		"wave"	"npc/infected/alert/alert/alert22.wav"
-		"wave"	"npc/infected/alert/alert/alert25.wav"
-		"wave"	"npc/infected/alert/alert/alert26.wav"
-		"wave"	"npc/infected/alert/alert/alert27.wav"
-		"wave"	"npc/infected/alert/alert/alert36.wav"
-		"wave"	"npc/infected/alert/alert/alert37.wav"
-		"wave"	"npc/infected/alert/alert/alert38.wav"
-		"wave"	"npc/infected/alert/alert/alert39.wav"
-		"wave"	"npc/infected/alert/alert/alert40.wav"
-		"wave"	"npc/infected/alert/alert/alert41.wav"
-		"wave"	"npc/infected/alert/alert/alert42.wav"
-		"wave"	"npc/infected/alert/alert/alert43.wav"
-		"wave"	"npc/infected/alert/alert/alert44.wav"
-		"wave"	"npc/infected/alert/alert/female/alert50.wav"
-		"wave"	"npc/infected/alert/alert/female/alert51.wav"
-		"wave"	"npc/infected/alert/alert/female/alert52.wav"
-		"wave"	"npc/infected/alert/alert/female/alert53.wav"
-		"wave"	"npc/infected/alert/alert/female/alert54.wav"
-		"wave"	"npc/infected/alert/alert/female/alert55.wav"
+		"wave"	"npc/zombie/horde/female/alert01.wav"
+		"wave"	"npc/zombie/horde/female/alert02.wav"
+		"wave"	"npc/zombie/horde/female/alert03.wav"
+		"wave"	"npc/zombie/horde/female/alert04.wav"
+		"wave"	"npc/zombie/horde/female/alert05.wav"
+		"wave"	"npc/zombie/horde/female/alert06.wav"
+		"wave"	"npc/zombie/horde/female/alert07.wav"
+		"wave"	"npc/zombie/horde/female/alert08.wav"
+		"wave"	"npc/zombie/horde/female/alert09.wav"
+		"wave"	"npc/zombie/horde/female/alert10.wav"
 	}
 }
 
@@ -388,38 +338,24 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/rage/male/rage_50.wav"
-		"wave"	"npc/infected/action/rage/male/rage_51.wav"
-		"wave"	"npc/infected/action/rage/male/rage_52.wav"
-		"wave"	"npc/infected/action/rage/male/rage_53.wav"
-		"wave"	"npc/infected/action/rage/male/rage_54.wav"
-		"wave"	"npc/infected/action/rage/male/rage_55.wav"
-		"wave"	"npc/infected/action/rage/male/rage_56.wav"
-		"wave"	"npc/infected/action/rage/male/rage_57.wav"
-		"wave"	"npc/infected/action/rage/male/rage_58.wav"
-		"wave"	"npc/infected/action/rage/male/rage_59.wav"
-		"wave"	"npc/infected/action/rage/male/rage_60.wav"
-		"wave"	"npc/infected/action/rage/male/rage_61.wav"
-		"wave"	"npc/infected/action/rage/male/rage_62.wav"
-		"wave"	"npc/infected/action/rage/male/rage_64.wav"
-		"wave"	"npc/infected/action/rage/male/rage_65.wav"
-		"wave"	"npc/infected/action/rage/male/rage_66.wav"
-		"wave"	"npc/infected/action/rage/male/rage_67.wav"
-		"wave"	"npc/infected/action/rage/male/rage_68.wav"
-		"wave"	"npc/infected/action/rage/male/rage_69.wav"
-		"wave"	"npc/infected/action/rage/male/rage_70.wav"
-		"wave"	"npc/infected/action/rage/male/rage_71.wav"
-		"wave"	"npc/infected/action/rage/male/rage_72.wav"
-		"wave"	"npc/infected/action/rage/male/rage_73.wav"
-		"wave"	"npc/infected/action/rage/male/rage_74.wav"
-		"wave"	"npc/infected/action/rage/male/rage_75.wav"
-		"wave"	"npc/infected/action/rage/male/rage_76.wav"
-		"wave"	"npc/infected/action/rage/male/rage_77.wav"
-		"wave"	"npc/infected/action/rage/male/rage_78.wav"
-		"wave"	"npc/infected/action/rage/male/rage_79.wav"
-		"wave"	"npc/infected/action/rage/male/rage_80.wav"
-		"wave"	"npc/infected/action/rage/male/rage_81.wav"
-		"wave"	"npc/infected/action/rage/male/rage_82.wav"
+		"wave"	"npc/zombie/horde/male/rage01.wav"
+		"wave"	"npc/zombie/horde/male/rage02.wav"
+		"wave"	"npc/zombie/horde/male/rage03.wav"
+		"wave"	"npc/zombie/horde/male/rage04.wav"
+		"wave"	"npc/zombie/horde/male/rage05.wav"
+		"wave"	"npc/zombie/horde/male/rage06.wav"
+		"wave"	"npc/zombie/horde/male/rage07.wav"
+		"wave"	"npc/zombie/horde/male/rage08.wav"
+		"wave"	"npc/zombie/horde/male/rage09.wav"
+		"wave"	"npc/zombie/horde/male/rage10.wav"
+		"wave"	"npc/zombie/horde/male/rage11.wav"
+		"wave"	"npc/zombie/horde/male/rage12.wav"
+		"wave"	"npc/zombie/horde/male/rage13.wav"
+		"wave"	"npc/zombie/horde/male/rage14.wav"
+		"wave"	"npc/zombie/horde/male/rage15.wav"
+		"wave"	"npc/zombie/horde/male/rage16.wav"
+		"wave"	"npc/zombie/horde/male/rage17.wav"
+		"wave"	"npc/zombie/horde/male/rage18.wav"
 	}
 }
 
@@ -432,38 +368,24 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/rage/female/rage_50.wav"
-		"wave"	"npc/infected/action/rage/female/rage_51.wav"
-		"wave"	"npc/infected/action/rage/female/rage_52.wav"
-		"wave"	"npc/infected/action/rage/female/rage_53.wav"
-		"wave"	"npc/infected/action/rage/female/rage_54.wav"
-		"wave"	"npc/infected/action/rage/female/rage_55.wav"
-		"wave"	"npc/infected/action/rage/female/rage_56.wav"
-		"wave"	"npc/infected/action/rage/female/rage_57.wav"
-		"wave"	"npc/infected/action/rage/female/rage_58.wav"
-		"wave"	"npc/infected/action/rage/female/rage_59.wav"
-		"wave"	"npc/infected/action/rage/female/rage_60.wav"
-		"wave"	"npc/infected/action/rage/female/rage_61.wav"
-		"wave"	"npc/infected/action/rage/female/rage_62.wav"
-		"wave"	"npc/infected/action/rage/female/rage_64.wav"
-		"wave"	"npc/infected/action/rage/female/rage_65.wav"
-		"wave"	"npc/infected/action/rage/female/rage_66.wav"
-		"wave"	"npc/infected/action/rage/female/rage_67.wav"
-		"wave"	"npc/infected/action/rage/female/rage_68.wav"
-		"wave"	"npc/infected/action/rage/female/rage_69.wav"
-		"wave"	"npc/infected/action/rage/female/rage_70.wav"
-		"wave"	"npc/infected/action/rage/female/rage_71.wav"
-		"wave"	"npc/infected/action/rage/female/rage_72.wav"
-		"wave"	"npc/infected/action/rage/female/rage_73.wav"
-		"wave"	"npc/infected/action/rage/female/rage_74.wav"
-		"wave"	"npc/infected/action/rage/female/rage_75.wav"
-		"wave"	"npc/infected/action/rage/female/rage_76.wav"
-		"wave"	"npc/infected/action/rage/female/rage_77.wav"
-		"wave"	"npc/infected/action/rage/female/rage_78.wav"
-		"wave"	"npc/infected/action/rage/female/rage_79.wav"
-		"wave"	"npc/infected/action/rage/female/rage_80.wav"
-		"wave"	"npc/infected/action/rage/female/rage_81.wav"
-		"wave"	"npc/infected/action/rage/female/rage_82.wav"
+		"wave"	"npc/zombie/horde/female/rage01.wav"
+		"wave"	"npc/zombie/horde/female/rage02.wav"
+		"wave"	"npc/zombie/horde/female/rage03.wav"
+		"wave"	"npc/zombie/horde/female/rage04.wav"
+		"wave"	"npc/zombie/horde/female/rage05.wav"
+		"wave"	"npc/zombie/horde/female/rage06.wav"
+		"wave"	"npc/zombie/horde/female/rage07.wav"
+		"wave"	"npc/zombie/horde/female/rage08.wav"
+		"wave"	"npc/zombie/horde/female/rage09.wav"
+		"wave"	"npc/zombie/horde/female/rage10.wav"
+		"wave"	"npc/zombie/horde/female/rage11.wav"
+		"wave"	"npc/zombie/horde/female/rage12.wav"
+		"wave"	"npc/zombie/horde/female/rage13.wav"
+		"wave"	"npc/zombie/horde/female/rage14.wav"
+		"wave"	"npc/zombie/horde/female/rage15.wav"
+		"wave"	"npc/zombie/horde/female/rage16.wav"
+		"wave"	"npc/zombie/horde/female/rage17.wav"
+		"wave"	"npc/zombie/horde/female/rage18.wav"
 	}
 }
 
@@ -475,30 +397,20 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/been_shot/been_shot_01.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_02.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_04.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_05.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_06.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_08.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_09.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_12.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_13.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_14.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_18.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_19.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_20.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_21.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_22.wav"
-		"wave"	"npc/infected/action/been_shot/been_shot_24.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_30.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_31.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_32.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_33.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_34.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_35.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_36.wav"
-		"wave"	"npc/infected/action/been_shot/female/been_shot_37.wav"
+		"wave"	"npc/zombie/horde/female/pain01.wav"
+		"wave"	"npc/zombie/horde/female/pain02.wav"
+		"wave"	"npc/zombie/horde/female/pain03.wav"
+		"wave"	"npc/zombie/horde/female/pain04.wav"
+		"wave"	"npc/zombie/horde/female/pain05.wav"
+		"wave"	"npc/zombie/horde/female/pain06.wav"
+		"wave"	"npc/zombie/horde/female/pain07.wav"
+		"wave"	"npc/zombie/horde/female/pain08.wav"
+		"wave"	"npc/zombie/horde/female/pain09.wav"
+		"wave"	"npc/zombie/horde/female/pain10.wav"
+		"wave"	"npc/zombie/horde/female/pain11.wav"
+		"wave"	"npc/zombie/horde/female/pain12.wav"
+		"wave"	"npc/zombie/horde/female/pain13.wav"
+		"wave"	"npc/zombie/horde/female/pain14.wav"
 	}
 }
 
@@ -511,92 +423,198 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/die/mp/odd_2.wav"
-		"wave"	"npc/infected/action/die/mp/odd_3.wav"
-		"wave"	"npc/infected/action/die/mp/odd_4.wav"
-		"wave"	"npc/infected/action/die/mp/odd_5.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_1.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_2.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_3.wav"
-		"wave"	"npc/infected/action/die/mp/squeal_4.wav"
-		"wave"	"npc/infected/action/die/death_14.wav"
-		"wave"	"npc/infected/action/die/death_17.wav"
-		"wave"	"npc/infected/action/die/death_18.wav"
-		"wave"	"npc/infected/action/die/death_19.wav"
-		"wave"	"npc/infected/action/die/death_22.wav"
-		"wave"	"npc/infected/action/die/death_23.wav"
-		"wave"	"npc/infected/action/die/death_24.wav"
-		"wave"	"npc/infected/action/die/death_25.wav"
-		"wave"	"npc/infected/action/die/death_26.wav"
-		"wave"	"npc/infected/action/die/death_27.wav"
-		"wave"	"npc/infected/action/die/death_28.wav"
-		"wave"	"npc/infected/action/die/death_29.wav"
-		"wave"	"npc/infected/action/die/death_30.wav"
-		"wave"	"npc/infected/action/die/death_32.wav"
-		"wave"	"npc/infected/action/die/death_33.wav"
-		"wave"	"npc/infected/action/die/death_34.wav"
-		"wave"	"npc/infected/action/die/death_35.wav"
-		"wave"	"npc/infected/action/die/death_36.wav"
-		"wave"	"npc/infected/action/die/death_37.wav"
-		"wave"	"npc/infected/action/die/death_38.wav"
-		"wave"	"npc/infected/action/die/female/death_40.wav"
-		"wave"	"npc/infected/action/die/female/death_41.wav"
-		"wave"	"npc/infected/action/die/female/death_42.wav"
-		"wave"	"npc/infected/action/die/female/death_43.wav"
-		"wave"	"npc/infected/action/die/female/death_44.wav"
-		"wave"	"npc/infected/action/die/female/death_45.wav"
-		"wave"	"npc/infected/action/die/female/death_46.wav"
-		"wave"	"npc/infected/action/die/female/death_47.wav"
-		"wave"	"npc/infected/action/die/female/death_48.wav"
-		"wave"	"npc/infected/action/die/female/death_49.wav"
+		"wave"	"npc/zombie/horde/female/die01.wav"
+		"wave"	"npc/zombie/horde/female/die02.wav"
+		"wave"	"npc/zombie/horde/female/die03.wav"
+		"wave"	"npc/zombie/horde/female/die04.wav"
+		"wave"	"npc/zombie/horde/female/die05.wav"
+		"wave"	"npc/zombie/horde/female/die06.wav"
+		"wave"	"npc/zombie/horde/female/die07.wav"
+		"wave"	"npc/zombie/horde/female/die08.wav"
+		"wave"	"npc/zombie/horde/female/die09.wav"
+		"wave"	"npc/zombie/horde/female/die10.wav"
+		"wave"	"npc/zombie/horde/female/die11.wav"
+		"wave"	"npc/zombie/horde/female/die12.wav"
+		"wave"	"npc/zombie/horde/female/die13.wav"
+		"wave"	"npc/zombie/horde/female/die14.wav"
 	}
 }
 
 "Zombie.HeadBurst"
 {
 	"channel"		"CHAN_STATIC"
-	"volume"		"1.0"
-	"pitch"		"92,108"
-	"soundlevel"		"SNDLVL_85dB"
+	"volume"		"0.85"
+	"pitch"		"94,106"
+	"soundlevel"		"SNDLVL_80dB"
 
 	"rndwave"
 	{
-		"wave"	")npc/infected/gore/melee/melee_skull_break_01.wav"
-		"wave"	")npc/infected/gore/melee/melee_skull_break_02.wav"
+		"wave"	")npc/zombie/gore/head_pop01.wav"
+		"wave"	")npc/zombie/gore/head_pop02.wav"
+		"wave"	")npc/zombie/gore/head_pop03.wav"
+		"wave"	")npc/zombie/gore/head_pop04.wav"
+		"wave"	")npc/zombie/gore/head_pop05.wav"
+		"wave"	")npc/zombie/gore/head_pop06.wav"
 	}
 }
 
 "Zombie.HeadBurstSplatter"
 {
 	"channel"		"CHAN_STATIC"
-	"volume"		"0.90"
+	"volume"		"0.70"
 	"pitch"		"90,110"
-	"soundlevel"		"SNDLVL_85dB"
+	"soundlevel"		"SNDLVL_75dB"
 
 	"rndwave"
 	{
-		"wave"	")player/survivor/splat/zombie_blood_spray_01.wav"
-		"wave"	")player/survivor/splat/zombie_blood_spray_02.wav"
-		"wave"	")player/survivor/splat/zombie_blood_spray_03.wav"
-		"wave"	")player/survivor/splat/zombie_blood_spray_04.wav"
-		"wave"	")player/survivor/splat/zombie_blood_spray_05.wav"
-		"wave"	")player/survivor/splat/zombie_blood_spray_06.wav"
+		"wave"	")npc/zombie/gore/splat01.wav"
+		"wave"	")npc/zombie/gore/splat02.wav"
+		"wave"	")npc/zombie/gore/splat03.wav"
+		"wave"	")npc/zombie/gore/splat04.wav"
+		"wave"	")npc/zombie/gore/splat05.wav"
+		"wave"	")npc/zombie/gore/splat06.wav"
 	}
 }
 
 "Zombie.HeadBurstGore"
 {
 	"channel"		"CHAN_STATIC"
-	"volume"		"1.0"
-	"pitch"		"95,105"
+	"volume"		"0.75"
+	"pitch"		"92,106"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/neck01.wav"
+		"wave"	")npc/zombie/gore/neck02.wav"
+		"wave"	")npc/zombie/gore/neck03.wav"
+		"wave"	")npc/zombie/gore/neck04.wav"
+	}
+}
+
+"Zombie.GoreBullet"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.65"
+	"pitch"		"92,110"
+	"soundlevel"		"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/bullet01.wav"
+		"wave"	")npc/zombie/gore/bullet02.wav"
+		"wave"	")npc/zombie/gore/bullet03.wav"
+		"wave"	")npc/zombie/gore/bullet04.wav"
+		"wave"	")npc/zombie/gore/bullet05.wav"
+		"wave"	")npc/zombie/gore/bullet06.wav"
+		"wave"	")npc/zombie/gore/bullet07.wav"
+		"wave"	")npc/zombie/gore/bullet08.wav"
+		"wave"	")npc/zombie/gore/bullet09.wav"
+		"wave"	")npc/zombie/gore/bullet10.wav"
+	}
+}
+
+"Zombie.GoreHole"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.80"
+	"pitch"		"90,104"
+	"soundlevel"		"SNDLVL_80dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/hole01.wav"
+		"wave"	")npc/zombie/gore/hole02.wav"
+		"wave"	")npc/zombie/gore/hole03.wav"
+		"wave"	")npc/zombie/gore/hole04.wav"
+		"wave"	")npc/zombie/gore/hole05.wav"
+		"wave"	")npc/zombie/gore/hole06.wav"
+	}
+}
+
+"Zombie.GoreBone"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.75"
+	"pitch"		"90,108"
+	"soundlevel"		"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/bone01.wav"
+		"wave"	")npc/zombie/gore/bone02.wav"
+		"wave"	")npc/zombie/gore/bone03.wav"
+		"wave"	")npc/zombie/gore/bone04.wav"
+		"wave"	")npc/zombie/gore/bone05.wav"
+		"wave"	")npc/zombie/gore/bone06.wav"
+	}
+}
+
+"Zombie.GoreTear"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.65"
+	"pitch"		"92,110"
+	"soundlevel"		"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/tear01.wav"
+		"wave"	")npc/zombie/gore/tear02.wav"
+		"wave"	")npc/zombie/gore/tear03.wav"
+		"wave"	")npc/zombie/gore/tear04.wav"
+		"wave"	")npc/zombie/gore/tear05.wav"
+		"wave"	")npc/zombie/gore/tear06.wav"
+	}
+}
+
+"Zombie.GoreSpurt"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.60"
+	"pitch"		"92,108"
+	"soundlevel"		"SNDLVL_65dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/spurt01.wav"
+		"wave"	")npc/zombie/gore/spurt02.wav"
+		"wave"	")npc/zombie/gore/spurt03.wav"
+		"wave"	")npc/zombie/gore/spurt04.wav"
+	}
+}
+
+"Zombie.GoreRuin"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.90"
+	"pitch"		"92,106"
 	"soundlevel"		"SNDLVL_85dB"
 
 	"rndwave"
 	{
-		"wave"	")npc/infected/gore/headless/headless_1.wav"
-		"wave"	")npc/infected/gore/headless/headless_2.wav"
-		"wave"	")npc/infected/gore/headless/headless_3.wav"
-		"wave"	")npc/infected/gore/headless/headless_4.wav"
+		"wave"	")npc/zombie/gore/ruin01.wav"
+		"wave"	")npc/zombie/gore/ruin02.wav"
+		"wave"	")npc/zombie/gore/ruin03.wav"
+		"wave"	")npc/zombie/gore/ruin04.wav"
+	}
+}
+
+"Zombie.GoreChunk"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.45"
+	"pitch"		"90,120"
+	"soundlevel"		"SNDLVL_65dB"
+
+	"rndwave"
+	{
+		"wave"	")npc/zombie/gore/chunk01.wav"
+		"wave"	")npc/zombie/gore/chunk02.wav"
+		"wave"	")npc/zombie/gore/chunk03.wav"
+		"wave"	")npc/zombie/gore/chunk04.wav"
+		"wave"	")npc/zombie/gore/chunk05.wav"
+		"wave"	")npc/zombie/gore/chunk06.wav"
 	}
 }
 
@@ -619,25 +637,419 @@
 
 	"rndwave"
 	{
-		"wave"	"npc/infected/action/shoved/mp/shoved_long_1.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_long_2.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_long_3.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_01.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_02.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_03.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_04.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_05.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_06.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_07.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_08.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_09.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_10.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_11.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_12.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_13.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_14.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_15.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_16.wav"
-		"wave"	"npc/infected/action/shoved/mp/shoved_17.wav"
+		"wave"	"npc/zombie/horde/male/shoved01.wav"
+		"wave"	"npc/zombie/horde/male/shoved02.wav"
+		"wave"	"npc/zombie/horde/male/shoved03.wav"
+		"wave"	"npc/zombie/horde/male/shoved04.wav"
+		"wave"	"npc/zombie/horde/male/shoved05.wav"
+		"wave"	"npc/zombie/horde/male/shoved06.wav"
+		"wave"	"npc/zombie/horde/male/shoved07.wav"
+		"wave"	"npc/zombie/horde/male/shoved08.wav"
+		"wave"	"npc/zombie/horde/male/shoved09.wav"
+		"wave"	"npc/zombie/horde/male/shoved10.wav"
 	}
+}
+
+"Zombie.Pain.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_65dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/pain01.wav"
+		"wave"	"npc/zombie/horde/soldier/pain02.wav"
+		"wave"	"npc/zombie/horde/soldier/pain03.wav"
+		"wave"	"npc/zombie/horde/soldier/pain04.wav"
+		"wave"	"npc/zombie/horde/soldier/pain05.wav"
+		"wave"	"npc/zombie/horde/soldier/pain06.wav"
+		"wave"	"npc/zombie/horde/soldier/pain07.wav"
+		"wave"	"npc/zombie/horde/soldier/pain08.wav"
+		"wave"	"npc/zombie/horde/soldier/pain09.wav"
+		"wave"	"npc/zombie/horde/soldier/pain10.wav"
+	}
+}
+
+"Zombie.Alert.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.90"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/alert01.wav"
+		"wave"	"npc/zombie/horde/soldier/alert02.wav"
+		"wave"	"npc/zombie/horde/soldier/alert03.wav"
+		"wave"	"npc/zombie/horde/soldier/alert04.wav"
+		"wave"	"npc/zombie/horde/soldier/alert05.wav"
+		"wave"	"npc/zombie/horde/soldier/alert06.wav"
+		"wave"	"npc/zombie/horde/soldier/alert07.wav"
+		"wave"	"npc/zombie/horde/soldier/alert08.wav"
+	}
+}
+
+"Zombie.Idle.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.80"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/idle01.wav"
+		"wave"	"npc/zombie/horde/female/idle02.wav"
+		"wave"	"npc/zombie/horde/female/idle03.wav"
+		"wave"	"npc/zombie/horde/female/idle04.wav"
+		"wave"	"npc/zombie/horde/female/idle05.wav"
+		"wave"	"npc/zombie/horde/female/idle06.wav"
+		"wave"	"npc/zombie/horde/female/idle07.wav"
+		"wave"	"npc/zombie/horde/female/idle08.wav"
+		"wave"	"npc/zombie/horde/female/idle09.wav"
+		"wave"	"npc/zombie/horde/female/idle10.wav"
+		"wave"	"npc/zombie/horde/female/idle11.wav"
+		"wave"	"npc/zombie/horde/female/idle12.wav"
+		"wave"	"npc/zombie/horde/female/idle13.wav"
+	}
+}
+
+"Zombie.Idle.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.80"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/idle01.wav"
+		"wave"	"npc/zombie/horde/soldier/idle02.wav"
+		"wave"	"npc/zombie/horde/soldier/idle03.wav"
+		"wave"	"npc/zombie/horde/soldier/idle04.wav"
+		"wave"	"npc/zombie/horde/soldier/idle05.wav"
+		"wave"	"npc/zombie/horde/soldier/idle06.wav"
+		"wave"	"npc/zombie/horde/soldier/idle07.wav"
+		"wave"	"npc/zombie/horde/soldier/idle08.wav"
+	}
+}
+
+"Zombie.Die.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.80"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_65dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/die01.wav"
+		"wave"	"npc/zombie/horde/soldier/die02.wav"
+		"wave"	"npc/zombie/horde/soldier/die03.wav"
+		"wave"	"npc/zombie/horde/soldier/die04.wav"
+		"wave"	"npc/zombie/horde/soldier/die05.wav"
+		"wave"	"npc/zombie/horde/soldier/die06.wav"
+		"wave"	"npc/zombie/horde/soldier/die07.wav"
+		"wave"	"npc/zombie/horde/soldier/die08.wav"
+	}
+}
+
+"Zombie.Rage.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.85"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/rage01.wav"
+		"wave"	"npc/zombie/horde/soldier/rage02.wav"
+		"wave"	"npc/zombie/horde/soldier/rage03.wav"
+		"wave"	"npc/zombie/horde/soldier/rage04.wav"
+		"wave"	"npc/zombie/horde/soldier/rage05.wav"
+		"wave"	"npc/zombie/horde/soldier/rage06.wav"
+		"wave"	"npc/zombie/horde/soldier/rage07.wav"
+		"wave"	"npc/zombie/horde/soldier/rage08.wav"
+		"wave"	"npc/zombie/horde/soldier/rage09.wav"
+		"wave"	"npc/zombie/horde/soldier/rage10.wav"
+	}
+}
+
+"Zombie.Shoved.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.90"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/shoved01.wav"
+		"wave"	"npc/zombie/horde/female/shoved02.wav"
+		"wave"	"npc/zombie/horde/female/shoved03.wav"
+		"wave"	"npc/zombie/horde/female/shoved04.wav"
+		"wave"	"npc/zombie/horde/female/shoved05.wav"
+		"wave"	"npc/zombie/horde/female/shoved06.wav"
+		"wave"	"npc/zombie/horde/female/shoved07.wav"
+		"wave"	"npc/zombie/horde/female/shoved08.wav"
+	}
+}
+
+"Zombie.Shoved.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.90"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/shoved01.wav"
+		"wave"	"npc/zombie/horde/soldier/shoved02.wav"
+		"wave"	"npc/zombie/horde/soldier/shoved03.wav"
+		"wave"	"npc/zombie/horde/soldier/shoved04.wav"
+		"wave"	"npc/zombie/horde/soldier/shoved05.wav"
+		"wave"	"npc/zombie/horde/soldier/shoved06.wav"
+	}
+}
+
+"Zombie.Bite"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.95"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_NORM"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/hit/bite01.wav"
+		"wave"	"npc/zombie/horde/hit/bite02.wav"
+		"wave"	"npc/zombie/horde/hit/bite03.wav"
+		"wave"	"npc/zombie/horde/hit/bite04.wav"
+		"wave"	"npc/zombie/horde/hit/bite05.wav"
+	}
+}
+
+"Zombie.BiteMiss"
+{
+	"channel"		"CHAN_WEAPON"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/hit/bite_miss01.wav"
+		"wave"	"npc/zombie/horde/hit/bite_miss02.wav"
+		"wave"	"npc/zombie/horde/hit/bite_miss03.wav"
+	}
+}
+
+"Zombie.Attack.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/attack01.wav"
+		"wave"	"npc/zombie/horde/female/attack02.wav"
+		"wave"	"npc/zombie/horde/female/attack03.wav"
+		"wave"	"npc/zombie/horde/female/attack04.wav"
+		"wave"	"npc/zombie/horde/female/attack05.wav"
+		"wave"	"npc/zombie/horde/female/attack06.wav"
+		"wave"	"npc/zombie/horde/female/attack07.wav"
+		"wave"	"npc/zombie/horde/female/attack08.wav"
+		"wave"	"npc/zombie/horde/female/attack09.wav"
+		"wave"	"npc/zombie/horde/female/attack10.wav"
+		"wave"	"npc/zombie/horde/female/attack11.wav"
+		"wave"	"npc/zombie/horde/female/attack12.wav"
+	}
+}
+
+"Zombie.Attack.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,105"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/attack01.wav"
+		"wave"	"npc/zombie/horde/soldier/attack02.wav"
+		"wave"	"npc/zombie/horde/soldier/attack03.wav"
+		"wave"	"npc/zombie/horde/soldier/attack04.wav"
+		"wave"	"npc/zombie/horde/soldier/attack05.wav"
+		"wave"	"npc/zombie/horde/soldier/attack06.wav"
+		"wave"	"npc/zombie/horde/soldier/attack07.wav"
+		"wave"	"npc/zombie/horde/soldier/attack08.wav"
+	}
+}
+
+"Zombie.MobCall"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"		"92,106"
+	"soundlevel"		"SNDLVL_120dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/call/call01.wav"
+		"wave"	"npc/zombie/horde/call/call02.wav"
+		"wave"	"npc/zombie/horde/call/call03.wav"
+		"wave"	"npc/zombie/horde/call/call04.wav"
+		"wave"	"npc/zombie/horde/call/call05.wav"
+	}
+}
+
+"Zombie.HelmetOff"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"		"92,104"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"physics/metal/metal_solid_impact_bullet1.wav"
+		"wave"	"physics/metal/metal_solid_impact_bullet2.wav"
+		"wave"	"physics/metal/metal_solid_impact_bullet3.wav"
+		"wave"	"physics/metal/metal_solid_impact_bullet4.wav"
+	}
+}
+
+"Zombie.ChargeHit"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"		"88,98"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"physics/body/body_medium_impact_hard1.wav"
+		"wave"	"physics/body/body_medium_impact_hard2.wav"
+		"wave"	"physics/body/body_medium_impact_hard3.wav"
+		"wave"	"physics/body/body_medium_impact_hard4.wav"
+		"wave"	"physics/body/body_medium_impact_hard5.wav"
+		"wave"	"physics/body/body_medium_impact_hard6.wav"
+	}
+}
+
+"Zombie.ChargeWall"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.9"
+	"pitch"		"85,95"
+	"soundlevel"		"SNDLVL_90dB"
+
+	"rndwave"
+	{
+		"wave"	"physics/concrete/concrete_break2.wav"
+		"wave"	"physics/concrete/concrete_break3.wav"
+	}
+}
+
+"Zombie.GrenadeTick"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.8"
+	"pitch"		"100"
+	"soundlevel"		"SNDLVL_80dB"
+
+	"wave"	"weapons/grenade/tick1.wav"
+}
+
+"Zombie.DoorPound"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"88, 106"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"wave"	"ambient/materials/door_hit1.wav"
+}
+
+"Zombie.DoorBurst"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"90, 104"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"physics/wood/wood_panel_break1.wav"
+		"wave"	"physics/wood/wood_furniture_break1.wav"
+		"wave"	"physics/wood/wood_furniture_break2.wav"
+	}
+}
+
+"Zombie.ShutterBurst"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"80, 92"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"physics/metal/metal_box_break1.wav"
+		"wave"	"physics/metal/metal_box_break2.wav"
+	}
+}
+
+"Zombie.BodyTwitch"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.55"
+	"pitch"			"70, 95"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/barnacle/neck_snap1.wav"
+		"wave"	"npc/barnacle/neck_snap2.wav"
+		"wave"	"physics/body/body_medium_break2.wav"
+		"wave"	"physics/body/body_medium_break3.wav"
+		"wave"	"physics/body/body_medium_break4.wav"
+	}
+}
+
+"Zombie.LyingBreath"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.22"
+	"pitch"			"62, 72"
+
+	"soundlevel"	"SNDLVL_60dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/zombie_voice_idle2.wav"
+		"wave"	"npc/zombie/zombie_voice_idle4.wav"
+		"wave"	"npc/zombie/zombie_voice_idle9.wav"
+		"wave"	"npc/zombie/zombie_voice_idle12.wav"
+	}
+}
+
+"Player.Heartbeat"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.6"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"#player/heartbeat.wav"
 }

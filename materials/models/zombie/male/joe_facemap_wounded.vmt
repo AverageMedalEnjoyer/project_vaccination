@@ -1,0 +1,12 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/zombie/male/joe_facemap"
+	"$wounds"	"1"
+
+	"Proxies"
+	{
+		"ZombieWounds"
+		{
+		}
+	}
+}

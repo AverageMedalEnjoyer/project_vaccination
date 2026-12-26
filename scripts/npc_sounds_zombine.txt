@@ -133,3 +133,20 @@
 	}
 }
 
+"Zombine.WarCry"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 102"
+
+	"soundlevel"	"SNDLVL_105dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/warcry01.wav"
+		"wave"	"npc/zombie/horde/soldier/warcry02.wav"
+		"wave"	"npc/zombie/horde/soldier/warcry03.wav"
+		"wave"	"npc/zombie/horde/soldier/warcry04.wav"
+		"wave"	"npc/zombie/horde/soldier/warcry05.wav"
+	}
+}

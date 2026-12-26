@@ -1,0 +1,10 @@
+hangar     "Horror Soundtrack (8 Tracks) - The Hangar" by Kenten Fina (knittel)
+           https://opengameart.org/content/horror-soundtrack-8-tracks-the-hangar
+techrooms  "Horror Soundtrack (8 Tracks) - Tech Rooms" by Kenten Fina (knittel)
+           https://opengameart.org/content/horror-soundtrack-8-tracks-tech-rooms
+
+Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+Changed: about as loud as the rest of the music, less deep bass, converted to mp3.
+Only silence_03 and action_02 of Tech Rooms are used.
+
+horde_call.wav  Half-Life 2's ambient/creatures/town_zombie_call1.wav by Valve, louder.

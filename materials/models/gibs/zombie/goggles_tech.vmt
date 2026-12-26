@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/zombie/tech/glass"
+	"$envmap"	"env_cubemap"
+	"$translucent"	"1"
+}

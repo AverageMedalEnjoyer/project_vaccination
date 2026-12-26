@@ -1,0 +1,9 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/gibs/zombie/gore_organ"
+	"$phong"	"1"
+	"$phongexponent"	"22"
+	"$phongboost"	".35"
+	"$phongfresnelranges"	"[.15 .4 1]"
+	"$noflashlightshadow"	"1"
+}

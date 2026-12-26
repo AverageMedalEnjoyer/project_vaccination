@@ -1,0 +1,23 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/zombie/support/head"
+	"$bumpmap"	"models/zombie/support/head_n"
+	"$phong"	"1"
+	"$phongboost"	"0.05"
+	"$phongfresnelranges"	"[.05 .25 1]"
+	"$nocull"	"1"
+	"$phongexponenttexture"	"models/zombie/support/head_s"
+	"$phongalbedotint"	"1"
+	"$rimlight"	"1"
+	"$rimlightexponent"	"8"
+	"$rimlightboost"	"0.05"
+	"$rimmask"	"1"
+	"$wounds"	"1"
+
+	"Proxies"
+	{
+		"ZombieWounds"
+		{
+		}
+	}
+}

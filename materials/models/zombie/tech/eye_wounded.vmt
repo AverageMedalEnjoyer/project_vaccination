@@ -1,0 +1,17 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/zombie/tech/eye"
+	"$bumpmap"	"models/zombie/tech/eye_n"
+	"$phong"	"1"
+	"$phongboost"	"0.2"
+	"$phongfresnelranges"	"[.05 .25 1]"
+	"$nocull"	"1"
+	"$wounds"	"1"
+
+	"Proxies"
+	{
+		"ZombieWounds"
+		{
+		}
+	}
+}

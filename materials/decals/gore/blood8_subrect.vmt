@@ -1,0 +1,8 @@
+"Subrect"
+{
+	"$Material"	"decals/gore/blood8"
+	"$Pos"	"0 0"
+	"$Size"	"256 256"
+	"$decalscale"	"0.25"
+	"$modelmaterial"	"decals/gore/blood8"
+}

@@ -42,3 +42,19 @@
 		"wave"	"npc/antlion/antlion_shoot3.wav"
 	}
 }
+
+"Acid.Sizzle"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.6"
+	"pitch"		"90,105"
+	"soundlevel"		"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"ambient/levels/canals/toxic_slime_sizzle1.wav"
+		"wave"	"ambient/levels/canals/toxic_slime_sizzle2.wav"
+		"wave"	"ambient/levels/canals/toxic_slime_sizzle3.wav"
+		"wave"	"ambient/levels/canals/toxic_slime_sizzle4.wav"
+	}
+}

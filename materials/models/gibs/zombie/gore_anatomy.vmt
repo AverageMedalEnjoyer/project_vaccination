@@ -1,0 +1,10 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/gibs/zombie/gore_anatomy"
+	"$bumpmap"	"models/gibs/zombie/gore_anatomy_n"
+	"$phong"	"1"
+	"$phongexponent"	"70"
+	"$phongboost"	"1.2"
+	"$phongfresnelranges"	"[.2 .5 1]"
+	"$noflashlightshadow"	"1"
+}

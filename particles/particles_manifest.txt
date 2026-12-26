@@ -10,4 +10,6 @@ particles_manifest
 	"file"		"particles/vortigaunt_fx.pcf"
 	"file"		"particles/rocket_fx.pcf"
 	"file"		"particles/antlion_worker.pcf"
+	"file"		"particles/gore_fx.pcf"
+	"file"		"particles/door_fx.pcf"
 }
