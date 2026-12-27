@@ -479,7 +479,8 @@ Scheme
 			"1"
 			{
 				"name"		"csd"
-				"tall"		"16"
+				"tall"		"16"	[!$LINUX]
+				"tall"		"11"	[$LINUX]
 				"weight"	"0"
 				"antialias" "1"
 				"additive"	"1"
@@ -503,7 +504,8 @@ Scheme
 			"1"
 			{
 				"name"		"csd"
-				"tall"		"32"
+				"tall"		"32"	[!$LINUX]
+				"tall"		"23"	[$LINUX]
 				"weight"	"0"
 				"antialias" "1"
 				"additive"	"1"
@@ -515,7 +517,8 @@ Scheme
 			"1"
 			{
 				"name"		"csd"
-				"tall"		"22"
+				"tall"		"22"	[!$LINUX]
+				"tall"		"16"	[$LINUX]
 				"weight"	"0"
 				"antialias" "1"
 				"additive"	"1"
@@ -575,7 +578,8 @@ Scheme
 			"1"
 			{
 				"name"		"csd"
-				"tall"		"32"
+				"tall"		"32"	[!$LINUX]
+				"tall"		"23"	[$LINUX]
 				"weight"	"0"
 				"antialias" "1"
 				"blur"		"5"
@@ -993,7 +997,8 @@ Scheme
 		   "1"
 		   {
 				"name"  "csd" // csd.ttf
-				"tall"  "32"
+				"tall"  "32"	[!$LINUX]
+				"tall"  "23"	[$LINUX]
 				"weight" "0"
 				"additive" "1"
 				"antialias" "1"
@@ -1005,7 +1010,8 @@ Scheme
 		   "1"
 		   {
 				"name"  "csd" // csd.ttf
-				"tall"  "32"
+				"tall"  "32"	[!$LINUX]
+				"tall"  "23"	[$LINUX]
 				"weight" "0"
 				"additive" "1"
 				"antialias" "1"
