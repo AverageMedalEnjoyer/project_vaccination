@@ -112,3 +112,4 @@ cfg/vac_t_*.cfg
 [Tt]humbs.db
 
 !bin/x64/*.dll
+!bin/linux64/*.so
