@@ -1,6 +1,6 @@
 # Project Vaccination
 
-A decompile of the hit source game "Codename CURE" on Steam, rebuilt on Source SDK 2013, with many fixes, updates, new mechanics, loadout system, and probably much more.
+A decompile of the hit source game "Codename CURE" on Steam, rebuilt on Source SDK 2013, with many fixes, updates, new mechanics, loadout system, native linux support, and probably much more.
 
 This is actually standalone and you don't need Codename Cure on Steam to actually play it.
 
