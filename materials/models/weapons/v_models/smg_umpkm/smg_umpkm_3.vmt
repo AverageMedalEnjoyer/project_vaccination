@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models/weapons/v_models/smg_umpkm/smg_umpkm_3"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\weapons\v_models\smg_umpkm\smg_umpkm_ref"
+
+}

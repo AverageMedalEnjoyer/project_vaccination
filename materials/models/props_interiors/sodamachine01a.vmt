@@ -1,15 +1,12 @@
-"VertexLitGeneric"
+"UnlitGeneric"
 {
-	"$basetexture" "Models/props_interiors/SodaMachine01a"
-	"$surfaceprop" "metal"
-	"$envmap" "env_cubemap"
-	"$basealphaenvmapmask" 1
-	"$envmaptint" "[ .5 .5 .5]"
-	"$envmapcontrast" ".5"
-	"$envmapsaturation" "[1 1 1]"
-	
-    
+    "$basetexture" "Models/props_interiors/SodaMachine01a"
 
+    "$selfillum" 0
+    "$selfillumtint" "[0 0 0]"
+
+    "$color" "[0 0 0]"
+
+    "$translucent" 0
+    "$nocull" 1
 }
-
-

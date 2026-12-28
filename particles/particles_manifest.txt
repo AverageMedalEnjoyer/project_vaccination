@@ -12,4 +12,5 @@ particles_manifest
 	"file"		"particles/antlion_worker.pcf"
 	"file"		"particles/gore_fx.pcf"
 	"file"		"particles/door_fx.pcf"
+	"file"		"particles/burn_fx.pcf"
 }

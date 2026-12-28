@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/zombie_patient/patient_gown"
+	"$bumpmap"	"models/zombie_patient/patient_gown_n"
+	"$halflambert"	"1"
+	"$phong"	"1"
+	"$phongexponent"	"12"
+	"$phongboost"	"1.5"
+	"$phongfresnelranges"	"[ 0.2 0.6 1 ]"
+	"$alphatest"	"1"
+	"$nocull"	"1"
+}

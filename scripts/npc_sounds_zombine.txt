@@ -1,16 +1,46 @@
 "Zombine.Charge"
 {
-	"channel"		"CHAN_VOICE"
-	"volume"		"0.9"
-	"pitch"			"90, 110"
+	"channel"		"CHAN_STATIC"
+	"volume"		"1.0"
+	"pitch"			"105, 118"
 
-	"soundlevel"	"SNDLVL_NORM"
+	"soundlevel"	"SNDLVL_95dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/zombine/zombine_charge1.wav"
-		// "wave"	"npc/zombine/zombine_charge2.wav"
-		"wave"	"npc/zombine/zombine_alert6.wav"	
+		"wave"	"npc/antlion_guard/angry1.wav"
+		"wave"	"npc/antlion_guard/angry2.wav"
+		"wave"	"npc/antlion_guard/angry3.wav"
+	}
+}
+
+"Zombine.ChargeVoice"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"80, 86"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/rage01.wav"
+		"wave"	"npc/zombie/horde/soldier/rage07.wav"
+	}
+}
+
+"Zombine.Stomp"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.8"
+	"pitch"			"110, 125"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/antlion_guard/foot_heavy1.wav"
+		"wave"	"npc/antlion_guard/foot_heavy2.wav"
 	}
 }
 
@@ -148,5 +178,95 @@
 		"wave"	"npc/zombie/horde/soldier/warcry03.wav"
 		"wave"	"npc/zombie/horde/soldier/warcry04.wav"
 		"wave"	"npc/zombie/horde/soldier/warcry05.wav"
+	}
+}
+
+"Patient.FootstepLeft"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.7"
+	"pitch"			"92, 104"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/stalker/stalker_footstep_left1.wav"
+		"wave"	"npc/stalker/stalker_footstep_left2.wav"
+	}
+}
+
+"Patient.FootstepRight"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.7"
+	"pitch"			"92, 104"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/stalker/stalker_footstep_right1.wav"
+		"wave"	"npc/stalker/stalker_footstep_right2.wav"
+	}
+}
+
+"Patient.Breath"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"0.8"
+	"pitch"			"96, 100"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"	"npc/stalker/breathing3.wav"
+}
+
+"Patient.Needle"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.8"
+	"pitch"			"92, 100"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"	"items/medshot4.wav"
+}
+
+"Patient.Dosed"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.7"
+	"pitch"			"80, 90"
+
+	"soundlevel"	"SNDLVL_80dB"
+
+	"wave"	"hl1/fvox/hiss.wav"
+}
+
+"Patient.Steal"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.8"
+	"pitch"			"88, 94"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"	"items/smallmedkit1.wav"
+}
+
+"Patient.Stab"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"0.9"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/headcrab_poison/ph_poisonbite1.wav"
+		"wave"	"npc/headcrab_poison/ph_poisonbite2.wav"
+		"wave"	"npc/headcrab_poison/ph_poisonbite3.wav"
 	}
 }

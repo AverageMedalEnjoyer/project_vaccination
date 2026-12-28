@@ -458,6 +458,7 @@
 		32 : "Slowcoach - can only walk no running" : 0
 		64 : "Soldier - slow powerful soldier zombie" : 0
 		65536 : "Acid - tall tough zombie that walks and throws acid" : 0
+		131072 : "Patient - medic for soldier and acid zombies" : 0
 	]
 ]
 

@@ -1026,6 +1026,202 @@
 	}
 }
 
+"Zombie.BurnStart"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/male/burnstart01.wav"
+		"wave"	"npc/zombie/horde/male/burnstart02.wav"
+		"wave"	"npc/zombie/horde/male/burnstart03.wav"
+		"wave"	"npc/zombie/horde/male/burnstart04.wav"
+		"wave"	"npc/zombie/horde/male/burnstart05.wav"
+		"wave"	"npc/zombie/horde/male/burnstart06.wav"
+	}
+}
+
+"Zombie.BurnStart.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/burnstart01.wav"
+		"wave"	"npc/zombie/horde/female/burnstart02.wav"
+		"wave"	"npc/zombie/horde/female/burnstart03.wav"
+		"wave"	"npc/zombie/horde/female/burnstart04.wav"
+		"wave"	"npc/zombie/horde/female/burnstart05.wav"
+	}
+}
+
+"Zombie.BurnStart.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/burnstart01.wav"
+		"wave"	"npc/zombie/horde/soldier/burnstart02.wav"
+		"wave"	"npc/zombie/horde/soldier/burnstart03.wav"
+	}
+}
+
+"Zombie.BurnStart.Acid"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/acid/burnstart01.wav"
+		"wave"	"npc/zombie/horde/acid/burnstart02.wav"
+	}
+}
+
+"Zombie.Burn"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/male/burn01.wav"
+		"wave"	"npc/zombie/horde/male/burn02.wav"
+		"wave"	"npc/zombie/horde/male/burn03.wav"
+		"wave"	"npc/zombie/horde/male/burn04.wav"
+		"wave"	"npc/zombie/horde/male/burn05.wav"
+		"wave"	"npc/zombie/horde/male/burn06.wav"
+		"wave"	"npc/zombie/horde/male/burn07.wav"
+		"wave"	"npc/zombie/horde/male/burn08.wav"
+	}
+}
+
+"Zombie.Burn.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/burn01.wav"
+		"wave"	"npc/zombie/horde/female/burn02.wav"
+		"wave"	"npc/zombie/horde/female/burn03.wav"
+		"wave"	"npc/zombie/horde/female/burn04.wav"
+		"wave"	"npc/zombie/horde/female/burn05.wav"
+		"wave"	"npc/zombie/horde/female/burn06.wav"
+		"wave"	"npc/zombie/horde/female/burn07.wav"
+	}
+}
+
+"Zombie.Burn.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/burn01.wav"
+		"wave"	"npc/zombie/horde/soldier/burn02.wav"
+		"wave"	"npc/zombie/horde/soldier/burn03.wav"
+		"wave"	"npc/zombie/horde/soldier/burn04.wav"
+		"wave"	"npc/zombie/horde/soldier/burn05.wav"
+	}
+}
+
+"Zombie.Burn.Acid"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/acid/burn01.wav"
+		"wave"	"npc/zombie/horde/acid/burn02.wav"
+	}
+}
+
+"Zombie.BurnDie"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/male/burndie01.wav"
+		"wave"	"npc/zombie/horde/male/burndie02.wav"
+		"wave"	"npc/zombie/horde/male/burndie03.wav"
+		"wave"	"npc/zombie/horde/male/burndie04.wav"
+		"wave"	"npc/zombie/horde/male/burndie05.wav"
+	}
+}
+
+"Zombie.BurnDie.Female"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/female/burndie01.wav"
+		"wave"	"npc/zombie/horde/female/burndie02.wav"
+		"wave"	"npc/zombie/horde/female/burndie03.wav"
+		"wave"	"npc/zombie/horde/female/burndie04.wav"
+	}
+}
+
+"Zombie.BurnDie.Soldier"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/soldier/burndie01.wav"
+		"wave"	"npc/zombie/horde/soldier/burndie02.wav"
+		"wave"	"npc/zombie/horde/soldier/burndie03.wav"
+	}
+}
+
+"Zombie.BurnDie.Acid"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.95"
+	"pitch"		"95,107"
+	"soundlevel"		"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/acid/burndie01.wav"
+		"wave"	"npc/zombie/horde/acid/burndie02.wav"
+	}
+}
+
 "Zombie.LyingBreath"
 {
 	"channel"		"CHAN_BODY"

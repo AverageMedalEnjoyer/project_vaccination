@@ -19,7 +19,7 @@ WeaponData
 
 	"weight"			"7"
 	"item_flags"			"0"
-	"damage"			"100"
+	"damage"			"135"
 
 	SoundData
 	{
