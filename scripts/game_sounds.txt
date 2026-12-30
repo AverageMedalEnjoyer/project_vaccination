@@ -368,8 +368,7 @@
 	"volume"	"2"
 	"CompatibilityAttenuation"	"1.0"
 
-	//"wave"	"items/flashlight1.wav"
-	"wave"	"music/bomb_timer_60secs.mp3"
+	"wave"	"items/flashlight1.wav"
 }
 
 "Player.FlashlightOff"

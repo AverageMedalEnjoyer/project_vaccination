@@ -10,6 +10,13 @@
 		"PulseColor" "0 255 255 110"
 	}
 
+	HudLowHealth
+	{
+		"fieldName" "HudLowHealth"
+		"visible" "1"
+		"enabled" "1"
+	}
+
 	HudHealthBar
 	{
 		"fieldName" "HudHealthBar"

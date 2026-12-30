@@ -2,9 +2,41 @@ hangar     "Horror Soundtrack (8 Tracks) - The Hangar" by Kenten Fina (knittel)
            https://opengameart.org/content/horror-soundtrack-8-tracks-the-hangar
 techrooms  "Horror Soundtrack (8 Tracks) - Tech Rooms" by Kenten Fina (knittel)
            https://opengameart.org/content/horror-soundtrack-8-tracks-tech-rooms
+zombie     "Unreleased Zombie soundtrack" by Emma M. Andersson (Emma_MA)
+           https://opengameart.org/content/unreleased-zombie-soundtrack
 
 Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-Changed: about as loud as the rest of the music, less deep bass, converted to mp3.
-Only silence_03 and action_02 of Tech Rooms are used.
 
-horde_call.wav  Half-Life 2's ambient/creatures/town_zombie_call1.wav by Valve, louder.
+riot       "Stems for a Riot", additional sound and music by Will Leamon
+           https://opengameart.org/content/stems-for-a-riot
+           Licence: OGA-BY 3.0, https://static.opengameart.org/OGA-BY-3.0.txt
+
+hazard     Music by Radiation Hazard (Hazard Music)
+           https://www.youtube.com/@HazardMusicYT
+           old_build_mod    "Old Build Mod" from Infinite Worlds
+           build2001        "Build2001" from Infinite Worlds
+           hazard01         "Hazard01 (Version 2)" from Anomalous Based Material Vol II
+           end_of_the_line  "End Of The Line" from Anomalous Based Material Vol V
+           2003             "2003" from Anomalous Based Material Vol IV (main menu)
+
+spliced    put together for Project Vaccination out of Half-Life 2 sounds by Valve,
+           and so are funeral_bell, flatline, air_raid and far_horns for the main menu
+
+opengameart
+           menacing_otherworld  "Menacing Otherworld" by Ruskerdax, CC0
+           https://opengameart.org/content/menacing-otherworld
+           bleak_terminal       "Bleak Terminal" by Ruskerdax, CC0
+           https://opengameart.org/content/bleak-terminal
+           insistent            "Insistent: background loop" by yd, CC0
+           https://opengameart.org/content/insistent-background-loop
+           iron_wasteland       "Iron wasteland" by Alexandr Zhelanov, CC BY 4.0
+           https://opengameart.org/content/iron-wasteland
+           tension              "Tension", mixed by glitchart, CC BY 4.0
+           https://opengameart.org/content/tension-migfus20-davidbkd-hazmat-harry
+           out of "Nightmare - Synth/Ambient" by migfus20, CC BY 4.0
+           https://opengameart.org/content/nightmare-synthambient
+           "Screams in the distance" (Eternity Pack) by DavidKBD, CC BY 4.0
+           https://davidkbd.itch.io/eternity-metal-scfi-music-pack
+           and "Elevator To Reactor (Loop)" by Hazmat Harry, CC0
+           https://opengameart.org/content/elevator-to-reactor-loop
+           CC BY 4.0 is https://creativecommons.org/licenses/by/4.0/

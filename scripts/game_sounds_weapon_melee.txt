@@ -59,3 +59,77 @@
 	"wave"  	"weapons/knife/knife_stab.wav"
 	
 }
+
+//shoving with a gun
+"Weapon_Shove.Reel"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.45"
+	"soundlevel"	"SNDLVL_65dB"
+	"pitch"			"95,108"
+
+	"rndwave"
+	{
+		"wave" "npc/combine_soldier/gear1.wav"
+		"wave" "npc/combine_soldier/gear2.wav"
+		"wave" "npc/combine_soldier/gear3.wav"
+		"wave" "npc/combine_soldier/gear4.wav"
+	}
+}
+
+"Weapon_Shove.Ready"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.6"
+	"soundlevel"	"SNDLVL_65dB"
+	"pitch"			"100"
+
+	"rndwave"
+	{
+		"wave" "npc/combine_soldier/gear5.wav"
+		"wave" "npc/combine_soldier/gear6.wav"
+	}
+}
+
+"Weapon_Shove.Swing"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.7"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"78,88"
+
+	"wave"			"weapons/iceaxe/iceaxe_swing1.wav"
+}
+
+"Weapon_Shove.Hit"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.9"
+	"soundlevel"	"SNDLVL_80dB"
+	"pitch"			"92,104"
+
+	"rndwave"
+	{
+		"wave" "physics/body/body_medium_impact_hard1.wav"
+		"wave" "physics/body/body_medium_impact_hard2.wav"
+		"wave" "physics/body/body_medium_impact_hard3.wav"
+		"wave" "physics/body/body_medium_impact_hard4.wav"
+		"wave" "physics/body/body_medium_impact_hard5.wav"
+		"wave" "physics/body/body_medium_impact_hard6.wav"
+	}
+}
+
+"Weapon_Shove.HitWall"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.6"
+	"soundlevel"	"SNDLVL_75dB"
+	"pitch"			"95,105"
+
+	"rndwave"
+	{
+		"wave" "physics/metal/weapon_impact_hard1.wav"
+		"wave" "physics/metal/weapon_impact_hard2.wav"
+		"wave" "physics/metal/weapon_impact_hard3.wav"
+	}
+}

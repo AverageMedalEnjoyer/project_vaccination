@@ -1,0 +1,6 @@
+"GunSmoke"
+{
+	"$noise"	"particle/gore/liquid_noise"
+	"$flash"	"1"
+	"$ignorez"	"1"
+}

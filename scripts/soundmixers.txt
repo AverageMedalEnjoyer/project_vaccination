@@ -131,7 +131,7 @@
 	"STRIDER_WEAPON"		"0.85"
 	"bullethit"				"0.67"
 	
-	"Music"					"0.81"
+	"Music"					"1.0"
 	
 	"All"					"0.72"
 }
@@ -163,7 +163,7 @@
 	"Ambient_Creatures"	"0.54"
 	"Ambient_Machines"	"0.54"
 	"Ambient"		"0.54"
-	"Music"					"0.81"
+	"Music"					"1.0"
 	
 	"All"					"0.72"
 }
@@ -193,7 +193,7 @@
 	"Ambient_Creatures"	"0.32"
 	"Ambient_Machines"	"0.32"
 	"Ambient"		"0.32"
-	"Music"					"0.81"
+	"Music"					"1.0"
 	
 	"All"					"0.72"
 }
@@ -223,7 +223,7 @@
 	"Ambient_Creatures"	"0.14"
 	"Ambient_Machines"	"0.14"
 	"Ambient"		"0.14"
-	"Music"					"0.81"
+	"Music"					"1.0"
 	
 	"All"					"0.72"
 }
@@ -253,7 +253,7 @@
 	"Ambient_Creatures"	"0.00"
 	"Ambient_Machines"	"0.00"
 	"Ambient"		"0.00"
-	"Music"					"0.81"
+	"Music"					"1.0"
 	
 	"All"					"0.72"
 }

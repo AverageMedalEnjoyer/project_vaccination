@@ -56,7 +56,7 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#music/death.mp3"
+	"wave"	"*#music/zombie/death.mp3"
 }
 
 "CureMusic.Main"
@@ -67,7 +67,14 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#ui/gamestartup.mp3"
+	"rndwave"
+	{
+		"wave"	"*#ui/gamestartup_funeral_bell.mp3"
+		"wave"	"*#ui/gamestartup_flatline.mp3"
+		"wave"	"*#ui/gamestartup_air_raid.mp3"
+		"wave"	"*#ui/gamestartup_far_horns.mp3"
+		"wave"	"*#ui/gamestartup_2003.mp3"
+	}
 }
 
 "CureMusic.Bomb"
@@ -78,7 +85,7 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#music/bomb_timer_60secs.mp3"
+	"wave"	"*#music/spliced/last_heartbeats.mp3"
 }
 
 "CureMusic.Wave"
@@ -91,8 +98,11 @@
 
 	"rndwave"
 	{
-		"wave"	"*#music/wavestart.mp3"
-		"wave"	"*#music/wavestart2.mp3"
+		"wave"	"*#music/spliced/iron_march.mp3"
+		"wave"	"*#music/spliced/the_horns.mp3"
+		"wave"	"*#music/hazard/old_build_mod.mp3"
+		"wave"	"*#music/hazard/build2001.mp3"
+		"wave"	"*#music/opengameart/iron_wasteland.mp3"
 		"wave"	"*#music/hangar/action_01.mp3"
 		"wave"	"*#music/hangar/action_02.mp3"
 		"wave"	"*#music/techrooms/action_02.mp3"
@@ -107,7 +117,7 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#music/start-jingle.mp3"
+	"wave"	"*#music/riot/win.mp3"
 }
 
 "CureMusic.Lose"
@@ -118,7 +128,18 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#music/lose-jingle.mp3"
+	"wave"	"*#music/riot/lose.mp3"
+}
+
+"CureMusic.Join"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"1"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"*#music/spliced/join.mp3"
 }
 
 "CureMusic.HordeCall"
@@ -129,7 +150,15 @@
 
 	"soundlevel"	"SNDLVL_NONE"
 
-	"wave"	"*#music/horde_call.wav"
+	"rndwave"
+	{
+		"wave"	"*#music/horde_call_01.wav"
+		"wave"	"*#music/horde_call_02.wav"
+		"wave"	"*#music/horde_call_03.wav"
+		"wave"	"*#music/horde_call_04.wav"
+		"wave"	"*#music/horde_call_05.wav"
+		"wave"	"*#music/horde_call_06.wav"
+	}
 }
 
 "CureMusic.Calm"
@@ -146,6 +175,8 @@
 		"wave"	"*#music/hangar/silence_02.mp3"
 		"wave"	"*#music/hangar/silence_03.mp3"
 		"wave"	"*#music/techrooms/silence_03.mp3"
+		"wave"	"*#music/hazard/hazard01.mp3"
+		"wave"	"*#music/hazard/end_of_the_line.mp3"
 	}
 }
 
@@ -162,6 +193,10 @@
 		"wave"	"*#music/hangar/amb_01.mp3"
 		"wave"	"*#music/hangar/amb_02.mp3"
 		"wave"	"*#music/hangar/amb_03.mp3"
+		"wave"	"*#music/opengameart/bleak_terminal.mp3"
+		"wave"	"*#music/opengameart/menacing_otherworld.mp3"
+		"wave"	"*#music/opengameart/tension.mp3"
+		"wave"	"*#music/opengameart/insistent.mp3"
 	}
 }
 
