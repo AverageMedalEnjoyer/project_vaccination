@@ -184,30 +184,30 @@
 "Patient.FootstepLeft"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.7"
+	"volume"		"0.8"
 	"pitch"			"92, 104"
 
-	"soundlevel"	"SNDLVL_70dB"
+	"soundlevel"	"SNDLVL_75dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/stalker/stalker_footstep_left1.wav"
-		"wave"	"npc/stalker/stalker_footstep_left2.wav"
+		"wave"	"npc/zombie/horde/steps/patient_step01.wav"
+		"wave"	"npc/zombie/horde/steps/patient_step02.wav"
 	}
 }
 
 "Patient.FootstepRight"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.7"
+	"volume"		"0.8"
 	"pitch"			"92, 104"
 
-	"soundlevel"	"SNDLVL_70dB"
+	"soundlevel"	"SNDLVL_75dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/stalker/stalker_footstep_right1.wav"
-		"wave"	"npc/stalker/stalker_footstep_right2.wav"
+		"wave"	"npc/zombie/horde/steps/patient_step03.wav"
+		"wave"	"npc/zombie/horde/steps/patient_step04.wav"
 	}
 }
 
@@ -269,4 +269,458 @@
 		"wave"	"npc/headcrab_poison/ph_poisonbite2.wav"
 		"wave"	"npc/headcrab_poison/ph_poisonbite3.wav"
 	}
+}
+
+"Scavenger.Rage"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 103"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/alert01.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert02.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert03.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert04.wav"
+	}
+}
+
+"Scavenger.Shoved"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"92, 102"
+
+	"soundlevel"	"SNDLVL_88dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/pain01.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain02.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain03.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain04.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain05.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain06.wav"
+	}
+}
+
+"Scavenger.Hit"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"pitch"			"82, 96"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/fast_zombie/claw_strike1.wav"
+		"wave"	"npc/fast_zombie/claw_strike2.wav"
+		"wave"	"npc/fast_zombie/claw_strike3.wav"
+	}
+}
+
+"Scavenger.Alert"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 103"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/alert01.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert02.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert03.wav"
+		"wave"	"npc/zombie/horde/scavenger/alert04.wav"
+	}
+}
+
+"Scavenger.LeapScream"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 102"
+
+	"soundlevel"	"SNDLVL_105dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/leapscream01.wav"
+		"wave"	"npc/zombie/horde/scavenger/leapscream02.wav"
+		"wave"	"npc/zombie/horde/scavenger/leapscream03.wav"
+		"wave"	"npc/zombie/horde/scavenger/leapscream04.wav"
+	}
+}
+
+"Scavenger.Leap"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1.0"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/leap01.wav"
+		"wave"	"npc/zombie/horde/scavenger/leap02.wav"
+	}
+}
+
+"Scavenger.Attack"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_90dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/attack01.wav"
+		"wave"	"npc/zombie/horde/scavenger/attack02.wav"
+		"wave"	"npc/zombie/horde/scavenger/attack03.wav"
+		"wave"	"npc/zombie/horde/scavenger/attack04.wav"
+		"wave"	"npc/zombie/horde/scavenger/attack05.wav"
+		"wave"	"npc/zombie/horde/scavenger/attack06.wav"
+	}
+}
+
+"Scavenger.Sweep"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 102"
+
+	"soundlevel"	"SNDLVL_100dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/sweep01.wav"
+		"wave"	"npc/zombie/horde/scavenger/sweep02.wav"
+		"wave"	"npc/zombie/horde/scavenger/sweep03.wav"
+	}
+}
+
+"Scavenger.Swoosh"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"pitch"			"92, 102"
+
+	"soundlevel"	"SNDLVL_80dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/swoosh01.wav"
+		"wave"	"npc/zombie/horde/scavenger/swoosh02.wav"
+	}
+}
+
+"Scavenger.Pain"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_90dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/pain01.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain02.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain03.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain04.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain05.wav"
+		"wave"	"npc/zombie/horde/scavenger/pain06.wav"
+	}
+}
+
+"Scavenger.Die"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 102"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/die01.wav"
+		"wave"	"npc/zombie/horde/scavenger/die02.wav"
+		"wave"	"npc/zombie/horde/scavenger/die03.wav"
+		"wave"	"npc/zombie/horde/scavenger/die04.wav"
+	}
+}
+
+"Scavenger.Idle"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"0.9"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_80dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/idle01.wav"
+		"wave"	"npc/zombie/horde/scavenger/idle02.wav"
+		"wave"	"npc/zombie/horde/scavenger/idle03.wav"
+		"wave"	"npc/zombie/horde/scavenger/idle04.wav"
+		"wave"	"npc/zombie/horde/scavenger/idle05.wav"
+		"wave"	"npc/zombie/horde/scavenger/idle06.wav"
+	}
+}
+
+"Scavenger.Haul"
+{
+	"channel"		"CHAN_ITEM"
+	"volume"		"0.8"
+	"pitch"			"92, 104"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/haul01.wav"
+		"wave"	"npc/zombie/horde/scavenger/haul02.wav"
+		"wave"	"npc/zombie/horde/scavenger/haul03.wav"
+		"wave"	"npc/zombie/horde/scavenger/haul04.wav"
+		"wave"	"npc/zombie/horde/scavenger/haul05.wav"
+	}
+}
+
+"Scavenger.Chew"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"pitch"			"92, 106"
+
+	"soundlevel"	"SNDLVL_90dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/chew01.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew02.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew03.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew04.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew05.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew06.wav"
+		"wave"	"npc/zombie/horde/scavenger/chew07.wav"
+	}
+}
+
+"Scavenger.Gulp"
+{
+	"channel"		"CHAN_WEAPON"
+	"volume"		"1.0"
+	"pitch"			"90, 100"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/gulp01.wav"
+		"wave"	"npc/zombie/horde/scavenger/gulp02.wav"
+	}
+}
+
+"Scavenger.Feed"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_90dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/feed01.wav"
+		"wave"	"npc/zombie/horde/scavenger/feed02.wav"
+		"wave"	"npc/zombie/horde/scavenger/feed03.wav"
+		"wave"	"npc/zombie/horde/scavenger/feed04.wav"
+	}
+}
+
+"Scavenger.Angry"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"96, 104"
+
+	"soundlevel"	"SNDLVL_100dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/angry01.wav"
+		"wave"	"npc/zombie/horde/scavenger/angry02.wav"
+	}
+}
+
+"Scavenger.Hand"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.9"
+	"pitch"			"92, 106"
+
+	"soundlevel"	"SNDLVL_80dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/hand01.wav"
+		"wave"	"npc/zombie/horde/scavenger/hand02.wav"
+		"wave"	"npc/zombie/horde/scavenger/hand03.wav"
+		"wave"	"npc/zombie/horde/scavenger/hand04.wav"
+	}
+}
+
+"Scavenger.Foot"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"0.8"
+	"pitch"			"92, 106"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/foot01.wav"
+		"wave"	"npc/zombie/horde/scavenger/foot02.wav"
+		"wave"	"npc/zombie/horde/scavenger/foot03.wav"
+	}
+}
+
+"Scavenger.Land"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1.0"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/land01.wav"
+		"wave"	"npc/zombie/horde/scavenger/land02.wav"
+	}
+}
+
+"Scavenger.Skid"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1.0"
+	"pitch"			"94, 102"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/skid01.wav"
+		"wave"	"npc/zombie/horde/scavenger/skid02.wav"
+	}
+}
+
+"Scavenger.Winded"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"94, 102"
+
+	"soundlevel"	"SNDLVL_85dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/winded01.wav"
+		"wave"	"npc/zombie/horde/scavenger/winded02.wav"
+	}
+}
+
+"Scavenger.Wall"
+{
+	"channel"		"CHAN_BODY"
+	"volume"		"1.0"
+	"pitch"			"94, 104"
+
+	"soundlevel"	"SNDLVL_88dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/wall01.wav"
+		"wave"	"npc/zombie/horde/scavenger/wall02.wav"
+	}
+}
+
+"Scavenger.BurnStart"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/burnstart01.wav"
+		"wave"	"npc/zombie/horde/scavenger/burnstart02.wav"
+		"wave"	"npc/zombie/horde/scavenger/burnstart03.wav"
+	}
+}
+
+"Scavenger.Burn"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/burn01.wav"
+		"wave"	"npc/zombie/horde/scavenger/burn02.wav"
+		"wave"	"npc/zombie/horde/scavenger/burn03.wav"
+		"wave"	"npc/zombie/horde/scavenger/burn04.wav"
+	}
+}
+
+"Scavenger.BurnDie"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"95, 105"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"rndwave"
+	{
+		"wave"	"npc/zombie/horde/scavenger/burndie01.wav"
+		"wave"	"npc/zombie/horde/scavenger/burndie02.wav"
+	}
+}
+
+"Scavenger.Jabbed"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"96, 104"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"wave"	"npc/zombie/horde/dosed/scavenger_jab.wav"
+}
+
+"Scavenger.DosedBreath"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.8"
+	"pitch"			"97, 103"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"	"npc/zombie/horde/dosed/scavenger_breath.wav"
 }

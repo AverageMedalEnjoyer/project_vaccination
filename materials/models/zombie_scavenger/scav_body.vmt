@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/zombie_scavenger/scav_body"
+	"$bumpmap"	"models/zombie_scavenger/scav_body_n"
+	"$halflambert"	"1"
+	"$phong"	"1"
+	"$phongexponent"	"20"
+	"$phongboost"	"2.2"
+	"$phongfresnelranges"	"[ 0.25 0.6 1 ]"
+}

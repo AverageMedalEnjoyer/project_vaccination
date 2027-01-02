@@ -108,10 +108,10 @@
 "NPC_PoisonZombie.FootstepRight"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.600"
+	"volume"		"0.800"
 	"pitch"			"PITCH_NORM"
 
-	"soundlevel"	"SNDLVL_IDLE"
+	"soundlevel"	"SNDLVL_80dB"
 
 	"wave"			"npc/zombie_poison/pz_right_foot1.wav"
 }
@@ -119,10 +119,10 @@
 "NPC_PoisonZombie.FootstepLeft"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.600"
+	"volume"		"0.800"
 	"pitch"			"PITCH_NORM"
 
-	"soundlevel"	"SNDLVL_IDLE"
+	"soundlevel"	"SNDLVL_80dB"
 
 	"wave"			"npc/zombie_poison/pz_left_foot1.wav"
 }
@@ -141,4 +141,26 @@
 	"soundlevel"	"SNDLVL_NORM"
 
 	"wave"			"npc/zombie_poison/pz_breathe_loop1.wav"
+}
+
+"NPC_PoisonZombie.Jabbed"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"96, 104"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"wave"	"npc/zombie/horde/dosed/acid_jab.wav"
+}
+
+"NPC_PoisonZombie.DosedBreath"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.8"
+	"pitch"			"97, 103"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"	"npc/zombie/horde/dosed/acid_breath.wav"
 }

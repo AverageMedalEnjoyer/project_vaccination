@@ -23,32 +23,32 @@
 "Zombie.FootstepRight"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.95"
-	"pitch"			"PITCH_NORM"
+	"volume"		"0.9"
+	"pitch"			"90, 108"
 
-	"soundlevel"	"SNDLVL_65db"
+	"soundlevel"	"SNDLVL_75dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/zombie/foot1.wav"
-		"wave"	"npc/zombie/foot2.wav"
-		"wave"	"npc/zombie/foot3.wav"
+		"wave"	"npc/zombie/horde/steps/step01.wav"
+		"wave"	"npc/zombie/horde/steps/step02.wav"
+		"wave"	"npc/zombie/horde/steps/step03.wav"
 	}
 }
 
 "Zombie.FootstepLeft"
 {
 	"channel"		"CHAN_BODY"
-	"volume"		"0.95"
-	"pitch"			"PITCH_NORM"
+	"volume"		"0.9"
+	"pitch"			"90, 108"
 
-	"soundlevel"	"SNDLVL_65db"
+	"soundlevel"	"SNDLVL_75dB"
 
 	"rndwave"
 	{
-		"wave"	"npc/zombie/foot1.wav"
-		"wave"	"npc/zombie/foot2.wav"
-		"wave"	"npc/zombie/foot3.wav"
+		"wave"	"npc/zombie/horde/steps/step01.wav"
+		"wave"	"npc/zombie/horde/steps/step02.wav"
+		"wave"	"npc/zombie/horde/steps/step03.wav"
 	}
 }
 
@@ -1248,4 +1248,26 @@
 	"soundlevel"	"SNDLVL_NONE"
 
 	"wave"	"#player/heartbeat.wav"
+}
+
+"Zombie.Jabbed"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"1.0"
+	"pitch"			"96, 104"
+
+	"soundlevel"	"SNDLVL_95dB"
+
+	"wave"	"npc/zombie/horde/dosed/soldier_jab.wav"
+}
+
+"Zombie.DosedBreath"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"0.8"
+	"pitch"			"97, 103"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"	"npc/zombie/horde/dosed/soldier_breath.wav"
 }

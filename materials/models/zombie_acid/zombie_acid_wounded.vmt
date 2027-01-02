@@ -7,6 +7,7 @@
 	"$phongboost"	"4"
 	"$phongfresnelranges"	"[ 0.15 1.5 0.8 ]"
 	"$wounds"	"1"
+	"$dosedskin"	"2"
 
 	"Proxies"
 	{

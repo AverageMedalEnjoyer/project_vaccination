@@ -1,0 +1,18 @@
+"WoundedModel"
+{
+	"$basetexture"	"models/zombie_scavenger/scav_body"
+	"$bumpmap"	"models/zombie_scavenger/scav_body_n"
+	"$phong"	"1"
+	"$phongexponent"	"20"
+	"$phongboost"	"2.2"
+	"$phongfresnelranges"	"[ 0.25 0.6 1 ]"
+	"$wounds"	"1"
+	"$dosedskin"	"2"
+
+	"Proxies"
+	{
+		"ZombieWounds"
+		{
+		}
+	}
+}

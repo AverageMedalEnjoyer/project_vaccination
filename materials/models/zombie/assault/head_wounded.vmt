@@ -13,6 +13,7 @@
 	"$rimlightboost"	"0.3"
 	"$rimmask"	"1"
 	"$wounds"	"1"
+	"$dosedskin"	"1"
 
 	"Proxies"
 	{
